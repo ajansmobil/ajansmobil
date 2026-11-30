@@ -223,13 +223,43 @@ https://ajansmobil.com/tr/referanslar/
 Ajans Mobil referansları: Reklam Atölyesi, Yunus Sevğane, Webyapar ve Arge Atölyesi.
 
 Gaziantep Web Tasarım Referansları
-Referanslar — kendi yayınladığımız siteler
-Ajans Mobil'in referansları, tasarladığımız ve yayında tuttuğumuz kendi sitelerimizdir. Ekran görüntüsü yerine canlı adres veriyoruz; telefonunuzda açıp hızını, menüsünü ve metnini kendiniz görebilirsiniz.
-Dört site, dört farklı iş
-Reklam Atölyesi : Gaziantep'teki tabela ve reklam ajansımızın kurumsal sitesi; Türkçe, İngilizce ve Arapça yayında.
-Yunus Sevğane : yapay zekâ proje liderliği üzerine beş dilli kişisel site; deneyim, projeler ve iletişim tek yerde.
-Webyapar : hazır web sitesi temalarını sektör sektör ve canlı demoyla gösteren kendi tema sistemimiz.
-Arge Atölyesi : yapay zekâ, görüntü işleme ve robotik alanında çalışan Ar-Ge markamızın kurumsal sitesi.
+Referanslar — yayında tuttuğumuz siteler
+Ajans Mobil olarak tasarladığımız ve bugün de yayında tuttuğumuz siteleri listeliyoruz. Ekran görüntüsü yerine canlı adres veriyoruz; açın, hızını ve menüsünü kendiniz görün.
+Kendi markalarımız (4)
+Reklam Atölyesi — Tabela ve reklam ajansı
+Yunus Sevğane — Yapay zekâ proje liderliği, kişisel site
+Webyapar — Hazır tema sistemi
+Arge Atölyesi — Yapay zekâ ve robotik Ar-Ge
+Müşteri siteleri (29)
+A.A. Roots İnşaat — İnşaat
+Ags Makina — Makine imalatı
+Alaabo — Ayakkabı imalatı
+Alin Pistachio — Antep fıstığı
+Antebinici — Gaziantep mutfağı
+Arsera Seramik — Seramik ve banyo showroom'u
+Ardıç Kuyumculuk — Kuyumculuk
+Atlantis Radyoloji — Teleradyoloji
+AVD Company — İthalat, ihracat ve lojistik
+Dr. Halil İbrahim Öçalan — Ortopedi ve travmatoloji
+Opr. Dr. Saffet Ulutaş — Doktor sitesi
+Duru Agro — Gıda makinaları
+Gazi Koleji — Özel okul
+Geveze Ajans — Açıkhava reklamcılığı
+Han Bros Cargo — Uluslararası kargo ve taşımacılık
+Hanbros UK — İngiltere kargo markası
+Malbat Pack — Ambalaj
+Mep Ambalaj — Ambalaj
+Mesut Doğan Vinç — Vinç ve forklift kiralama
+Most Media — Fuar hizmetleri ve asansör reklamı
+Oğuz İnşaat — Beton delme ve kesme
+Okyaylar Gıda — Gıda üreticisi
+Anadolu Opera Derneği — Sanat derneği
+Puro Cottone — Kişiye özel terzihane
+Sad İthalat — İthalat ve ihracat
+SAİB Derneği — İş insanları derneği
+Tufan Organik — Organik gıda
+VeRadyo — Radyo
+Your Pistachio — Antep fıstığı
 İncelerken nelere bakabilirsiniz?
 Telefonda menü, yazı boyutu ve düğmeler rahat kullanılıyor mu?
 Dil değiştirildiğinde aynı sayfanın çevirisi açılıyor mu?
