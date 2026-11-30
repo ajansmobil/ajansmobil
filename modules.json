@@ -379,15 +379,15 @@
       "desing": {
         "max": "1320px",
         "metin": {
-          "tr": "Ajans Mobil; kurumsal web sitelerini, iOS ve Android uygulamalarını ve işinize özel yönetim panellerini tasarlar, geliştirir ve yayında yanınızda durur.",
-          "en": "Ajans Mobil designs, builds and supports corporate websites, iOS and Android apps and custom management panels made for your business.",
-          "ar": "تصمّم أجانس موبيل مواقع الشركات وتطبيقات iOS وAndroid ولوحات الإدارة المخصصة لعملك وتطوّرها وتبقى بجانبك بعد الإطلاق."
+          "tr": "Web siteniz, mobil uygulamanız, özel yazılımınız ve dijital reklamınız tek ekipten. Ajans Mobil tasarlar, geliştirir ve yayında yanınızda durur.",
+          "en": "Your website, mobile app, custom software and digital advertising from one team. Ajans Mobil designs, builds and stays with you after launch.",
+          "ar": "موقعك وتطبيقك وبرمجياتك وإعلاناتك الرقمية من فريق واحد. تصمّم أجانس موبيل وتطوّر وتبقى بجانبك بعد الإطلاق."
         },
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
         "baslik": {
-          "tr": "Web siteniz, uygulamanız ve yazılımınız tek ekipten",
-          "en": "Your website, app and software from one team",
-          "ar": "موقعك وتطبيقك وبرمجياتك من فريق واحد"
+          "tr": "Gaziantep web tasarım ve reklam ajansı",
+          "en": "Web design and advertising agency in Gaziantep",
+          "ar": "وكالة تصميم مواقع وإعلانات في غازي عنتاب"
         },
         "cta_ad": {
           "tr": "Projenizi anlatın",
@@ -407,7 +407,12 @@
         "yazi": "var(--mx-site-text, #111318)",
         "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
         "vurgu": "var(--mx-site-primary, #2563eb)",
-        "vurguYazi": "var(--mx-site-primary-contrast, #ffffff)"
+        "vurguYazi": "var(--mx-site-primary-contrast, #ffffff)",
+        "onYukle": {
+          "tr": "/src/fonts/poppins/poppins-latin-600-normal.woff2",
+          "en": "/src/fonts/poppins/poppins-latin-600-normal.woff2",
+          "ar": "/src/fonts/noto-kufi-arabic/noto-kufi-arabic-arabic-600-normal.woff2"
+        }
       },
       "data": [
         {
@@ -415,20 +420,24 @@
           "url": "https://purocottone.com",
           "img": "referans/purocottone-com.webp",
           "alt": {
-            "tr": "purocottone.com web sitesinin masaüstü görünümü",
-            "en": "Desktop view of the purocottone.com website",
-            "ar": "عرض سطح المكتب لموقع purocottone.com"
-          }
+            "tr": "Ajans Mobil web tasarım çalışması: purocottone.com masaüstü görünümü",
+            "en": "Ajans Mobil web design work: desktop view of purocottone.com",
+            "ar": "من أعمال أجانس موبيل في تصميم المواقع: عرض سطح المكتب لموقع purocottone.com"
+          },
+          "kucuk": "referans/purocottone-com-800.webp",
+          "kucukEn": 800
         },
         {
           "ad": "Tufan Organic",
           "url": "https://tufanorganic.com",
           "img": "referans/tufanorganic-com-mobil.webp",
           "alt": {
-            "tr": "tufanorganic.com web sitesinin telefon görünümü",
-            "en": "Phone view of the tufanorganic.com website",
-            "ar": "عرض الجوال لموقع tufanorganic.com"
-          }
+            "tr": "Ajans Mobil mobil uyumlu web tasarım çalışması: tufanorganic.com telefon görünümü",
+            "en": "Ajans Mobil responsive web design work: phone view of tufanorganic.com",
+            "ar": "من أعمال أجانس موبيل المتوافقة مع الجوال: عرض الهاتف لموقع tufanorganic.com"
+          },
+          "kucuk": "referans/tufanorganic-com-mobil-320.webp",
+          "kucukEn": 320
         }
       ],
       "veri": {
