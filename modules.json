@@ -2788,6 +2788,877 @@
       "path": "sss-bolunmus",
       "local": "body",
       "index": 27
+    },
+    {
+      "name": "Referans Vitrin Seçim — çiplerle seçilen tek referans sahnesi",
+      "description": "Üstte referans adı çipleri, altta seçilen referansın büyük sahnesi: dev logo/yazı logosu, sektör ve yıl, görüş metni, görüş sahibi ve bağlantı. JS yoksa tüm sahneler alt alta. Aynı anda tek müşteri anlatılır (seçim etkileşimi); her referansa vaka sunumu ağırlığı verir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "highlight",
+      "category": "referans",
+      "subCategory": "spotlight-select",
+      "tags": [
+        "referans",
+        "spotlight",
+        "select",
+        "chips",
+        "case",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1100px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Kendi markalarımız",
+          "en": "Our own brands",
+          "ar": "علاماتنا الخاصة"
+        },
+        "baslik": {
+          "tr": "Önce kendi sitelerimizde kanıtlıyoruz",
+          "en": "We prove it on our own sites first",
+          "ar": "نُثبت ذلك أولاً على مواقعنا"
+        },
+        "metin": {
+          "tr": "Dört markamızın sitesini biz tasarladık, biz yayında tutuyoruz. Birini seçin, canlı açıp inceleyin.",
+          "en": "We designed and run the sites of our four brands. Pick one and open it live.",
+          "ar": "صممنا مواقع علاماتنا الأربع ونديرها. اختر موقعاً وافتحه مباشرة."
+        },
+        "sayi": "",
+        "sayiEtiket": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ad": "Reklam Atölyesi",
+          "url": "https://reklamatolyesi.org",
+          "sektor": {
+            "tr": "Kurumsal web sitesi",
+            "en": "Corporate website",
+            "ar": "موقع مؤسسي"
+          },
+          "metin": {
+            "tr": "Gaziantep’teki tabela ve reklam ajansımızın üç dilli kurumsal sitesi.",
+            "en": "The three-language corporate site of our sign and advertising agency in Gaziantep.",
+            "ar": "الموقع المؤسسي بثلاث لغات لوكالتنا للوحات والإعلان في غازي عنتاب."
+          }
+        },
+        {
+          "ad": "Yunus Sevğane",
+          "url": "https://sevgane.com",
+          "sektor": {
+            "tr": "Kişisel web sitesi",
+            "en": "Personal website",
+            "ar": "موقع شخصي"
+          },
+          "metin": {
+            "tr": "Yapay zekâ proje liderliği üzerine beş dilli kişisel site.",
+            "en": "A personal site in five languages about AI project leadership.",
+            "ar": "موقع شخصي بخمس لغات عن قيادة مشاريع الذكاء الاصطناعي."
+          }
+        },
+        {
+          "ad": "Webyapar",
+          "url": "https://webyapar.com",
+          "sektor": {
+            "tr": "Tema sistemi",
+            "en": "Theme system",
+            "ar": "نظام قوالب"
+          },
+          "metin": {
+            "tr": "Hazır web sitesi temalarını canlı örneklerle sunan kendi sistemimiz.",
+            "en": "Our own system presenting ready-made website themes with live examples.",
+            "ar": "نظامنا الخاص الذي يعرض قوالب المواقع الجاهزة بأمثلة حية."
+          }
+        },
+        {
+          "ad": "Arge Atölyesi",
+          "url": "https://argeatolyesi.com",
+          "sektor": {
+            "tr": "Kurumsal web sitesi",
+            "en": "Corporate website",
+            "ar": "موقع مؤسسي"
+          },
+          "metin": {
+            "tr": "Yapay zekâ, görüntü işleme ve robotik alanındaki Ar-Ge markamızın kurumsal sitesi.",
+            "en": "The corporate site of our R&D brand in AI, image processing and robotics.",
+            "ar": "الموقع المؤسسي لعلامتنا في البحث والتطوير: ذكاء اصطناعي ومعالجة صور وروبوتات."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
+          "img": "logo görseli yolu (boşsa yazı logosu)",
+          "url": "iç/dış bağlantı (dış → yeni sekme)",
+          "sektor": "dil sözlüğü (sektör / iş alanı)",
+          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
+          "kisi": "dil sözlüğü (görüş sahibi)",
+          "yil": "birlikte çalışma yılı (düz metin)"
+        }
+      },
+      "id": "dk0ov5",
+      "path": "referans-vitrin-secim",
+      "local": "body",
+      "index": 28
+    },
+    {
+      "name": "Referans Sektör Sayaç — sektör lejantı, dev sayaç ve sönen logo duvarı",
+      "description": "Solda vurgu renkli yapışkan panoda dev sayı (toplam referans) ve paylı çubuklu sektör lejantı; sağda 4 sütun logo duvarı. Bir sektör seçilince sayaç o sektörün adedine sayar, etiket sektör adını alır, diğer logolar söner. JS yokken lejant durağan bir dağılım tablosudur, tüm logolar görünür. referans-sekme-sektor sektöre göre panel değiştirir, referans-sayi-duvar sabit tek sayı basar; bu modül tüm duvarı yerinde tutup seçilmeyenleri söndürür ve sayacı sektör adedine yeniden saydırır — paylı çubuk lejantı + vurgu panosu iskeleti ailede yok. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "donut_small",
+      "category": "referans",
+      "subCategory": "sector-counter",
+      "tags": [
+        "referans",
+        "sector",
+        "counter",
+        "legend",
+        "logos",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Müşteri siteleri",
+          "en": "Client sites",
+          "ar": "مواقع العملاء"
+        },
+        "baslik": {
+          "tr": "33 site, 8 sektör",
+          "en": "33 sites, 8 sectors",
+          "ar": "33 موقعاً، 8 قطاعات"
+        },
+        "metin": {
+          "tr": "Bir sektör seçin; sayaç o sektördeki sitelerin sayısına geçsin, diğerleri sönsün.",
+          "en": "Choose a sector: the counter switches to that sector and the rest fade.",
+          "ar": "اختر قطاعاً: يتحول العداد إلى عدد مواقعه وتخفت البقية."
+        },
+        "sayi": "33",
+        "sayiEtiket": {
+          "tr": "yayında tutulan site",
+          "en": "sites kept online",
+          "ar": "موقعاً منشوراً"
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "toplamEtiket": {
+          "tr": "yayında tutulan site",
+          "en": "sites kept online",
+          "ar": "موقعاً منشوراً"
+        },
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ad": "Reklam Atölyesi",
+          "url": "https://reklamatolyesi.org",
+          "sektor": {
+            "tr": "Ajans ve teknoloji",
+            "en": "Agency & technology",
+            "ar": "الوكالات والتقنية"
+          }
+        },
+        {
+          "ad": "Yunus Sevğane",
+          "url": "https://sevgane.com",
+          "sektor": {
+            "tr": "Ajans ve teknoloji",
+            "en": "Agency & technology",
+            "ar": "الوكالات والتقنية"
+          }
+        },
+        {
+          "ad": "Webyapar",
+          "url": "https://webyapar.com",
+          "sektor": {
+            "tr": "Ajans ve teknoloji",
+            "en": "Agency & technology",
+            "ar": "الوكالات والتقنية"
+          }
+        },
+        {
+          "ad": "Arge Atölyesi",
+          "url": "https://argeatolyesi.com",
+          "sektor": {
+            "tr": "Ajans ve teknoloji",
+            "en": "Agency & technology",
+            "ar": "الوكالات والتقنية"
+          }
+        },
+        {
+          "ad": "Geveze Ajans",
+          "url": "https://gevezeajans.com",
+          "sektor": {
+            "tr": "Ajans ve teknoloji",
+            "en": "Agency & technology",
+            "ar": "الوكالات والتقنية"
+          }
+        },
+        {
+          "ad": "Most Media",
+          "url": "https://mostmedia.com.tr",
+          "sektor": {
+            "tr": "Ajans ve teknoloji",
+            "en": "Agency & technology",
+            "ar": "الوكالات والتقنية"
+          }
+        },
+        {
+          "ad": "A.A. Roots İnşaat",
+          "url": "https://aaroots.com.tr",
+          "sektor": {
+            "tr": "İnşaat ve sanayi",
+            "en": "Construction & industry",
+            "ar": "البناء والصناعة"
+          }
+        },
+        {
+          "ad": "Ags Makina",
+          "url": "https://agsmakina.com",
+          "sektor": {
+            "tr": "İnşaat ve sanayi",
+            "en": "Construction & industry",
+            "ar": "البناء والصناعة"
+          }
+        },
+        {
+          "ad": "Duru Agro",
+          "url": "https://duruagro.com",
+          "sektor": {
+            "tr": "İnşaat ve sanayi",
+            "en": "Construction & industry",
+            "ar": "البناء والصناعة"
+          }
+        },
+        {
+          "ad": "Mesut Doğan Vinç",
+          "url": "https://mesutdoganvinc.com",
+          "sektor": {
+            "tr": "İnşaat ve sanayi",
+            "en": "Construction & industry",
+            "ar": "البناء والصناعة"
+          }
+        },
+        {
+          "ad": "Oğuz İnşaat",
+          "url": "https://oguzinsaat.com.tr",
+          "sektor": {
+            "tr": "İnşaat ve sanayi",
+            "en": "Construction & industry",
+            "ar": "البناء والصناعة"
+          }
+        },
+        {
+          "ad": "Alin Pistachio",
+          "url": "https://alinpistachio.com.tr",
+          "sektor": {
+            "tr": "Gıda ve mutfak",
+            "en": "Food & cuisine",
+            "ar": "الغذاء والمطبخ"
+          }
+        },
+        {
+          "ad": "Antebinici",
+          "url": "https://www.antebinici.com.tr",
+          "sektor": {
+            "tr": "Gıda ve mutfak",
+            "en": "Food & cuisine",
+            "ar": "الغذاء والمطبخ"
+          }
+        },
+        {
+          "ad": "Okyaylar Gıda",
+          "url": "https://okyaylar.com",
+          "sektor": {
+            "tr": "Gıda ve mutfak",
+            "en": "Food & cuisine",
+            "ar": "الغذاء والمطبخ"
+          }
+        },
+        {
+          "ad": "Tufan Organik",
+          "url": "https://tufanorganic.com",
+          "sektor": {
+            "tr": "Gıda ve mutfak",
+            "en": "Food & cuisine",
+            "ar": "الغذاء والمطبخ"
+          }
+        },
+        {
+          "ad": "Your Pistachio",
+          "url": "https://yourpistachio.com",
+          "sektor": {
+            "tr": "Gıda ve mutfak",
+            "en": "Food & cuisine",
+            "ar": "الغذاء والمطبخ"
+          }
+        },
+        {
+          "ad": "Atlantis Radyoloji",
+          "url": "https://atlantisradyoloji.com",
+          "sektor": {
+            "tr": "Sağlık",
+            "en": "Healthcare",
+            "ar": "الصحة"
+          }
+        },
+        {
+          "ad": "Dr. Halil İbrahim Öçalan",
+          "url": "https://drhiocalan.com",
+          "sektor": {
+            "tr": "Sağlık",
+            "en": "Healthcare",
+            "ar": "الصحة"
+          }
+        },
+        {
+          "ad": "Opr. Dr. Saffet Ulutaş",
+          "url": "https://drsaffetulutas.com",
+          "sektor": {
+            "tr": "Sağlık",
+            "en": "Healthcare",
+            "ar": "الصحة"
+          }
+        },
+        {
+          "ad": "AVD Company",
+          "url": "https://avdcompany.com",
+          "sektor": {
+            "tr": "Dış ticaret ve lojistik",
+            "en": "Trade & logistics",
+            "ar": "التجارة الخارجية والخدمات اللوجستية"
+          }
+        },
+        {
+          "ad": "Han Bros Cargo",
+          "url": "https://hanbroscargo.com",
+          "sektor": {
+            "tr": "Dış ticaret ve lojistik",
+            "en": "Trade & logistics",
+            "ar": "التجارة الخارجية والخدمات اللوجستية"
+          }
+        },
+        {
+          "ad": "Hanbros UK",
+          "url": "https://hanbroscargo.co.uk",
+          "sektor": {
+            "tr": "Dış ticaret ve lojistik",
+            "en": "Trade & logistics",
+            "ar": "التجارة الخارجية والخدمات اللوجستية"
+          }
+        },
+        {
+          "ad": "Sad İthalat",
+          "url": "https://sad-ithalat.com",
+          "sektor": {
+            "tr": "Dış ticaret ve lojistik",
+            "en": "Trade & logistics",
+            "ar": "التجارة الخارجية والخدمات اللوجستية"
+          }
+        },
+        {
+          "ad": "Malbat Pack",
+          "url": "https://malbatpack.com",
+          "sektor": {
+            "tr": "Üretim ve ambalaj",
+            "en": "Manufacturing & packaging",
+            "ar": "التصنيع والتغليف"
+          }
+        },
+        {
+          "ad": "Mep Ambalaj",
+          "url": "https://mepambalaj.com",
+          "sektor": {
+            "tr": "Üretim ve ambalaj",
+            "en": "Manufacturing & packaging",
+            "ar": "التصنيع والتغليف"
+          }
+        },
+        {
+          "ad": "Alaabo",
+          "url": "https://alaabo.company",
+          "sektor": {
+            "tr": "Üretim ve ambalaj",
+            "en": "Manufacturing & packaging",
+            "ar": "التصنيع والتغليف"
+          }
+        },
+        {
+          "ad": "Gazi Koleji",
+          "url": "https://gazikoleji.com",
+          "sektor": {
+            "tr": "Eğitim, dernek ve medya",
+            "en": "Education, associations & media",
+            "ar": "التعليم والجمعيات والإعلام"
+          }
+        },
+        {
+          "ad": "Anadolu Opera Derneği",
+          "url": "https://operadernegi.org",
+          "sektor": {
+            "tr": "Eğitim, dernek ve medya",
+            "en": "Education, associations & media",
+            "ar": "التعليم والجمعيات والإعلام"
+          }
+        },
+        {
+          "ad": "SAİB Derneği",
+          "url": "https://saibdernegi.org",
+          "sektor": {
+            "tr": "Eğitim, dernek ve medya",
+            "en": "Education, associations & media",
+            "ar": "التعليم والجمعيات والإعلام"
+          }
+        },
+        {
+          "ad": "VeRadyo",
+          "url": "https://veradyo.com.tr",
+          "sektor": {
+            "tr": "Eğitim, dernek ve medya",
+            "en": "Education, associations & media",
+            "ar": "التعليم والجمعيات والإعلام"
+          }
+        },
+        {
+          "ad": "Puro Cottone",
+          "url": "https://purocottone.com",
+          "sektor": {
+            "tr": "Moda ve perakende",
+            "en": "Fashion & retail",
+            "ar": "الأزياء والتجزئة"
+          }
+        },
+        {
+          "ad": "Ardıç Kuyumculuk",
+          "url": "https://ardickuyumculuk.com.tr",
+          "sektor": {
+            "tr": "Moda ve perakende",
+            "en": "Fashion & retail",
+            "ar": "الأزياء والتجزئة"
+          }
+        },
+        {
+          "ad": "Arsera Seramik",
+          "url": "https://arseraseramik.com",
+          "sektor": {
+            "tr": "Moda ve perakende",
+            "en": "Fashion & retail",
+            "ar": "الأزياء والتجزئة"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
+          "img": "logo görseli yolu (boşsa yazı logosu)",
+          "url": "iç/dış bağlantı (dış → yeni sekme)",
+          "sektor": "dil sözlüğü (sektör / iş alanı)",
+          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
+          "kisi": "dil sözlüğü (görüş sahibi)",
+          "yil": "birlikte çalışma yılı (düz metin)"
+        }
+      },
+      "id": "p54miu",
+      "path": "referans-sektor-sayac",
+      "local": "body",
+      "index": 29
+    },
+    {
+      "name": "Referans Tablo — sıra · ad · sektör · yıl satırları",
+      "description": "Yapışkan başlığın yanında satır satır referans listesi: sıra no, rozet, ad, sektör, yıl ve ok; üzerine gelince satır renklenir, ok kayar. Logo duvarı değil bir kayıt defteri: B2B/kamu referanslarını resmî liste ciddiyetiyle verir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "table_rows",
+      "category": "referans",
+      "subCategory": "table-list",
+      "tags": [
+        "referans",
+        "table",
+        "list",
+        "rows",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Tam liste",
+          "en": "Full list",
+          "ar": "القائمة الكاملة"
+        },
+        "baslik": {
+          "tr": "Hepsi canlı, hepsi açık",
+          "en": "All live, all open",
+          "ar": "كلها منشورة ومفتوحة"
+        },
+        "metin": {
+          "tr": "Adrese tıklayın; hızını, menüsünü ve dil değiştirmeyi kendiniz deneyin.",
+          "en": "Click an address and test the speed, menu and language switch yourself.",
+          "ar": "انقر على العنوان وجرّب السرعة والقائمة وتبديل اللغة بنفسك."
+        },
+        "sayi": "",
+        "sayiEtiket": "",
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ad": "Reklam Atölyesi",
+          "url": "https://reklamatolyesi.org",
+          "sektor": {
+            "tr": "Tabela ve reklam ajansı",
+            "en": "Sign and advertising agency",
+            "ar": "وكالة لوحات وإعلان"
+          }
+        },
+        {
+          "ad": "Yunus Sevğane",
+          "url": "https://sevgane.com",
+          "sektor": {
+            "tr": "Yapay zekâ proje liderliği, kişisel site",
+            "en": "AI project leadership, personal site",
+            "ar": "قيادة مشاريع الذكاء الاصطناعي، موقع شخصي"
+          }
+        },
+        {
+          "ad": "Webyapar",
+          "url": "https://webyapar.com",
+          "sektor": {
+            "tr": "Hazır tema sistemi",
+            "en": "Ready-made theme system",
+            "ar": "نظام قوالب جاهزة"
+          }
+        },
+        {
+          "ad": "Arge Atölyesi",
+          "url": "https://argeatolyesi.com",
+          "sektor": {
+            "tr": "Yapay zekâ ve robotik Ar-Ge",
+            "en": "AI and robotics R&D",
+            "ar": "بحث وتطوير الذكاء الاصطناعي والروبوتات"
+          }
+        },
+        {
+          "ad": "Geveze Ajans",
+          "url": "https://gevezeajans.com",
+          "sektor": {
+            "tr": "Açıkhava reklamcılığı",
+            "en": "Outdoor advertising",
+            "ar": "الإعلان الخارجي"
+          }
+        },
+        {
+          "ad": "Most Media",
+          "url": "https://mostmedia.com.tr",
+          "sektor": {
+            "tr": "Fuar hizmetleri ve asansör reklamı",
+            "en": "Trade-fair services and elevator advertising",
+            "ar": "خدمات المعارض وإعلانات المصاعد"
+          }
+        },
+        {
+          "ad": "A.A. Roots İnşaat",
+          "url": "https://aaroots.com.tr",
+          "sektor": {
+            "tr": "İnşaat",
+            "en": "Construction",
+            "ar": "البناء"
+          }
+        },
+        {
+          "ad": "Ags Makina",
+          "url": "https://agsmakina.com",
+          "sektor": {
+            "tr": "Makine imalatı",
+            "en": "Machinery manufacturing",
+            "ar": "تصنيع الآلات"
+          }
+        },
+        {
+          "ad": "Duru Agro",
+          "url": "https://duruagro.com",
+          "sektor": {
+            "tr": "Gıda makinaları",
+            "en": "Food machinery",
+            "ar": "آلات الأغذية"
+          }
+        },
+        {
+          "ad": "Mesut Doğan Vinç",
+          "url": "https://mesutdoganvinc.com",
+          "sektor": {
+            "tr": "Vinç ve forklift kiralama",
+            "en": "Crane and forklift rental",
+            "ar": "تأجير الرافعات والرافعات الشوكية"
+          }
+        },
+        {
+          "ad": "Oğuz İnşaat",
+          "url": "https://oguzinsaat.com.tr",
+          "sektor": {
+            "tr": "Beton delme ve kesme",
+            "en": "Concrete drilling and cutting",
+            "ar": "حفر وقطع الخرسانة"
+          }
+        },
+        {
+          "ad": "Alin Pistachio",
+          "url": "https://alinpistachio.com.tr",
+          "sektor": {
+            "tr": "Antep fıstığı",
+            "en": "Gaziantep pistachio",
+            "ar": "فستق غازي عنتاب"
+          }
+        },
+        {
+          "ad": "Antebinici",
+          "url": "https://www.antebinici.com.tr",
+          "sektor": {
+            "tr": "Gaziantep mutfağı",
+            "en": "Gaziantep cuisine",
+            "ar": "مطبخ غازي عنتاب"
+          }
+        },
+        {
+          "ad": "Okyaylar Gıda",
+          "url": "https://okyaylar.com",
+          "sektor": {
+            "tr": "Gıda üreticisi",
+            "en": "Food producer",
+            "ar": "منتج أغذية"
+          }
+        },
+        {
+          "ad": "Tufan Organik",
+          "url": "https://tufanorganic.com",
+          "sektor": {
+            "tr": "Organik gıda",
+            "en": "Organic food",
+            "ar": "أغذية عضوية"
+          }
+        },
+        {
+          "ad": "Your Pistachio",
+          "url": "https://yourpistachio.com",
+          "sektor": {
+            "tr": "Antep fıstığı",
+            "en": "Gaziantep pistachio",
+            "ar": "فستق غازي عنتاب"
+          }
+        },
+        {
+          "ad": "Atlantis Radyoloji",
+          "url": "https://atlantisradyoloji.com",
+          "sektor": {
+            "tr": "Teleradyoloji",
+            "en": "Teleradiology",
+            "ar": "الأشعة عن بُعد"
+          }
+        },
+        {
+          "ad": "Dr. Halil İbrahim Öçalan",
+          "url": "https://drhiocalan.com",
+          "sektor": {
+            "tr": "Ortopedi ve travmatoloji",
+            "en": "Orthopedics and traumatology",
+            "ar": "جراحة العظام والإصابات"
+          }
+        },
+        {
+          "ad": "Opr. Dr. Saffet Ulutaş",
+          "url": "https://drsaffetulutas.com",
+          "sektor": {
+            "tr": "Doktor sitesi",
+            "en": "Physician website",
+            "ar": "موقع طبيب"
+          }
+        },
+        {
+          "ad": "AVD Company",
+          "url": "https://avdcompany.com",
+          "sektor": {
+            "tr": "İthalat, ihracat ve lojistik",
+            "en": "Import, export and logistics",
+            "ar": "الاستيراد والتصدير والخدمات اللوجستية"
+          }
+        },
+        {
+          "ad": "Han Bros Cargo",
+          "url": "https://hanbroscargo.com",
+          "sektor": {
+            "tr": "Uluslararası kargo ve taşımacılık",
+            "en": "International cargo and freight",
+            "ar": "الشحن والنقل الدولي"
+          }
+        },
+        {
+          "ad": "Hanbros UK",
+          "url": "https://hanbroscargo.co.uk",
+          "sektor": {
+            "tr": "İngiltere kargo markası",
+            "en": "UK cargo brand",
+            "ar": "علامة شحن في بريطانيا"
+          }
+        },
+        {
+          "ad": "Sad İthalat",
+          "url": "https://sad-ithalat.com",
+          "sektor": {
+            "tr": "İthalat ve ihracat",
+            "en": "Import and export",
+            "ar": "الاستيراد والتصدير"
+          }
+        },
+        {
+          "ad": "Malbat Pack",
+          "url": "https://malbatpack.com",
+          "sektor": {
+            "tr": "Ambalaj",
+            "en": "Packaging",
+            "ar": "التغليف"
+          }
+        },
+        {
+          "ad": "Mep Ambalaj",
+          "url": "https://mepambalaj.com",
+          "sektor": {
+            "tr": "Ambalaj",
+            "en": "Packaging",
+            "ar": "التغليف"
+          }
+        },
+        {
+          "ad": "Alaabo",
+          "url": "https://alaabo.company",
+          "sektor": {
+            "tr": "Ayakkabı imalatı",
+            "en": "Footwear manufacturing",
+            "ar": "تصنيع الأحذية"
+          }
+        },
+        {
+          "ad": "Gazi Koleji",
+          "url": "https://gazikoleji.com",
+          "sektor": {
+            "tr": "Özel okul",
+            "en": "Private school",
+            "ar": "مدرسة خاصة"
+          }
+        },
+        {
+          "ad": "Anadolu Opera Derneği",
+          "url": "https://operadernegi.org",
+          "sektor": {
+            "tr": "Sanat derneği",
+            "en": "Arts association",
+            "ar": "جمعية فنية"
+          }
+        },
+        {
+          "ad": "SAİB Derneği",
+          "url": "https://saibdernegi.org",
+          "sektor": {
+            "tr": "İş insanları derneği",
+            "en": "Business association",
+            "ar": "جمعية رجال الأعمال"
+          }
+        },
+        {
+          "ad": "VeRadyo",
+          "url": "https://veradyo.com.tr",
+          "sektor": {
+            "tr": "Radyo",
+            "en": "Radio",
+            "ar": "راديو"
+          }
+        },
+        {
+          "ad": "Puro Cottone",
+          "url": "https://purocottone.com",
+          "sektor": {
+            "tr": "Kişiye özel terzihane",
+            "en": "Bespoke tailoring",
+            "ar": "خياطة حسب الطلب"
+          }
+        },
+        {
+          "ad": "Ardıç Kuyumculuk",
+          "url": "https://ardickuyumculuk.com.tr",
+          "sektor": {
+            "tr": "Kuyumculuk",
+            "en": "Jewellery",
+            "ar": "المجوهرات"
+          }
+        },
+        {
+          "ad": "Arsera Seramik",
+          "url": "https://arseraseramik.com",
+          "sektor": {
+            "tr": "Seramik ve banyo showroom'u",
+            "en": "Ceramic and bathroom showroom",
+            "ar": "صالة عرض السيراميك والحمامات"
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
+          "img": "logo görseli yolu (boşsa yazı logosu)",
+          "url": "iç/dış bağlantı (dış → yeni sekme)",
+          "sektor": "dil sözlüğü (sektör / iş alanı)",
+          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
+          "kisi": "dil sözlüğü (görüş sahibi)",
+          "yil": "birlikte çalışma yılı (düz metin)"
+        }
+      },
+      "id": "t48gm1",
+      "path": "referans-tablo",
+      "local": "body",
+      "index": 30
     }
   ]
 }
