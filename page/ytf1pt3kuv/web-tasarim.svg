@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Web tasarım grafiği">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C1724"/><stop offset="1" stop-color="#155A93"/></linearGradient>
+<pattern id="n" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#7DBBF5" fill-opacity=".28"/></pattern>
+<radialGradient id="r" cx=".8" cy=".15" r=".7"><stop offset="0" stop-color="#1D71B8" stop-opacity=".55"/><stop offset="1" stop-color="#1D71B8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="900" height="600" fill="url(#g)"/><rect width="900" height="600" fill="url(#n)"/><rect width="900" height="600" fill="url(#r)"/>
+<g fill="none" stroke="#7DBBF5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(45,14) scale(.9)">
+<rect x="190" y="130" width="520" height="340" rx="22" fill="#0C1724" fill-opacity=".72"/>
+<path d="M190 190h520"/><circle cx="224" cy="160" r="7" fill="#7DBBF5" stroke="none"/><circle cx="250" cy="160" r="7" fill="#7DBBF5" stroke="none" fill-opacity=".6"/><circle cx="276" cy="160" r="7" fill="#7DBBF5" stroke="none" fill-opacity=".35"/>
+<rect x="224" y="220" width="250" height="26" rx="8" fill="#1D71B8" stroke="none"/>
+<path d="M224 275h260M224 303h200"/>
+<rect x="224" y="335" width="110" height="38" rx="19" fill="#7DBBF5" stroke="none"/>
+<rect x="520" y="226" width="150" height="110" rx="14"/><path d="M520 300l42-34 34 26 26-18 48 38"/><circle cx="566" cy="254" r="9"/>
+<rect x="224" y="395" width="130" height="52" rx="12"/><rect x="370" y="395" width="130" height="52" rx="12"/><rect x="516" y="395" width="154" height="52" rx="12"/>
+<path d="M650 430l58 44 14-34 34-12z" fill="#fff" stroke="#fff" stroke-width="3"/></g></g>
+</svg>

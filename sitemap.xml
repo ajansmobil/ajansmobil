@@ -93,36 +93,6 @@
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://ajansmobil.com/tr/blog/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/blog/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/blog/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/blog/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/blog/" />
-        <lastmod>2026-11-30</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://ajansmobil.com/en/blog/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/blog/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/blog/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/blog/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/blog/" />
-        <lastmod>2026-11-30</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://ajansmobil.com/ar/blog/</loc>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/blog/" />
-        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/blog/" />
-        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/blog/" />
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/blog/" />
-        <lastmod>2026-11-30</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
         <loc>https://ajansmobil.com/tr/temalar/</loc>
         <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/temalar/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/temalar/" />
@@ -209,6 +179,36 @@
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/iletisim/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/iletisim/" />
         <lastmod>2026-11-12</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/tr/blog/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/blog/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/blog/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/blog/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/blog/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/en/blog/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/blog/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/blog/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/blog/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/blog/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/ar/blog/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/blog/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/blog/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/blog/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/blog/" />
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

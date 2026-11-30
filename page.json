@@ -52,31 +52,6 @@
       "icon": "home"
     },
     {
-      "id": "2ovtzlpkin",
-      "name": {
-        "tr": "Blog",
-        "en": "Blog",
-        "ar": "المدونة"
-      },
-      "description": {
-        "tr": "Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.",
-        "en": "Ajans Mobil blog: short, clear guides for Gaziantep businesses that make web design, mobile app and custom software decisions easier.",
-        "ar": "مدونة أجانس موبيل: مقالات إرشادية قصيرة وواضحة لشركات غازي عنتاب تسهّل قرارات تصميم المواقع وتطبيقات الجوال والبرمجيات المخصصة."
-      },
-      "path": "blog",
-      "icon": "article",
-      "category": "",
-      "status": "play",
-      "desing": {
-        "header": [],
-        "body": [
-          "vnze3j"
-        ],
-        "footer": []
-      },
-      "index": 2
-    },
-    {
       "id": "wtncguoiku",
       "name": {
         "tr": "Temalar",
@@ -101,7 +76,7 @@
         ],
         "footer": []
       },
-      "index": 3
+      "index": 2
     },
     {
       "id": "8rxlss9ncw",
@@ -128,7 +103,7 @@
         ],
         "footer": []
       },
-      "index": 4
+      "index": 3
     },
     {
       "name": {
@@ -140,7 +115,7 @@
       "category": "",
       "id": "b3tnz1e6ic",
       "path": "iletisim",
-      "index": 5,
+      "index": 4,
       "desing": {
         "header": [],
         "body": [
@@ -156,6 +131,31 @@
         "ar": "تواصل مع أجانس موبيل غازي عنتاب: راسلنا بالهاتف أو واتساب أو البريد لمشاريع تصميم المواقع وتطبيقات الجوال والبرمجيات المخصصة. نرد بعرض مكتوب."
       },
       "icon": "home"
+    },
+    {
+      "id": "2ovtzlpkin",
+      "name": {
+        "tr": "Blog",
+        "en": "Blog",
+        "ar": "المدونة"
+      },
+      "description": {
+        "tr": "Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.",
+        "en": "Ajans Mobil blog: short, clear guides for Gaziantep businesses that make web design, mobile app and custom software decisions easier.",
+        "ar": "مدونة أجانس موبيل: مقالات إرشادية قصيرة وواضحة لشركات غازي عنتاب تسهّل قرارات تصميم المواقع وتطبيقات الجوال والبرمجيات المخصصة."
+      },
+      "path": "blog",
+      "icon": "article",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "vnze3j"
+        ],
+        "footer": []
+      },
+      "index": 5
     }
   ],
   "desc": [],

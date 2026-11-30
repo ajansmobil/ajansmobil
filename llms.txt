@@ -8,10 +8,10 @@ Web: https://ajansmobil.com/tr/ · Adres: Gaziantep, Türkiye · Telefon: 0531 6
 - [Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama](https://ajansmobil.com/tr/): Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO.
 - [Dijital Hizmetlerimiz](https://ajansmobil.com/tr/hizmetlerimiz/): Gaziantep'te web tasarım, mobil uygulama, özel yazılım, SEO, ASO ve pazaryeri entegrasyonu: Ajans Mobil hizmetlerini tek sayfada inceleyin, WhatsApp'tan yazın.
 - [Kurumsal](https://ajansmobil.com/tr/hakkimizda/): Ajans Mobil, Gaziantep merkezli dijital ajans: web tasarım, mobil uygulama, özel uygulama geliştirme, SEO ve dijital pazarlama.
-- [Blog](https://ajansmobil.com/tr/blog/): Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.
 - [Temalar](https://ajansmobil.com/tr/temalar/): Hazır web sitesi temaları: ajans, restoran, klinik, emlak, hukuk, inşaat, sanayi ve e-ticaret.
 - [Referanslar](https://ajansmobil.com/tr/referanslar/): Ajans Mobil referansları: Reklam Atölyesi, Yunus Sevğane, Webyapar ve Arge Atölyesi.
 - [İletişim](https://ajansmobil.com/tr/iletisim/): Ajans Mobil Gaziantep iletişim: web tasarım, mobil uygulama ve özel yazılım projeleriniz için telefon, WhatsApp veya e-posta ile hemen bize ulaşın.
+- [Blog](https://ajansmobil.com/tr/blog/): Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.
 - [Web Tasarım](https://ajansmobil.com/tr/web-tasarim/): Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret.
 - [Mobil Uygulama](https://ajansmobil.com/tr/mobil-uygulama/): Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web/panel entegrasyonu, mağaza yayın desteği ve bakım.
 - [Özel Uygulama Geliştirme](https://ajansmobil.com/tr/ozel-uygulama-gelistirme/): Gaziantep özel yazılım ve uygulama geliştirme: işletmenize özel web tabanlı uygulamalar, yönetim panelleri, API ve entegrasyonlar.

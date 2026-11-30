@@ -10,18 +10,18 @@
         "max": "1240px",
         "bosluk": "0px",
         "yuvarlak": "18px",
-        "bg": "#FFFFFF",
-        "text": "#0C1724",
-        "muted": "#4A5A6B",
-        "kartBg": "#F3F6FA",
-        "cizgi": "#D5DEE8",
-        "accent": "#1D71B8",
-        "accentInk": "#1D71B8",
-        "accentText": "#FFFFFF",
-        "vurguBg": "#1D71B8",
-        "vurguText": "#FFFFFF",
+        "bg": "#0A1522",
+        "text": "#E8F0F8",
+        "muted": "#9FB3C8",
+        "kartBg": "#102338",
+        "cizgi": "#1E3752",
+        "accent": "#7DBBF5",
+        "accentInk": "#3C8AD6",
+        "accentText": "#0C1724",
+        "vurguBg": "#7DBBF5",
+        "vurguText": "#0C1724",
         "logoH": "46px",
-        "bgcolor": "#FFFFFF",
+        "bgcolor": "#0A1522",
         "cta_ad": "WhatsApp",
         "cta_url": "https://wa.me/905316791014",
         "tel": "0531 679 10 14",
@@ -29,7 +29,8 @@
         "ust": "",
         "baslik": "",
         "metin": "",
-        "logoimg": ""
+        "logoimg": "logo-acik.svg",
+        "maxpages": 5
       },
       "id": "f3hsb0",
       "category": "menu",
@@ -45,56 +46,7 @@
           "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
         }
       },
-      "data": [
-        {
-          "name": {
-            "tr": "Web",
-            "en": "Web",
-            "ar": "ويب"
-          },
-          "url": "web-tasarim"
-        },
-        {
-          "name": {
-            "tr": "Mobil",
-            "en": "Apps",
-            "ar": "تطبيقات"
-          },
-          "url": "mobil-uygulama"
-        },
-        {
-          "name": {
-            "tr": "Yazılım",
-            "en": "Software",
-            "ar": "برمجيات"
-          },
-          "url": "ozel-uygulama-gelistirme"
-        },
-        {
-          "name": {
-            "tr": "SEO",
-            "en": "SEO",
-            "ar": "سيو"
-          },
-          "url": "seo-hizmeti"
-        },
-        {
-          "name": {
-            "tr": "ASO",
-            "en": "ASO",
-            "ar": "ASO"
-          },
-          "url": "mobil-uygulama-seo-aso"
-        },
-        {
-          "name": {
-            "tr": "Pazaryeri",
-            "en": "Markets",
-            "ar": "منصات البيع"
-          },
-          "url": "pazaryeri-entegrasyonu"
-        }
-      ]
+      "data": []
     },
     {
       "index": 1,

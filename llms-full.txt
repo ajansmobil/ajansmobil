@@ -177,21 +177,6 @@ Web tasarım · Mobil uygulama · Özel yazılım · SEO hizmeti · Sık sorulan
 
 ---
 
-## Blog
-https://ajansmobil.com/tr/blog/
-
-Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.
-
-Blog: Web, Mobil ve Yazılım
-Ajans Mobil Blog — Web, Mobil ve Özel Yazılım Rehberleri
-Ajans Mobil blogu, Gaziantep'teki işletmelerin web sitesi, mobil uygulama ve özel yazılım kararlarını kolaylaştıran kısa rehberler yayınlar. Yazılar sade dille hazırlanır; her yazıda kararınızı kolaylaştıracak sorular ve ilgili hizmet sayfasına bağlantı bulunur.
-Kurumsal Web Sitesi Nasıl Hazırlanır? — Kurumsal web sitesi nasıl hazırlanır? Gaziantep işletmeleri için hedef, sayfa yapısı, içerik, mobil uyum ve SEO adımlarını anlatan kısa kontrol listesi.
-Mobil Uygulama mı, Mobil Uyumlu Site mi? — Mobil uygulama mı, mobil uyumlu web sitesi mi gerekir? İşletmeniz için doğru seçimi yapmanıza yardım eden, Gaziantep'ten kısa karşılaştırma rehberi.
-Özel Yazılım mı, Hazır Yazılım mı? — Özel yazılım mı, hazır yazılım mı? Karar vermeden önce sorulacak sorular ve her iki seçeneğin artı-eksileri; Gaziantep'ten sade bir rehber.
-Sorularınız için sık sorulan sorulara bakabilir ya da bize yazabilirsiniz .
-
----
-
 ## Temalar
 https://ajansmobil.com/tr/temalar/
 
@@ -302,6 +287,21 @@ Mesajınızı okur, gerekirse birkaç soruyla ihtiyacınızı netleştiririz. Ar
 Evet. Görüşmeler telefon, WhatsApp ve e-posta ile yürütülebildiği için farklı şehirlerdeki işletmelerle de çalışabiliriz.
 05 Hizmetlerin ayrıntısını nereden görebilirim?
 <a href="/tr/web-tasarim/">Web tasarım</a>, <a href="/tr/mobil-uygulama/">mobil uygulama</a>, <a href="/tr/ozel-uygulama-gelistirme/">özel yazılım</a> ve <a href="/tr/seo-hizmeti/">SEO</a> sayfalarına ya da <a href="/tr/sss/">sık sorulan sorulara</a> bakabilirsiniz.
+
+---
+
+## Blog
+https://ajansmobil.com/tr/blog/
+
+Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.
+
+Blog: Web, Mobil ve Yazılım
+Ajans Mobil Blog — Web, Mobil ve Özel Yazılım Rehberleri
+Ajans Mobil blogu, Gaziantep'teki işletmelerin web sitesi, mobil uygulama ve özel yazılım kararlarını kolaylaştıran kısa rehberler yayınlar. Yazılar sade dille hazırlanır; her yazıda kararınızı kolaylaştıracak sorular ve ilgili hizmet sayfasına bağlantı bulunur.
+Kurumsal Web Sitesi Nasıl Hazırlanır? — Kurumsal web sitesi nasıl hazırlanır? Gaziantep işletmeleri için hedef, sayfa yapısı, içerik, mobil uyum ve SEO adımlarını anlatan kısa kontrol listesi.
+Mobil Uygulama mı, Mobil Uyumlu Site mi? — Mobil uygulama mı, mobil uyumlu web sitesi mi gerekir? İşletmeniz için doğru seçimi yapmanıza yardım eden, Gaziantep'ten kısa karşılaştırma rehberi.
+Özel Yazılım mı, Hazır Yazılım mı? — Özel yazılım mı, hazır yazılım mı? Karar vermeden önce sorulacak sorular ve her iki seçeneğin artı-eksileri; Gaziantep'ten sade bir rehber.
+Sorularınız için sık sorulan sorulara bakabilir ya da bize yazabilirsiniz .
 
 ---
 
