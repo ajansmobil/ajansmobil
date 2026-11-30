@@ -32,6 +32,31 @@
       }
     },
     {
+      "id": "xmqcwf3amt",
+      "name": {
+        "tr": "Reklam Ajansı",
+        "en": "Advertising Agency",
+        "ar": "وكالة إعلانات"
+      },
+      "description": {
+        "tr": "Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, fotoğraf ve dijital reklam tek ekipten. Kapsamı birlikte belirleyelim.",
+        "en": "Ajans Mobil is an advertising agency in Gaziantep: brand language, ad copy and visuals, social media, photography and digital ads handled by one team.",
+        "ar": "أجانس موبيل وكالة إعلانات في غازي عنتاب: لغة العلامة ونصوص الإعلانات وتصاميمها ووسائل التواصل والتصوير والإعلان الرقمي من فريق واحد."
+      },
+      "path": "reklam-ajansi",
+      "icon": "campaign",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
       "id": "zh2u4fbto0",
       "name": {
         "tr": "Mobil Uygulama",
@@ -55,7 +80,7 @@
         ],
         "footer": []
       },
-      "index": 1,
+      "index": 2,
       "img": "mobil1.webp"
     },
     {
@@ -82,7 +107,7 @@
         ],
         "footer": []
       },
-      "index": 2,
+      "index": 3,
       "img": "ozel1.webp"
     },
     {
@@ -96,7 +121,7 @@
       "id": "h9f506txbw",
       "url": "",
       "path": "seo-hizmeti",
-      "index": 3,
+      "index": 4,
       "icon": "home",
       "desing": {
         "header": [],
@@ -138,7 +163,7 @@
         ],
         "footer": []
       },
-      "index": 4
+      "index": 5
     },
     {
       "id": "83nnve4vj9",
@@ -164,7 +189,7 @@
         ],
         "footer": []
       },
-      "index": 5
+      "index": 6
     },
     {
       "name": {
@@ -177,7 +202,7 @@
       "id": "atv4542pic",
       "url": "",
       "path": "reklam-yonetimi",
-      "index": 6,
+      "index": 7,
       "desing": {
         "header": [],
         "body": [],
@@ -203,7 +228,7 @@
       "id": "w7pm6byfyq",
       "url": "",
       "path": "sosyal-media",
-      "index": 7,
+      "index": 8,
       "icon": "home",
       "desing": {
         "header": [],
@@ -229,7 +254,7 @@
       "id": "p6okllk1m0",
       "url": "",
       "path": "fotograf-cekimi",
-      "index": 8,
+      "index": 9,
       "icon": "home",
       "desing": {
         "header": [],
@@ -243,6 +268,31 @@
         "en": "Product and promotional photography in Gaziantep: professionally edited images for your website, social media and print material, matched to your brand.",
         "ar": "تصوير المنتجات والتصوير الترويجي في غازي عنتاب: صور احترافية معدّلة للموقع الإلكتروني ووسائل التواصل والمطبوعات وتناسب علامتك التجارية."
       }
+    },
+    {
+      "id": "0dm38qk1o7",
+      "name": {
+        "tr": "Gaziantep Dijital Ajans",
+        "en": "Digital Agency in Gaziantep",
+        "ar": "وكالة رقمية في غازي عنتاب"
+      },
+      "description": {
+        "tr": "Gaziantep dijital ajans arıyorsanız: hangi işletme hangi dijital işle başlamalı, iç pazar ve ihracat için ne değişir, ajansla çalışma nasıl yürür?",
+        "en": "Looking for a digital agency in Gaziantep? Which digital work to start with, what changes for local and export sales, and how working together runs.",
+        "ar": "تبحث عن وكالة رقمية في غازي عنتاب؟ بأي عمل رقمي تبدأ، وما الذي يختلف بين السوق المحلي والتصدير، وكيف يسير العمل معنا."
+      },
+      "path": "gaziantep-dijital-ajans",
+      "icon": "campaign",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 10
     }
   ],
   "desc": [],

@@ -243,6 +243,36 @@
         <priority>0.8</priority>
     </url>
     <url>
+        <loc>https://ajansmobil.com/tr/reklam-ajansi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/reklam-ajansi/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/en/reklam-ajansi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/reklam-ajansi/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/ar/reklam-ajansi/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/reklam-ajansi/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/reklam-ajansi/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://ajansmobil.com/tr/mobil-uygulama/</loc>
         <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/mobil-uygulama/" />
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/mobil-uygulama/" />
@@ -428,7 +458,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/sosyal-media/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/sosyal-media/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/sosyal-media/" />
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -438,7 +468,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/sosyal-media/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/sosyal-media/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/sosyal-media/" />
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -448,7 +478,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/sosyal-media/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/sosyal-media/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/sosyal-media/" />
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -458,7 +488,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/fotograf-cekimi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/fotograf-cekimi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/fotograf-cekimi/" />
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -468,7 +498,7 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/fotograf-cekimi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/fotograf-cekimi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/fotograf-cekimi/" />
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -478,7 +508,37 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/fotograf-cekimi/" />
         <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/fotograf-cekimi/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/fotograf-cekimi/" />
-        <lastmod>2026-11-26</lastmod>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/tr/gaziantep-dijital-ajans/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/gaziantep-dijital-ajans/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/en/gaziantep-dijital-ajans/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/gaziantep-dijital-ajans/" />
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://ajansmobil.com/ar/gaziantep-dijital-ajans/</loc>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/gaziantep-dijital-ajans/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/gaziantep-dijital-ajans/" />
+        <lastmod>2026-11-30</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

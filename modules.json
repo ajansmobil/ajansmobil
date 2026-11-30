@@ -853,9 +853,9 @@
       "desing": {
         "max": "1320px",
         "hakkinda": {
-          "tr": "Gaziantep merkezli web, mobil ve özel uygulama geliştirme ajansı.",
-          "en": "Gaziantep-based web, mobile and custom application development agency.",
-          "ar": "وكالة في غازي عنتاب لتطوير المواقع وتطبيقات الجوال والتطبيقات المخصصة."
+          "tr": "Gaziantep merkezli web tasarım, yazılım ve reklam ajansı.",
+          "en": "Gaziantep-based web design, software and advertising agency.",
+          "ar": "وكالة تصميم مواقع وبرمجيات وإعلانات مقرها غازي عنتاب."
         },
         "tel": "0531 679 10 14",
         "eposta": "info@ajansmobil.com",
@@ -1852,9 +1852,9 @@
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
         "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
         "baslik": {
-          "tr": "Altı alanda, baştan sona aynı ekip",
-          "en": "Six areas, one team from start to finish",
-          "ar": "ستة مجالات وفريق واحد من البداية إلى النهاية"
+          "tr": "Yedi alanda, baştan sona aynı ekip",
+          "en": "Seven areas, one team from start to finish",
+          "ar": "سبعة مجالات وفريق واحد من البداية إلى النهاية"
         },
         "metin": {
           "tr": "İhtiyacınızı seçin; kapsamı, süreci ve teslimatı sayfasında okuyun.",
@@ -1875,6 +1875,19 @@
             "ar": "مواقع شركات وتعريفية وتجارة إلكترونية تعمل بسلاسة على الجوال وجاهزة لمحركات البحث."
           },
           "url": "web-tasarim"
+        },
+        {
+          "baslik": {
+            "tr": "Reklam ajansı",
+            "en": "Advertising agency",
+            "ar": "وكالة إعلانات"
+          },
+          "metin": {
+            "tr": "Marka dili, reklam metni ve görseli, sosyal medya ve dijital reklam.",
+            "en": "Brand language, ad copy and visuals, social media and digital ads.",
+            "ar": "لغة العلامة ونصوص الإعلانات وتصاميمها ووسائل التواصل والإعلان الرقمي."
+          },
+          "url": "reklam-ajansi"
         },
         {
           "baslik": {
@@ -3960,9 +3973,9 @@
         "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
         "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
         "baslik": {
-          "tr": "Web, mobil ve özel uygulama odaklı dijital hizmetler",
-          "en": "Digital services focused on web, mobile and custom apps",
-          "ar": "خدمات رقمية تركز على الويب والجوال والتطبيقات المخصصة"
+          "tr": "Web, mobil, yazılım ve reklam hizmetleri",
+          "en": "Web, mobile, software and advertising services",
+          "ar": "خدمات الويب والجوال والبرمجيات والإعلان"
         },
         "metin": {
           "tr": "İhtiyacınıza uygun hizmeti seçin; ayrıntı için sayfasına geçin.",
@@ -3983,6 +3996,19 @@
             "ar": "مواقع شركات وتعريفية وتجارة إلكترونية؛ متجاوبة وسريعة وجاهزة لمحركات البحث."
           },
           "url": "web-tasarim"
+        },
+        {
+          "baslik": {
+            "tr": "Reklam ajansı",
+            "en": "Advertising agency",
+            "ar": "وكالة إعلانات"
+          },
+          "metin": {
+            "tr": "Marka dili, reklam metni ve görseli, sosyal medya ve dijital reklam.",
+            "en": "Brand language, ad copy and visuals, social media and digital ads.",
+            "ar": "لغة العلامة ونصوص الإعلانات وتصاميمها ووسائل التواصل والإعلان الرقمي."
+          },
+          "url": "reklam-ajansi"
         },
         {
           "baslik": {

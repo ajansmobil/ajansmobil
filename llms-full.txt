@@ -42,10 +42,12 @@ antebinici.com.tr Gaziantep mutfağı
 Your Pistachio
 yourpistachio.com Antep fıstığı
 Tüm referanslar
-Altı alanda, baştan sona aynı ekip
+Yedi alanda, baştan sona aynı ekip
 İhtiyacınızı seçin; kapsamı, süreci ve teslimatı sayfasında okuyun.
 Web tasarım
 Kurumsal site, tanıtım sitesi ve e-ticaret; telefonda sorunsuz açılır, arama motorlarına hazır kurulur.
+Reklam ajansı
+Marka dili, reklam metni ve görseli, sosyal medya ve dijital reklam.
 Mobil uygulama
 Flutter ile tek koddan iOS ve Android; mağaza yayını dahil.
 Özel yazılım
@@ -119,11 +121,15 @@ Sosyal medya yönetimi ve dijital reklam
 Grafik tasarım ve fotoğraf çekimi
 Temalar ve referanslar
 Hazır düzenle başlamak için temalar sayfasına ve Webyapar tema kataloğuna bakın. Yayındaki kendi sitelerimiz referanslar sayfasında.
+Reklam, uygulama ve yazılımı birlikte düşünün
+Markanızın dili ve görseli için Gaziantep reklam ajansı sayfamıza, telefonda çalışan müşteri ve saha uygulamaları için mobil uygulama geliştirme sayfamıza, sipariş ve teklif takibi için özel yazılım sayfamıza bakın. Hangisiyle başlayacağınızdan emin değilseniz Gaziantep dijital ajans rehberi durumunuza göre ilk adımı gösterir.
 Projenizi anlatmak için iletişim sayfamızdan , telefon veya WhatsApp ile 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden bize ulaşabilirsiniz.
-Web, mobil ve özel uygulama odaklı dijital hizmetler
+Web, mobil, yazılım ve reklam hizmetleri
 İhtiyacınıza uygun hizmeti seçin; ayrıntı için sayfasına geçin.
 Web tasarım
 Kurumsal site, tanıtım sitesi ve e-ticaret; mobil uyumlu, hızlı ve arama motorlarına hazır.
+Reklam ajansı
+Marka dili, reklam metni ve görseli, sosyal medya ve dijital reklam.
 Mobil uygulama
 Flutter ile iOS ve Android uygulamaları; mağaza yayını ve bakım dahil.
 Özel uygulama geliştirme
@@ -403,6 +409,21 @@ Kullanabileceğimiz fotoğraflar
 Alan adı bilgisi (yoksa seçimde yardımcı oluruz)
 Hazır temayla başlamak isterseniz
 Kendi tema sistemimiz Webyapar'da hazır web sitesi temalarını ve sektör örneklerini canlı inceleyebilirsiniz. Seçtiğiniz temayı logo, renk ve metninize göre uyarlarız; ayrıntı temalar sayfasında. Yayındaki kendi sitelerimiz için referanslar sayfasına bakın.
+Web sitesi fiyatını ne belirler?
+İki sitenin fiyatı görünüşten çok kapsamdan ayrılır. Teklifi şu kalemlere göre yazarız; siz de aldığınız teklifleri bu listeyle karşılaştırabilirsiniz.
+Sayfa ve içerik: kaç sayfa var, metinleri kim yazıyor, fotoğraf hazır mı?
+Dil sayısı: her dil ayrı metin, ayrı kontrol ve Arapçada ayrı yerleşim demektir.
+Tasarım yolu: hazır temayı uyarlamak, sıfırdan özel tasarımdan daha kısa sürer.
+İşlev: sepet, üyelik, randevu, ödeme ya da muhasebe bağlantısı geliştirme ister.
+Taşıma: eski sitedeki içerik ve adreslerin korunması, yönlendirmelerin yazılması.
+Yıllık giderler: alan adı, barındırma ve bakım ayrı satırda yazılmalı.
+Web tasarım firması seçerken ne sorulmalı?
+Alan adı ve barındırma kimin adına kayıtlı olacak?
+İçeriği kendim güncelleyebilir miyim, gösterir misiniz?
+Site telefonda kaç saniyede açılıyor, yayındaki bir örnekte ölçebilir miyiz?
+Bakım bittiğinde site çalışmaya devam eder mi?
+Yedek kimde, ne sıklıkla alınıyor?
+Reklam ve marka tarafını da aynı ekipten almak isterseniz Gaziantep reklam ajansı sayfasına, hangi işle başlayacağınızdan emin değilseniz dijital ajans rehberine bakın.
 İlgili hizmetler
 SEO hizmeti · Pazaryeri entegrasyonu · Özel yazılım
 Projenizi konuşalım
@@ -468,6 +489,70 @@ WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
+## Reklam Ajansı
+https://ajansmobil.com/tr/reklam-ajansi/
+
+Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, fotoğraf ve dijital reklam tek ekipten.
+
+Gaziantep Reklam Ajansı
+Markanızın sözü, görseli ve yayını aynı masada
+Ajans Mobil, Gaziantep'te markaların reklam dilini kuran, reklam metnini ve görselini hazırlayan, bunları sosyal medya ve dijital kanallarda yayına taşıyan bir reklam ajansıdır. Aynı ekip web sitesi ve yazılım da geliştirdiği için reklamı gören kişinin geldiği sayfa, formu ve WhatsApp düğmesi de planın içindedir.
+Reklam ajansı ne yapar?
+Reklam ajansı, satmak istediğiniz ürünün kime, hangi cümleyle ve hangi kanalda anlatılacağına karar verir; sonra o cümleyi görsele, videoya, gönderiye ve sayfaya dönüştürür. İş yalnız afiş çizmek değildir. Önce tek bir hedef seçilir: telefon mu çalsın, teklif formu mu dolsun, mağazaya mı gelinsin? Metin, görsel ve bütçe o hedefe göre şekillenir.
+Kapsam: hangi işleri üstleniyoruz?
+Marka dili ve görsel düzen: logo kullanımı, renk, yazı tipi ve hitap biçimi. Her gönderinin aynı markadan çıktığı anlaşılır.
+Reklam metni ve kreatif: kampanya fikri, başlık, açıklama, görsel ve kısa video tasarımı.
+Sosyal medya: aylık içerik planı, gönderi ve hikâye üretimi, hesap yönetimi. Ayrıntısı sosyal medya yönetimi sayfasında.
+Dijital reklam: Google Ads ve Instagram/Facebook reklamlarının kurulumu, izlenmesi ve raporu. Ayrıntısı dijital reklam yönetimi sayfasında.
+Fotoğraf: ürün, mekân ve ekip için tanıtım çekimi .
+Reklamın indiği sayfa: kampanyaya özel açılış sayfası ya da kurumsal web sitesi .
+Reklam ajansı mı, reklam yönetimi mi?
+İkisi sık karışır. Reklam yönetimi, açılmış bir reklam hesabının kurulumu, bütçe takibi ve raporudur. Reklam ajansı işi daha erken başlar: ne söyleneceği, hangi görselin kullanılacağı ve markanın nasıl görüneceği burada belirlenir. Elinizde hazır marka dili ve görsel varsa yalnız reklam yönetimi yeterli olabilir; yoksa reklam bütçesi harcamadan önce bu hazırlığı öneririz.
+Süreç: işe nasıl başlıyoruz?
+Kısa görüşme: ürününüzü, müşterinizi ve bugüne kadar denediklerinizi dinleriz.
+Yazılı özet: hedef, kitle, ana mesaj ve kanallar tek sayfada toplanır; onayınız olmadan üretime geçilmez.
+İlk kreatifler: metin ve görsel taslakları gönderilir, düzeltmeler birlikte yapılır.
+Yayın: sayfalar, hesaplar ve gönderiler hazırlanır. Ücretli reklam yalnız sizin onayladığınız bütçeyle ve sizin hesabınızda açılır.
+Ölçüm: gelen arama, mesaj ve form izlenir; işe yaramayan içerik değiştirilir.
+Teslimatlar
+Hedef, kitle ve ana mesajı içeren yazılı özet
+Kanal boyutlarına uyarlanmış görseller ve açık dosyaların kapsamda belirtilen biçimi
+Reklam metinleri: başlık, açıklama ve çağrı cümleleri
+Aylık içerik takvimi (sosyal medya kapsamdaysa)
+Ne yayınlandı, ne ölçüldü, sırada ne var: düzenli rapor
+Gaziantep'teki işletmeler için ne değişir?
+Gaziantep'te aynı firma hem şehir içindeki müşteriye hem yurt dışındaki alıcıya satış yapabilir. Bu iki kitleye aynı cümleyle ulaşılmaz. İç pazara Türkçe ve WhatsApp odaklı, ihracat için İngilizce ve Arapça ürün anlatımı odaklı ayrı metinler hazırlarız. Arapça işlerde sağdan sola yerleşim tasarımın başından hesaba katılır; metin sonradan yapıştırılmaz.
+Reklam ajansı seçerken sorulacak beş soru
+Reklam hesabı ve sosyal medya hesapları kimin adına açılıyor, ayrılırsanız size kalıyor mu?
+Reklam bütçesi ile ajans ücreti ayrı kalemler olarak mı yazılıyor?
+Görsellerin kullanım hakkı ve açık dosyaları teslim ediliyor mu?
+Rapor neyi gösteriyor: yalnız beğeniyi mi, gelen arama ve mesajı da mı?
+Reklamın gideceği sayfayı kim hazırlıyor, kim hızlı tutuyor?
+Bu soruların yanıtını teklif aşamasında yazılı isteyin; bizden de isteyin. Yayındaki işlerimizi referanslar sayfasında görebilirsiniz.
+Başlarken sizden beklediklerimiz
+Logo ve varsa marka kuralları
+Öne çıkarmak istediğiniz ürün ya da hizmet
+Kullanılabilir fotoğraflar
+Müşterinizin en çok sorduğu üç soru
+İlgili hizmetler
+Dijital reklam yönetimi · Sosyal medya yönetimi · Fotoğraf çekimi · Web tasarım · SEO · Gaziantep dijital ajans
+Projenizi konuşalım
+İletişim sayfamızdan , WhatsApp veya telefonla 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden yazın; kapsamı yazılı olarak gönderelim.
+Sık sorulan sorular
+Reklam vermeden de sizinle çalışabilir miyiz?
+Evet. Marka dili, görsel üretimi, sosyal medya ve web sitesi ücretli reklam olmadan da yürütülür. Ücretli reklam ayrı bir karardır ve bütçesini siz belirlersiniz.
+Reklam hesapları kimin adına açılıyor?
+Hesaplar sizin adınıza açılır ya da mevcut hesabınıza yetki verilir. İş bittiğinde hesap ve geçmişi sizde kalır.
+Sonuç garantisi veriyor musunuz?
+Hayır. Sıralama, satış ya da takipçi sayısı garantisi vermeyiz; neyin yayınlandığını ve neyin ölçüldüğünü düzenli olarak raporlarız.
+Yalnız tasarım hizmeti alabilir miyim?
+Evet. Tek bir kampanyanın görselleri ya da sosyal medya şablonları gibi sınırlı kapsamlı işler de alırız.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
+
+---
+
 ## Mobil Uygulama
 https://ajansmobil.com/tr/mobil-uygulama/
 
@@ -504,6 +589,11 @@ Varsa web sitesi, panel ya da muhasebe bağlantı bilgileri
 Geliştirici hesapları için firma bilgileri (hesaplar sizin adınıza açılır)
 Gaziantep'teki işletmeler için
 Gaziantep'te saha ekibi, bayi ağı ya da perakende müşterisi olan işletmeler için sipariş, randevu ve iş takibi gibi akışları telefona taşırız. Görüşmeler telefon, WhatsApp veya e-posta üzerinden yürütülebilir.
+Uygulamadan önce cevaplanacak üç soru
+Kullanıcı uygulamayı ayda kaç kez açacak? Nadir kullanılacaksa mobil uyumlu site yeterli olabilir.
+Bildirim, kamera, konum ya da internetsiz çalışma gerekiyor mu?
+Veriyi kim girecek, kim yönetecek? Yönetim paneli çoğu zaman uygulamanın yarısıdır.
+Kararsızsanız uygulama mı, mobil uyumlu site mi yazısına ya da Gaziantep dijital ajans rehberine bakın.
 İlgili hizmetler
 Mobil uygulama SEO (ASO) · Özel yazılım · Web tasarım
 Projenizi konuşalım
@@ -567,6 +657,8 @@ Bağlanması gereken sistemlerin listesi
 Öncelik sırası: önce hangi sorun çözülmeli?
 Gaziantep'teki işletmeler için
 Gaziantep'te üretim, toptan ticaret ve hizmet işletmelerinin sipariş, teklif, stok ve müşteri takibini tek ekranda toplayan çözümler geliştiririz. İş akışını sizden dinleyip ekranları ona göre planlarız.
+İlk sürüme ne girmeli?
+En çok zaman kaybettiren tek iş seçilir ve önce o çalışır hâle getirilir. Rapor ekranı, ek yetkiler ve otomasyonlar ikinci aşamaya bırakılır; böylece ekip eski düzenle yeni düzen arasında uzun süre kalmaz. Hazır ürünle özel geliştirme arasında kaldıysanız özel yazılım mı, hazır yazılım mı yazısı karşılaştırma listesi verir. Şehirdeki öbür hizmetler için Gaziantep dijital ajans sayfası başlangıç noktasıdır.
 İlgili hizmetler
 Mobil uygulama · Pazaryeri entegrasyonu · Web tasarım
 Projenizi konuşalım
@@ -633,6 +725,8 @@ Müşterilerinizin telefonda en çok sorduğu sorular
 Daha önce yapılan SEO çalışmaları varsa bilgisi
 Gaziantep'teki işletmeler için
 Gaziantep'te hizmet veren bir işletme için «hizmet + Gaziantep» aramaları, ilçe adları ve yol tarifi soruları önemlidir. Hizmet sayfalarını, iletişim bilgilerini ve işletme profilini aynı ada, adrese ve telefona göre düzenleriz.
+İlk ayda neye bakılır?
+Önce Google'ın hangi sayfalarınızı dizine aldığına, hangi aramalarda göründüğünüze ve bu aramaların doğru sayfaya gidip gitmediğine bakarız. Aynı arama için birden çok sayfa yarışıyorsa konular ayrılır. Yeni yazı üretmek çoğu zaman üçüncü adımdır. Marka adının dış kaynaklarda tutarlı geçmesi de görünürlüğü etkiler; bu taraf reklam ajansı çalışmasıyla birlikte yürür. Nereden başlanacağı belirsizse Gaziantep dijital ajans rehberi durum durum ilk adımı gösterir.
 İlgili hizmetler
 Web tasarım · Mobil uygulama SEO (ASO) · Pazaryeri entegrasyonu
 Projenizi konuşalım
@@ -797,8 +891,17 @@ Hedef kitle ve reklam metinleri hazırlanır.
 Kampanya yayınlanır ve izlenir.
 Sonuçlara göre ayarlanır ve raporlanır.
 Reklamın gideceği sayfanın hazır olması önemlidir; web tasarım ve SEO çalışmaları reklam sonuçlarını destekler.
+Reklama başlamadan önce kontrol edilecekler
+Sayfa: reklamdaki söz ile açılan sayfanın ilk cümlesi aynı şeyi söylüyor mu?
+İletişim: telefon, WhatsApp ve form telefondan tek dokunuşla çalışıyor mu?
+Ölçüm: arama, mesaj ve form gönderimi sayılıyor mu? Sayılmayan sonuç iyileştirilemez.
+Dışlama: iş arayan, ücretsiz arayan gibi ilgisiz aramalar baştan çıkarıldı mı?
+Google mı, sosyal medya mı?
+Google arama reklamı, ürünü zaten arayan kişiye ulaşır; talep varsa iyi çalışır. Instagram ve Facebook, ürünü henüz aramayan ama ilgilenebilecek kişiye gösterir; görsel gücü önemlidir. Yeni bir ürün önce tanıtılmalı, acil bir hizmet önce aranan yerde olmalıdır. İkisini birden küçük bütçeye bölmek yerine biriyle başlayıp ölçmeyi öneririz. Marka dili ve görsel hazır değilse önce reklam ajansı çalışması gerekir.
+Bütçe ve hesap kime ait?
+Reklam harcaması doğrudan sizin hesabınızdan platforma ödenir, yönetim ücreti ayrı yazılır. Hesap sizin adınıza kayıtlı kalır. Kampanya, onayladığınız günlük sınırın üzerine çıkarılmaz.
 İlgili hizmetler
-Sosyal medya yönetimi · Ürün ve tanıtım fotoğrafı · Web tasarım · SEO hizmeti
+Sosyal medya yönetimi · Ürün ve tanıtım fotoğrafı · Web tasarım · SEO hizmeti · Reklam ajansı
 Sık sorulan sorular
 Hangi reklam platformlarında çalışıyorsunuz?
 Google Ads arama ve görüntülü reklam kampanyaları ile Instagram ve Facebook reklamlarını kurar ve yönetiriz.
@@ -834,8 +937,18 @@ Aylık içerik takvimi hazırlanır.
 Görseller ve metinler üretilip yayınlanır.
 Etkileşim izlenir ve aylık raporlanır.
 Sosyal medya, web sitenizle birlikte çalıştığında daha güçlüdür; ziyaretçiyi web sitenize ve iletişim sayfanıza yönlendiririz.
+Hangi hesap hangi iş için?
+Instagram: ürünü görünen, mağaza ve perakende ağırlıklı işletmeler.
+LinkedIn: toptan satış, ihracat ve kurumsal alıcıya çalışan üreticiler.
+TikTok ve kısa video: üretim aşaması, önce-sonra ve kullanım anlatımı.
+Facebook: yerel topluluk, etkinlik duyurusu ve mevcut müşteriyle temas.
+Her hesabı açmak zorunda değilsiniz. Düzenli yürütülen bir hesap, yarım bırakılmış dört hesaptan iyidir.
+Bir aylık içerik nasıl dağılır?
+Takvimi üç başlığa böleriz: ürün ya da hizmeti anlatan içerik, müşterinin sorusunu yanıtlayan içerik ve işin mutfağını gösteren içerik. Satış gönderisi her gün paylaşılmaz; önce merak edilen yanıtlanır. Bayram, fuar ve sezon gibi tarihler ay başında takvime girer, son gün aceleyle tasarım yapılmaz.
+Yorum ve mesajlar
+Fiyat, stok ve randevu soruları için ortak yanıt metni hazırlanır. Şikâyet niteliğindeki mesajlar yanıtlanmadan size iletilir. Takipçi satın alma ya da otomatik beğeni kullanmayız. Görsel dil baştan kurulacaksa reklam ajansı sayfasındaki marka adımıyla başlarız.
 İlgili hizmetler
-Dijital reklam yönetimi · Ürün ve tanıtım fotoğrafı · Web tasarım
+Dijital reklam yönetimi · Ürün ve tanıtım fotoğrafı · Web tasarım · Reklam ajansı
 Sık sorulan sorular
 Hangi sosyal medya hesaplarını yönetiyorsunuz?
 Instagram, Facebook, LinkedIn ve TikTok gibi hesaplarda içerik planlama, tasarım ve yayın işlerini üstleniriz.
@@ -870,8 +983,17 @@ Nasıl ilerliyoruz?
 Çekim planlanır ve yapılır.
 Görseller düzenlenir ve ilgili boyutlarda teslim edilir.
 Fotoğrafları web sitenizde ve sosyal medya hesaplarınızda kullanıma hazır teslim ederiz.
+Çekim türüne göre hazırlık
+Ürün: ürünler temiz, etiketsiz ve varyantlarıyla hazır olmalı; pazaryeri için düz zemin, site için kullanım hâli ayrı planlanır.
+Mekân: çekim saati ışığa göre seçilir, alan önceden boşaltılır.
+Ekip: kıyafet rengi ve arka plan önceden kararlaştırılır; herkesin görüntü izni alınır.
+Gıda: tabaklar çekim sırasına göre hazırlanır, bekleyen ürün tekrar çekilmez.
+Aynı çekimden kaç farklı görsel çıkar?
+Kadrajı baştan geniş planlarsak bir kare site manşetinde yatay, gönderide kare, hikâyede dikey kullanılabilir. Bu yüzden çekim listesini yalnız ürün adıyla değil, kullanılacağı yerle birlikte yazarız. Yazı gelecek boşluk da kadrajda bırakılır.
+Dosya teslimi ve kullanım
+Web için hafif WebP/JPEG, baskı için yüksek çözünürlüklü dosya ayrı klasörlerde verilir. Dosya adları ürün adına göre düzenlenir; bu hem arşivde bulmayı hem görsel aramayı kolaylaştırır. Kampanya görseline dönüşecek kareler reklam ajansı ekibince metinle birlikte tasarlanır.
 İlgili hizmetler
-Sosyal medya yönetimi · Dijital reklam yönetimi · Web tasarım
+Sosyal medya yönetimi · Dijital reklam yönetimi · Web tasarım · Reklam ajansı
 Sık sorulan sorular
 Hangi tür fotoğraf çekimleri yapıyorsunuz?
 Ürün fotoğrafı, mekân ve ekip tanıtım fotoğrafı ile sosyal medya için içerik çekimi yapıyoruz.
@@ -879,6 +1001,56 @@ Fotoğraflar hangi biçimde teslim ediliyor?
 Görseller web ve sosyal medya boyutlarına göre düzenlenir; web için hafifletilerek kullanıma hazır teslim edilir.
 Çekim öncesinde neler planlanıyor?
 Çekimin amacı ve kullanılacağı mecralar (web sitesi, sosyal medya, katalog) belirlenir; ışık ve kadraj planı buna göre hazırlanır.
+
+---
+
+## Gaziantep Dijital Ajans
+https://ajansmobil.com/tr/gaziantep-dijital-ajans/
+
+Gaziantep dijital ajans arıyorsanız: hangi işletme hangi dijital işle başlamalı, iç pazar ve ihracat için ne değişir, ajansla çalışma nasıl yürür?
+
+Gaziantep Dijital Ajans
+Önce hangi işin gerektiğini bulalım
+Ajans Mobil, Gaziantep merkezli bir dijital ajanstır: web sitesi, mobil uygulama, özel yazılım, SEO, sosyal medya ve dijital reklam işlerini tek ekip yürütür. Bu sayfa hizmet listesi değil, başlangıç rehberidir. İşletmenizin durumuna göre hangi işin önce yapılması gerektiğini ve hangisinin bekleyebileceğini anlatır.
+Durumunuza göre ilk adım
+Siteniz yok ya da telefonda açılmıyor: ilk iş web tasarım . Reklam, sosyal medya ve SEO bu sayfaya insan gönderir; sayfa yoksa çaba boşa gider.
+Siteniz var ama aramada görünmüyor: SEO ölçümüyle başlayın. Sorun bazen içerikte, bazen yalnız teknik bir ayardadır.
+Marka tutarsız görünüyor: her gönderi farklı renkte, her katalog farklı dildeyse reklam ajansı çalışması önce gelir.
+Siparişler mesaj gruplarında kayboluyor: pazarlamadan önce iş akışı düzeltilmeli. Özel yazılım ya da mobil uygulama burada devreye girer.
+Pazaryerlerinde satıyorsunuz: ürün ve stok iki yerde ayrı tutuluyorsa pazaryeri entegrasyonu zaman kazandırır.
+Gaziantep'te sektöre göre ne değişir?
+Üretici ve ihracatçı firmalar
+Halı, tekstil, gıda, ambalaj ya da makine üreten bir firmanın alıcısı çoğu zaman sipariş vermeden önce ürün sayfasını okur. Teknik ölçüler, ürün fotoğrafı, belge bilgisi ve İngilizce/Arapça anlatım bu yüzden kampanyadan önemlidir. Toptan alıcı için sepet değil, hızlı teklif isteme yolu kurulur.
+Mağaza, restoran ve yerel hizmet
+Müşteri «yakınımda» diye arar, telefondan bakar ve birkaç dakika içinde karar verir. Çalışma saati, konum, telefon ve menü/hizmet listesi doğru değilse iyi tasarım işe yaramaz. Öncelik, Google işletme profilinin ve sitedeki bilgilerin birbirini tutmasıdır.
+Klinik, hukuk, danışmanlık gibi güvene dayalı işler
+Ziyaretçi uzmanlığı okuyarak anlamak ister. Kısa kampanya sloganı yerine sık sorulan soruları açıkça yanıtlayan sayfalar hazırlanır; mesleğin reklam kurallarına uyulur.
+Tek ajans mı, ayrı ayrı uzmanlar mı?
+Tek bir iş için uzman bir kişiyle çalışmak çoğu zaman yeterlidir. Site, reklam ve yazılım birbirine bağlıysa işler farklı ellerde kaldığında sorumluluk belirsizleşir: reklam veren siteyi, siteyi yapan reklamı suçlar. Aynı ekipte bu konuşma tek toplantıda biter. Buna karşın size gerekmeyen işi pakete eklemeyiz; teklif kalem kalem yazılır, istediğinizi çıkarırsınız.
+Birlikte çalışma nasıl yürür?
+İlk görüşme: telefon, WhatsApp ya da e-postayla; hedefinizi ve mevcut durumu dinleriz.
+Durum notu: sitenizin, hesaplarınızın ve aramadaki görünürlüğün kısa değerlendirmesi.
+Öncelik sırası: önce yapılacak bir-iki iş seçilir, kapsam ve teslimat yazılı gönderilir.
+Uygulama: kısa aşamalarla ilerler, her aşamada taslağı görürsünüz.
+Devir ya da bakım: hesap, alan adı ve erişimler sizde kalır; isterseniz bakım sürer.
+Hangi dillerde çalışıyoruz?
+Sitelerimizi Türkçe, İngilizce ve Arapça yayınlıyoruz. Arapça sayfalar sağdan sola yerleşimle ayrı kontrol edilir. Bu sitenin kendisi de üç dilde yayındadır. Tamamlanan işlere referanslar sayfasından, ekibin çalışma ilkelerine hakkımızda sayfasından bakabilirsiniz.
+İlgili hizmetler
+Tüm hizmetler · Reklam ajansı · Web tasarım · Mobil uygulama · Özel yazılım · SEO
+Durumunuzu yazın
+İletişim formu , WhatsApp ya da 0531 679 10 14 üzerinden işinizi iki cümleyle anlatın; hangi adımla başlamanın mantıklı olduğunu yazalım. E-posta: info@ajansmobil.com
+Sık sorulan sorular
+Gaziantep dışındaki işletmelerle çalışıyor musunuz?
+Evet. Merkezimiz Gaziantep; görüşme ve teslimat telefon, WhatsApp ve e-postayla uzaktan yürütülebilir.
+Önce site mi, önce sosyal medya mı?
+Ziyaretçinin gideceği çalışan bir sayfa yoksa önce site. Yayında, telefonda hızlı açılan bir siteniz varsa sosyal medya hemen başlayabilir.
+Mevcut sitemi değiştirmeden çalışabilir misiniz?
+Çoğu zaman evet. Önce mevcut siteyi ölçeriz; düzeltme yetiyorsa yeniden yapmayı önermeyiz.
+Teklif için ne göndermeliyim?
+Site adresiniz, sattığınız ürün ya da hizmet, hedeflediğiniz müşteri ve varsa tarih sınırınız yeterlidir.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
