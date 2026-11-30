@@ -2,49 +2,35 @@
   "data": [
     {
       "index": 0,
-      "name": "Üst Alt Çubuk — mobilde ekranın altında sabit sekme çubuğu",
-      "path": "ust-alt-cubuk",
+      "name": "Üst Vitrin — sade açık üst menü",
+      "path": "ust-vitrin",
       "local": "header",
       "desing": {
-        "color": "#0C1724",
-        "max": "1240px",
-        "bosluk": "0px",
-        "yuvarlak": "18px",
-        "bg": "#0A1522",
-        "text": "#E8F0F8",
-        "muted": "#9FB3C8",
-        "kartBg": "#102338",
-        "cizgi": "#1E3752",
-        "accent": "#7DBBF5",
-        "accentInk": "#3C8AD6",
-        "accentText": "#0C1724",
-        "vurguBg": "#7DBBF5",
-        "vurguText": "#0C1724",
-        "logoH": "46px",
-        "bgcolor": "#0A1522",
+        "max": "1320px",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "logoH": "52px",
         "cta_ad": "WhatsApp",
         "cta_url": "https://wa.me/905316791014",
         "tel": "0531 679 10 14",
         "eposta": "info@ajansmobil.com",
-        "ust": "",
-        "baslik": "",
-        "metin": "",
-        "logoimg": "logo-acik.svg",
-        "maxpages": 5
+        "logoimg": "logo.svg",
+        "maxpages": 5,
+        "logokoyu": "logo-acik.svg",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "var(--mx-site-primary, #2563eb)",
+        "vurguYazi": "var(--mx-site-primary-contrast, #ffffff)"
       },
       "id": "f3hsb0",
       "category": "menu",
       "version": "1.0.0",
-      "icon": "bottom_navigation",
-      "description": "Geniş ekranda logo, menü, dil ve düğme tek satır. Telefonda menü başparmak bölgesine iner: ekranın altında sabit, ikonlu ilk dört sayfa + «Menü» sekmesi; Menü alttan kayan bir sayfa (sheet) açar: iki sütun sayfa kutuları, telefon, e-posta, dil. JS yoksa üstte sarılan liste. Hamburger üstte değil, uygulamalardaki gibi altta sekme çubuğu: tek elle kullanım, sayfalar her an görünür; menü alttan açılan sayfa. Sayfalar site sayfalarından, dil seçici {{langbar}}, logo {{logo}}. Mobil menü erişilebilir (aria-expanded, Esc, odak). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "icon": "menu",
+      "description": "Logo, en çok beş sayfa bağlantısı, dil seçici ve tek çağrı düğmesi tek satırda. Anasayfa öğesi basılmaz (logo anasayfaya gider). Telefonda tam ekran, büyük yazılı menü açılır; Esc, odak tuzağı ve JS'siz açık liste vardır. Koyu modda logokoyu dosyası kullanılır. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
-        "alanlar": {
-          "name": "ek bağlantı adı (dil sözlüğü)",
-          "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
-        }
+        "kaynak": "desing + site sayfaları"
       },
       "data": []
     },
@@ -72,12 +58,11 @@
     },
     {
       "index": 2,
-      "name": "İletişim Büyük Düğmeler — dokunmaya hazır eylem düğmeleri",
-      "path": "iletisim-buyuk-dugmeler",
+      "name": "İletişim Açık Satır — kanal satırları",
+      "path": "iletisim-acik-satir",
       "local": "body",
       "desing": {
-        "max": "1240px",
-        "yuvarlak": "24px",
+        "max": "1320px",
         "baslik": {
           "tr": "Bize Ulaşın",
           "en": "Contact Us",
@@ -88,6 +73,18 @@
           "en": "Write or call, whichever is easiest for you.",
           "ar": "راسلنا أو اتصل بنا بالطريقة الأسهل لك."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "dugme": "var(--mx-site-primary, #2563eb)",
+        "dugmeYazi": "var(--mx-site-primary-contrast, #ffffff)",
+        "waYaz": {
+          "tr": "WhatsApp ile yazın",
+          "en": "Write on WhatsApp",
+          "ar": "راسلنا على واتساب"
+        },
         "telefon": "0531 679 10 14",
         "whatsapp": "905316791014",
         "eposta": "info@ajansmobil.com",
@@ -96,41 +93,19 @@
           "en": "Gaziantep, Turkey",
           "ar": "غازي عنتاب، تركيا"
         },
-        "haritaUrl": "https://maps.google.com/?q=Gaziantep",
-        "bg": "var(--mx-site-bg, #F3F6FA)",
-        "kartBg": "var(--mx-site-surface, #ffffff)",
-        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
-        "bosluk": "clamp(56px, 8vw, 104px)",
-        "ust": "",
-        "saat": "",
-        "haritaGomme": "",
-        "waMesaj": "",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "haritaUrl": "https://maps.google.com/?q=Gaziantep"
       },
       "data": [],
       "id": "a5mvw9",
       "category": "contact",
       "version": "1.0.0",
-      "icon": "touch_app",
-      "description": "Her kanal ekran genişliğinde büyük, dokunmatik bir düğme: ikon, eylem yazısı ve değer; telefonda başparmakla tek dokunuş. Mobil-öncelikli: liste değil eylem; özellikle telefonla arama/WhatsApp'ın baskın olduğu yerel işletmeler için. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "icon": "web",
+      "description": "Solda başlık, sağda kanal başına bir satır: WhatsApp birincil düğme, telefon, e-posta ve adres büyük yazı bağlantı. Kutu ve ikon yok; RTL uyumlu.",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing",
-        "alanlar": {
-          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
-          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
-          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
-          "baslik": "dil sözlüğü (kanal etiketi)"
-        }
+        "kaynak": "desing/data",
+        "alanlar": {}
       }
     },
     {
@@ -230,11 +205,11 @@
     {
       "index": 7,
       "name": "Page Desing",
-      "path": "sayfa-bant-yan",
+      "path": "sayfa-acik-yan",
       "local": "body",
       "category": "page",
       "desing": {
-        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "ui": {
           "tr": {
             "home": "Anasayfa",
@@ -267,14 +242,14 @@
             "next": "التالي"
           }
         },
-        "max": "1240px",
-        "yuvarlak": "20px",
+        "max": "1320px",
+        "yuvarlak": "18px",
         "whatsapp": "905316791014",
         "contact_path": "iletisim",
-        "vurguBg": "#0C1724",
-        "vurguText": "#FFFFFF",
-        "bg": "var(--mx-site-bg, #F3F6FA)",
-        "kartBg": "var(--mx-site-surface, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
         "bosluk": "clamp(56px, 8vw, 104px)",
         "ust": "",
         "baslik": "",
@@ -290,7 +265,7 @@
       "id": "dajchd",
       "version": "1.0.0",
       "icon": "view_sidebar",
-      "description": "Tam genişlikte vurgu renkli başlık bandı (varsa sayfa bant görseli üstünde), içinde gezinti yolu ve başlık; altında yapışkan yan menü ve içerik sütunu. Bant bölümün tamamını kaplar, menü çizgisiz yalın satırlardan oluşur ve kaydırırken sabit kalır; dar ekranda menü çekmeceye girer. Sayfa metni, menü, ürün detayı ve önceki/sonraki page-desing-5 ile aynı veriden; arayüz metinleri desing.ui ya da 24 dilli sözlük. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "description": "Açık zeminde gezinti yolu ve büyük h1; altında ince çizgiyle ayrılan kutusuz yapışkan yan dizin ve geniş okuma sütunu. Koyu bant yok. Dar ekranda dizin çekmeceye girer. Veri sayfa-bant-yan ile aynı (page). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "veri": {
         "statik": true,
         "dinamik": false,
@@ -308,54 +283,58 @@
     },
     {
       "index": 10,
-      "name": "WhatsApp",
-      "path": "whatsapp",
+      "name": "WhatsApp Yuvarlak — yalnız ikon",
+      "path": "whatsapp-yuvarlak",
       "local": "footer",
       "category": "contact",
       "id": "pjkf5g",
       "desing": {
         "number": "905316791014",
         "name": "WhatsApp",
-        "position": "fixed",
-        "color": "#0B6B4F",
-        "z_index": 890,
-        "bottom": "24px",
-        "wa_yazi": "#FFFFFF",
-        "responsive": true,
-        "cerezKacin": true
+        "zemin": "#0B6B4F",
+        "yazi": "#FFFFFF",
+        "golge": "var(--mx-site-text, #111318)"
       },
       "data": [],
-      "icon": "chat",
+      "icon": "web",
       "version": "1.0.0",
-      "description": "Sabit floating WhatsApp butonu modülü. Sayfanın sağ alt köşesinde yeşil WhatsApp ikonu gösterir, tıklandığında otomatik mesaj başlatır. 7 farklı projede kullanılır: üretim, lojistik, ajans, inşaat ve e-ticaret sektörlerinde. Z-index yüksek önceliği, responsive pozisyonlama ve custom mesaj template özellikleri vardır.",
+      "description": "Köşede 56 px yuvarlak WhatsApp düğmesi; yazı etiketi olmadığından içeriği örtmez, çerez bandı açıkken yukarı çıkar, RTL'de karşı kenara geçer.",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data",
+        "alanlar": {}
       }
     },
     {
-      "name": "Page Desing 2",
+      "name": "Sayfa Açık Metin — büyük başlık ve bölünmüş metin satırları",
       "desing": {
-        "height": "100",
-        "opacity": "0.5",
-        "font-size": "30",
-        "backgroundcolor": "#0C1724",
-        "textcolor": "#FFFFFF",
+        "max": "1320px",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 78%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
         "category": "page"
       },
       "category": "page",
-      "description": "Page Desing 2 modülü. 2 farklı web projesinde kullanılmaktadır. İçerik sunumu ve görsel düzenleme için tasarlanmıştır.",
+      "description": "İç sayfa gövdesi: açık zeminde büyük h1, altında page.text h2/h3 sınırlarından başlık (solda) ve gövde (sağda) satırlarına bölünür; ince çizgi ayraç, kutu ve koyu bant yok. Metin ve etiketler değişmez. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "page",
+        "alanlar": {
+          "page.name": "dil sözlüğü",
+          "page.text": "dil sözlüğü (HTML)"
+        }
       },
       "id": "vnze3j",
-      "path": "page-text",
+      "path": "sayfa-acik-metin",
       "local": "body",
       "data": [],
-      "index": 9
+      "index": 9,
+      "icon": "article",
+      "version": "1.0.0"
     },
     {
       "name": "Sayfa Listesi Column",
@@ -384,10 +363,10 @@
       "index": 10
     },
     {
-      "name": "Açılış Hizmet Seçici — metin + hızlı geçiş satırları kartı",
-      "description": "Solda h1, metin ve düğmeler; sağda üstü görsel bantlı bir kart ve içinde maddeler oklu geçiş satırları (url varsa satırın tamamı bağlantı, hover'da ok kayar). Maddeler bilgi değil yönlendirmedir: ziyaretçi açılışta doğrudan hizmetine/bölümüne geçer. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
+      "name": "Açılış İş Vitrini — büyük başlık + gerçek iş görseli",
+      "description": "Tam genişlik büyük h1; altında solda metin ve iki çağrı, sağda sayfa kenarından taşan geniş iş görseli ve üstüne binen telefon görseli. Görseller gerçek işlerdir; altta adı ve adresiyle künyesi basılır. İkon ve çizim kullanılmaz. İlk görsel eager. Başlık yoksa blok basılmaz. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "list_alt",
+      "icon": "web",
       "category": "hero",
       "tags": [
         "hero",
@@ -398,38 +377,13 @@
         "ar"
       ],
       "desing": {
-        "max": "1240px",
-        "img": "hero-ajansmobil.webp",
-        "alt": {
-          "tr": "Web sitesi, mobil uygulama ve kod ekranı çizimi",
-          "en": "Illustration of a website, a mobile app and a code editor",
-          "ar": "رسم توضيحي لموقع وتطبيق جوال ومحرر شيفرة"
-        },
-        "accent": "#7CC0F5",
-        "accentText": "#08131E",
-        "bg": "#0C1724",
+        "max": "1320px",
         "metin": {
           "tr": "Ajans Mobil; kurumsal web sitelerini, iOS ve Android uygulamalarını ve işinize özel yönetim panellerini tasarlar, geliştirir ve yayında yanınızda durur.",
           "en": "Ajans Mobil designs, builds and supports corporate websites, iOS and Android apps and custom management panels made for your business.",
           "ar": "تصمّم أجانس موبيل مواقع الشركات وتطبيقات iOS وAndroid ولوحات الإدارة المخصصة لعملك وتطوّرها وتبقى بجانبك بعد الإطلاق."
         },
-        "cta2_url": "hizmetlerimiz",
-        "text": "#FFFFFF",
-        "muted": "#B9C7D6",
-        "kartBg": "#14263A",
-        "cizgi": "rgba(255,255,255,.16)",
-        "accentInk": "#7CC0F5",
-        "vurguBg": "#7CC0F5",
-        "vurguText": "#08131E",
-        "bgcolor": "#0C1724",
-        "color": "#FFFFFF",
-        "bosluk": "clamp(40px, 6vw, 84px)",
-        "yuvarlak": "24px",
-        "ust": {
-          "tr": "Gaziantep · web · mobil · özel uygulama",
-          "en": "Gaziantep · web · mobile · custom apps",
-          "ar": "غازي عنتاب · ويب · جوال · تطبيقات مخصصة"
-        },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
         "baslik": {
           "tr": "Web siteniz, uygulamanız ve yazılımınız tek ekipten",
           "en": "Your website, app and software from one team",
@@ -441,72 +395,40 @@
           "ar": "حدّثنا عن مشروعك"
         },
         "cta_url": "iletisim",
-        "cta2_ad": {
-          "tr": "Hizmetleri inceleyin",
-          "en": "Explore services",
-          "ar": "استعرض الخدمات"
+        "kimlik": "vitrin-hero",
+        "wa_ad": "WhatsApp",
+        "wa_url": "https://wa.me/905316791014",
+        "kunye": {
+          "tr": "Görseldeki işler",
+          "en": "Work shown",
+          "ar": "الأعمال المعروضة"
         },
-        "img2": "",
-        "video": "",
-        "poster": "",
-        "rozet_ikon": "",
-        "rozet_deger": "",
-        "rozet_metin": ""
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "var(--mx-site-primary, #2563eb)",
+        "vurguYazi": "var(--mx-site-primary-contrast, #ffffff)"
       },
       "data": [
         {
-          "ikon": "web",
-          "metin": {
-            "tr": "Web tasarım",
-            "en": "Web design",
-            "ar": "تصميم المواقع"
-          },
-          "url": "web-tasarim"
+          "ad": "Puro Cottone",
+          "url": "https://purocottone.com",
+          "img": "referans/purocottone-com.webp",
+          "alt": {
+            "tr": "purocottone.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the purocottone.com website",
+            "ar": "عرض سطح المكتب لموقع purocottone.com"
+          }
         },
         {
-          "ikon": "smartphone",
-          "metin": {
-            "tr": "Mobil uygulama",
-            "en": "Mobile apps",
-            "ar": "تطبيقات الجوال"
-          },
-          "url": "mobil-uygulama"
-        },
-        {
-          "ikon": "code",
-          "metin": {
-            "tr": "Özel yazılım",
-            "en": "Custom software",
-            "ar": "برمجيات مخصصة"
-          },
-          "url": "ozel-uygulama-gelistirme"
-        },
-        {
-          "ikon": "trending_up",
-          "metin": {
-            "tr": "SEO",
-            "en": "SEO",
-            "ar": "تحسين محركات البحث"
-          },
-          "url": "seo-hizmeti"
-        },
-        {
-          "ikon": "search",
-          "metin": {
-            "tr": "Mobil uygulama SEO (ASO)",
-            "en": "App store optimization (ASO)",
-            "ar": "تحسين ظهور التطبيقات (ASO)"
-          },
-          "url": "mobil-uygulama-seo-aso"
-        },
-        {
-          "ikon": "storefront",
-          "metin": {
-            "tr": "Pazaryeri entegrasyonu",
-            "en": "Marketplace integration",
-            "ar": "التكامل مع منصات البيع"
-          },
-          "url": "pazaryeri-entegrasyonu"
+          "ad": "Tufan Organic",
+          "url": "https://tufanorganic.com",
+          "img": "referans/tufanorganic-com-mobil.webp",
+          "alt": {
+            "tr": "tufanorganic.com web sitesinin telefon görünümü",
+            "en": "Phone view of the tufanorganic.com website",
+            "ar": "عرض الجوال لموقع tufanorganic.com"
+          }
         }
       ],
       "veri": {
@@ -514,23 +436,22 @@
         "dinamik": false,
         "kaynak": "desing/data",
         "alanlar": {
-          "ikon": "madde ikonu (Material Symbols)",
-          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
-          "metin": "madde metni (dil sözlüğü)",
-          "img": "madde görseli (mozaik yerleşimlerde)",
-          "url": "madde bağlantısı"
+          "ad": "işin adı",
+          "url": "işin adresi",
+          "img": "görsel (ilk kayıt masaüstü 16:10, ikinci kayıt telefon)",
+          "alt": "görsel açıklaması (dil sözlüğü)"
         }
       },
       "id": "dykuk8",
-      "path": "acilis-hizmet-secici",
+      "path": "acilis-is-vitrini",
       "local": "body",
       "index": 10
     },
     {
-      "name": "Özellik Yapışkan Görsel — sabit görselin yanında akan numaralı özellikler",
-      "description": "Bir yanda ana görsel kaydırırken ekranda sabit kalır, öbür yanda numaralı özellikler geniş aralıklarla akar; her özelliğin önünde ince çizgi ve büyük sıra numarası. Görsel ve metin ayrı hızda akar (sticky görsel); uzun özellik anlatımlarında görsel bağlam kaybolmaz. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "name": "İlke Açık Sütun — büyük söz ve yan yana ilkeler",
+      "description": "Solda yapışkan büyük başlık, sağda alt alta ilkeler: kalın ad ve okunur paragraf. İkon, kutu ve çizim yoktur. Telefonda tek sütun. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "vertical_split",
+      "icon": "web",
       "category": "ozellik",
       "tags": [
         "özellik",
@@ -540,14 +461,7 @@
         "ar"
       ],
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
-        "yuvarlak": "24px",
-        "ust": {
-          "tr": "Neden Ajans Mobil?",
-          "en": "Why Ajans Mobil?",
-          "ar": "لماذا أجانس موبيل؟"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "İşinizi anlayan, söz verdiğini yazılı veren ekip",
           "en": "A team that understands your business and puts promises in writing",
@@ -558,29 +472,18 @@
           "en": "Our way of working rests on three simple principles.",
           "ar": "يرتكز أسلوب عملنا على ثلاثة مبادئ بسيطة."
         },
-        "img": "ozellik-ekip.webp",
-        "imgAlt": {
-          "tr": "Tek ekip ve tek muhatap çizimi",
-          "en": "Illustration of one team and one contact",
-          "ar": "رسم توضيحي لفريق واحد وجهة اتصال واحدة"
-        },
         "linkMetin": {
           "tr": "İletişime geçin",
           "en": "Get in touch",
           "ar": "تواصل معنا"
         },
-        "bg": "var(--mx-site-bg, #F3F6FA)",
-        "kartBg": "var(--mx-site-surface, #ffffff)",
-        "bosluk": "clamp(56px, 8vw, 104px)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "kimlik": "",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "link_url": "iletisim"
       },
       "data": [
         {
@@ -593,14 +496,7 @@
             "tr": "Önce işinizi dinler, ardından web, mobil ya da özel uygulama çözümünden hangisinin gerçekten gerektiğini birlikte belirleriz.",
             "en": "We listen first, then decide together whether web, mobile or a custom application is what you actually need.",
             "ar": "نستمع أولًا ثم نحدد معًا ما إذا كان الويب أو الجوال أو التطبيق المخصص هو ما تحتاجه فعلًا."
-          },
-          "img": "ozellik-ihtiyac.webp",
-          "alt": {
-            "tr": "İhtiyaç analizi kontrol listesi çizimi",
-            "en": "Illustration of a needs-analysis checklist",
-            "ar": "رسم توضيحي لقائمة تحليل الاحتياجات"
-          },
-          "url": "iletisim"
+          }
         },
         {
           "baslik": {
@@ -612,14 +508,7 @@
             "tr": "Tasarım, yazılım ve yayın aynı ekipte; proje boyunca aynı kişilerle konuşursunuz.",
             "en": "Design, development and launch live in one team; you talk to the same people throughout.",
             "ar": "التصميم والبرمجة والإطلاق في فريق واحد، وتتحدث مع الأشخاص أنفسهم طوال المشروع."
-          },
-          "img": "ozellik-ekip.webp",
-          "alt": {
-            "tr": "Tek ekip ve tek muhatap çizimi",
-            "en": "Illustration of one team and one contact",
-            "ar": "رسم توضيحي لفريق واحد وجهة اتصال واحدة"
-          },
-          "url": "iletisim"
+          }
         },
         {
           "baslik": {
@@ -631,32 +520,20 @@
             "tr": "Kapsam ve teslimler yazılı teklifte yer alır; değişiklik gerekirse işe başlamadan önce onayınızı alırız.",
             "en": "Scope and deliverables are in a written quote; if anything changes we ask for your approval before work starts.",
             "ar": "النطاق والمخرجات في عرض مكتوب، وإذا لزم تغيير نطلب موافقتك قبل بدء العمل."
-          },
-          "img": "ozellik-teklif.webp",
-          "alt": {
-            "tr": "Yazılı teklif belgesi çizimi",
-            "en": "Illustration of a written quote document",
-            "ar": "رسم توضيحي لعرض سعر مكتوب"
-          },
-          "url": "iletisim"
+          }
         }
       ],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "baslik": "özellik adı — dil sözlüğü (zorunlu)",
-          "metin": "açıklama — dil sözlüğü",
-          "ikon": "Material Symbols adı",
-          "img": "görsel yolu (destekleyen yerleşimde; ana görsel yoksa ilk görsel)",
-          "alt": "görsel alt metni — dil sözlüğü",
-          "url": "bağlantı",
-          "linkMetin": "bağlantı yazısı (yoksa eski `ctaLabel`, o da yoksa «Devamını oku»)"
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü"
         }
       },
       "id": "ja94k1",
-      "path": "ozellik-yapiskan-gorsel",
+      "path": "ilke-acik-sutun",
       "local": "body",
       "index": 11
     },
@@ -813,10 +690,10 @@
       "index": 12
     },
     {
-      "name": "Süreç Yatay Ray — kaydırılan koyu adım kartları",
-      "description": "Koyu zeminde adımlar yatay kaydırılan uzun kartlar: üstte kontur dev numara, varsa görsel, altta etiket, başlık, metin ve süre; önceki/sonraki düğmeleri. Çok adımlı süreç tek ekran yüksekliğinde kalır (yatay ray); kontur numaralar sinematik, koyu bir dil verir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "name": "Süreç Sayılı Şerit — büyük rakamlı dört sütun",
+      "description": "Kutusuz adımlar: her sütunda büyük ince rakam, ad ve kısa metin; üstten tek çizgi geçer. Adım sırası gerçek sıralı listedir. Telefonda rakam solda, metin sağda. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "view_carousel",
+      "icon": "web",
       "category": "surec",
       "tags": [
         "süreç",
@@ -827,25 +704,8 @@
         "ar"
       ],
       "desing": {
-        "max": "1240px",
-        "bgcolor": "#0C1724",
-        "accent": "#7CC0F5",
-        "accentText": "#08131E",
-        "bg": "#0C1724",
-        "text": "#FFFFFF",
-        "muted": "#B9C7D6",
-        "kartBg": "#14263A",
-        "cizgi": "rgba(255,255,255,.16)",
-        "accentInk": "#7CC0F5",
-        "vurguBg": "#7CC0F5",
-        "vurguText": "#08131E",
-        "color": "#FFFFFF",
-        "yuvarlak": "24px",
-        "ust": {
-          "tr": "Nasıl çalışıyoruz?",
-          "en": "How we work",
-          "ar": "كيف نعمل؟"
-        },
+        "max": "1320px",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
         "baslik": {
           "tr": "Dört adımda fikirden yayına",
           "en": "From idea to launch in four steps",
@@ -856,16 +716,14 @@
           "en": "From the first call to handover, you know in advance what happens at every stage.",
           "ar": "من أول اتصال حتى التسليم، تعرف مسبقًا ما سيحدث في كل مرحلة."
         },
-        "adimEtiket": {
-          "tr": "Adım {n}",
-          "en": "Step {n}",
-          "ar": "الخطوة {n}"
-        },
-        "bosluk": "clamp(56px, 8vw, 104px)"
+        "kimlik": "",
+        "zemin": "var(--mx-site-surface-2, #ebf1f7)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 78%, var(--mx-site-surface-2, #ebf1f7))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))"
       },
       "data": [
         {
-          "ikon": "forum",
           "baslik": {
             "tr": "Tanışma",
             "en": "Discovery",
@@ -878,7 +736,6 @@
           }
         },
         {
-          "ikon": "draw",
           "baslik": {
             "tr": "Planlama",
             "en": "Planning",
@@ -891,7 +748,6 @@
           }
         },
         {
-          "ikon": "construction",
           "baslik": {
             "tr": "Geliştirme",
             "en": "Development",
@@ -904,7 +760,6 @@
           }
         },
         {
-          "ikon": "rocket_launch",
           "baslik": {
             "tr": "Yayın ve destek",
             "en": "Launch & support",
@@ -920,44 +775,27 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "baslik": "adım adı — dil sözlüğü (zorunlu)",
-          "metin": "adımın açıklaması — dil sözlüğü",
-          "ikon": "Material Symbols adı",
-          "sure": "süre / takvim (ör. «1 hafta») — dil sözlüğü",
-          "no": "elle numara (yoksa 01, 02 …)",
-          "img": "görsel yolu (destekleyen yerleşimde)",
-          "url": "iç/dış bağlantı"
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü"
         }
       },
       "id": "ev1sz3",
-      "path": "surec-yatay-ray",
+      "path": "surec-sayili-serit",
       "local": "body",
       "index": 13
     },
     {
-      "name": "Çağrı WhatsApp — sohbet penceresi kartı",
+      "name": "Çağrı Teklif Geniş — tam genişlik marka bandı",
       "desing": {
-        "max": "1240px",
+        "max": "1320px",
         "btn1Text": {
           "tr": "İletişime geç",
           "en": "Contact us",
           "ar": "تواصل معنا"
         },
         "btn1Url": "iletisim",
-        "btn2Text": {
-          "tr": "Hizmetlerimiz",
-          "en": "Our services",
-          "ar": "خدماتنا"
-        },
-        "btn2Url": "hizmetlerimiz",
-        "yuvarlak": "24px",
-        "ust": {
-          "tr": "Teklif",
-          "en": "Quote",
-          "ar": "عرض سعر"
-        },
         "baslik": {
           "tr": "Projenizi birlikte planlayalım",
           "en": "Let's plan your project together",
@@ -975,79 +813,41 @@
           "en": "Message on WhatsApp",
           "ar": "راسلنا عبر واتساب"
         },
-        "waTitle": "Ajans Mobil",
         "waMessage": {
           "tr": "Merhaba, projem için bilgi almak istiyorum.",
           "en": "Hello, I would like information for my project.",
           "ar": "مرحبًا، أود معلومات عن مشروعي."
         },
-        "bg": "var(--mx-site-bg, #F3F6FA)",
-        "kartBg": "var(--mx-site-surface, #ffffff)",
-        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
-        "bosluk": "clamp(56px, 8vw, 104px)",
-        "img": "",
-        "alt": "",
-        "ikon": "",
-        "not": "",
-        "hours": "",
-        "hoursLabel": "",
-        "yaziRenk": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "cizgi": "color-mix(in srgb, var(--mx-site-primary-contrast, #ffffff) 55%, transparent)",
+        "kimlik": "vitrin-teklif",
+        "zemin": "var(--mx-site-primary, #2563eb)",
+        "yazi": "var(--mx-site-primary-contrast, #ffffff)"
       },
       "category": "cta",
-      "description": "Solda başlık + düğmeler; sağda sohbet penceresi görünümlü kart: üst çubukta WhatsApp başlığı, balonda çalışma saati, altta «yaz» düğmesi. Numara yoksa yalnız sol taraf ortalanır. cta-3'ün düz WhatsApp kartı yerine gerçek mesajlaşma arayüzü taklidi (balon + gönder çubuğu); anlık iletişime çağırır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "description": "Tam genişlik marka renginde bant: büyük tek cümle, kısa metin, tek birincil çağrı WhatsApp (dilli hazır ileti), ikincil iletişim bağlantısı ve telefon. Kutu ve pencere taklidi yoktur. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Başlık ya da numara yoksa basılmaz.",
       "version": "1.0.0",
-      "icon": "chat",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing",
-        "alanlar": {
-          "ikon": "Material Symbols adı (madde)",
-          "baslik": "dil sözlüğü (madde yazısı, zorunlu)",
-          "aciklama": "dil sözlüğü (madde alt yazısı)"
-        }
+        "kaynak": "desing/data",
+        "alanlar": {}
       },
       "id": "2dbd36",
-      "path": "cagri-whatsapp",
+      "path": "cagri-teklif-genis",
       "local": "body",
       "data": [],
       "index": 14
     },
     {
-      "name": "Footer Bento — Karo ızgara",
+      "name": "Alt Açık Sütun — kutusuz sade footer",
       "desing": {
-        "showlang": true,
-        "maxpages": 8,
-        "bgcolor": "var(--mx-site-surface-2, #E2EAF3)",
-        "social": [
-          {
-            "ad": "WhatsApp",
-            "url": "https://wa.me/905316791014"
-          }
-        ],
-        "logo": "logo.svg",
-        "logo_h": "56px",
-        "max": "1240px",
-        "yuvarlak": "22px",
+        "max": "1320px",
         "hakkinda": {
           "tr": "Gaziantep merkezli web, mobil ve özel uygulama geliştirme ajansı.",
           "en": "Gaziantep-based web, mobile and custom application development agency.",
           "ar": "وكالة في غازي عنتاب لتطوير المواقع وتطبيقات الجوال والتطبيقات المخصصة."
         },
-        "cta_ad": {
-          "tr": "Projenizi anlatın",
-          "en": "Tell us about your project",
-          "ar": "حدّثنا عن مشروعك"
-        },
-        "cta_url": "iletisim",
         "tel": "0531 679 10 14",
         "eposta": "info@ajansmobil.com",
         "adres": {
@@ -1055,27 +855,58 @@
           "en": "Gaziantep, Turkey",
           "ar": "غازي عنتاب، تركيا"
         },
-        "showsocial": true,
-        "bg": "var(--mx-site-surface-2, #E2EAF3)",
-        "karo": "var(--mx-site-surface, #ffffff)",
-        "text": "var(--mx-site-text, #17181c)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #17181c) 66%, var(--mx-site-surface, #ffffff))",
-        "accent": "var(--mx-site-primary, #6d28d9)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "color": "var(--mx-site-text, #17181c)"
+        "kimlik": "vitrin-footer",
+        "logoimg": "logo.svg",
+        "logokoyu": "logo-acik.svg",
+        "logoH": "72px",
+        "sayfa_baslik": {
+          "tr": "Sayfalar",
+          "en": "Pages",
+          "ar": "الصفحات"
+        },
+        "hizmet_baslik": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "iletisim_baslik": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "تواصل"
+        },
+        "yasal_baslik": {
+          "tr": "Kurumsal ve yasal",
+          "en": "Company and legal",
+          "ar": "الشركة والشؤون القانونية"
+        },
+        "cerez_ad": {
+          "tr": "Çerez tercihleri",
+          "en": "Cookie preferences",
+          "ar": "تفضيلات ملفات تعريف الارتباط"
+        },
+        "hizmet_kaynak": "services",
+        "yasal_kaynak": "kurumsal",
+        "wa_ad": "WhatsApp",
+        "wa_url": "https://wa.me/905316791014",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "vurgu": "var(--mx-site-primary, #2563eb)",
+        "vurguYazi": "var(--mx-site-primary-contrast, #ffffff)"
       },
       "category": "footer",
       "data": [],
-      "description": "Her bilgi bloğu ayrı yuvarlak karo: büyük marka karosu (logo + kısa metin + isteğe bağlı CTA hapı) · sayfalar · iletişim · sosyal · telif · dil · vurgu renkli «başa dön» karosu. Eksik karo boş hücre bırakmaz (ızgara alanları sınıfla yeniden dağılır). 4 sütun → 2 sütun (≤1024) → tek sütun + yan yana dil/yukarı (≤768). Veri yoksa karo basılmaz (hakkında → setting.description, iletişim → setting, sosyal → wmSocialBar). Metinler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "description": "Kutusuz, çizgiyle ayrılan sütunlar: logo ve tek cümle, sayfalar, hizmetler, iletişim; altta yasal bağlantılar, çerez tercihleri, telif ve dil. Sayfa, hizmet ve yasal listeleri site verisinden gelir; aynı adres iki kez basılmaz. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "dashboard",
+      "icon": "view_column",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing + site sayfaları"
       },
       "id": "twauvw",
-      "path": "footer-bento",
+      "path": "alt-acik-sutun",
       "local": "footer",
       "index": 15
     },
@@ -1255,13 +1086,7 @@
     {
       "name": "SSS — ytf1pt3kuv",
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -1272,25 +1097,18 @@
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -1343,34 +1161,27 @@
         }
       ],
       "category": "faq",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "xji27t",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 17
     },
     {
       "name": "SSS — zh2u4fbto0",
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -1381,25 +1192,18 @@
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -1476,34 +1280,27 @@
         }
       ],
       "category": "faq",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "uejvey",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 18
     },
     {
       "name": "SSS — egsgh4ls65",
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -1514,25 +1311,18 @@
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -1633,34 +1423,27 @@
         }
       ],
       "category": "faq",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "jexpws",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 19
     },
     {
       "name": "SSS — h9f506txbw",
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -1671,25 +1454,18 @@
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -1742,34 +1518,27 @@
         }
       ],
       "category": "faq",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "3vepg2",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 20
     },
     {
       "name": "SSS — genel",
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -1780,25 +1549,18 @@
           "en": "The most common questions about Ajans Mobil.",
           "ar": "أكثر الأسئلة شيوعًا عن أجانس موبيل."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -1923,34 +1685,27 @@
         }
       ],
       "category": "faq",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "0u68u4",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 21
     },
     {
       "name": "SSS — iletişim",
       "desing": {
-        "max": "1240px",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "İletişim hakkında sık sorulanlar",
           "en": "Contact: frequently asked questions",
@@ -1961,25 +1716,18 @@
           "en": "What people ask before getting in touch.",
           "ar": "ما يُسأل عنه قبل التواصل معنا."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": false,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -2044,39 +1792,32 @@
         }
       ],
       "category": "faq",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "sa1p69",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 22
     },
     {
-      "name": {
-        "tr": "Hizmet Grid 3 — Bento ızgara",
-        "en": "Service Grid 3 — Bento grid"
-      },
-      "description": {
-        "tr": "Bento ızgara: farklı boyutlu karolar (altılı döngü: 1. büyük 2×2, 2-3. normal, 4-6. geniş 2×1 — 4 sütunda boşluksuz 3 satır). Görselli karoda metin koyu gradient scrim üstünde --on-image rengiyle; görselsiz karo yüzey renginde ikonlu. Veri data[] ya da sayfa kovası.",
-        "en": "Bento grid: tiles of different sizes (cycle of 6: 1st large 2×2, 2nd-3rd normal, 4th-6th wide 2×1 — three full rows in 4 columns). On image tiles text sits on a dark gradient scrim in the --on-image color; tiles without image use the surface color with an icon. Data from data[] or the page bucket."
-      },
-      "path": "hizmet-grid-3",
+      "name": "Hizmet Manşet Dizin — kutusuz dev başlık satırları",
+      "description": "Kutu ve ikon olmadan satır başına bir hizmet: solda dev başlık bağlantısı, sağda açıklama, arada ince çizgi. Üzerine gelince başlık kayar ve vurgu rengini alır. Telefonda tek sütun. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "path": "hizmet-manset-dizin",
       "category": "hizmet-grid",
       "subCategory": "bento",
       "version": "1.0.0",
       "update": "2026-11-01",
-      "icon": "dashboard",
+      "icon": "web",
       "tags": [
         "hizmet",
         "services",
@@ -2086,41 +1827,34 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data (render zamanı)"
+        "kaynak": "desing/data",
+        "alanlar": {
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "url": "iç/dış bağlantı"
+        }
       },
       "desing": {
-        "max": "1240px",
-        "eyebrow": {
-          "tr": "Hizmetler",
-          "en": "Services",
-          "ar": "الخدمات"
-        },
-        "title": {
+        "max": "1320px",
+        "kimlik": "vitrin-hizmet",
+        "zemin": "var(--mx-site-surface-2, #ebf1f7)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 78%, var(--mx-site-surface-2, #ebf1f7))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "baslik": {
           "tr": "Altı alanda, baştan sona aynı ekip",
           "en": "Six areas, one team from start to finish",
           "ar": "ستة مجالات وفريق واحد من البداية إلى النهاية"
         },
-        "description": {
+        "metin": {
           "tr": "İhtiyacınızı seçin; kapsamı, süreci ve teslimatı sayfasında okuyun.",
           "en": "Pick what you need and read its scope, process and deliverables.",
           "ar": "اختر ما تحتاجه واقرأ نطاقه ومراحله ومخرجاته."
-        },
-        "onImage": "#ffffff",
-        "scrim": "linear-gradient(180deg, rgba(8,19,30,.20) 0%, rgba(8,19,30,.88) 78%)",
-        "listeLabel": {
-          "tr": "Hizmetler",
-          "en": "Services",
-          "ar": "الخدمات"
-        },
-        "kaynak": "data",
-        "page": "products",
-        "category": "",
-        "size": 6,
-        "varsayilanIkon": "design_services"
+        }
       },
       "data": [
         {
-          "ikon": "web",
           "baslik": {
             "tr": "Web tasarım",
             "en": "Web design",
@@ -2131,11 +1865,9 @@
             "en": "Corporate, brochure and e-commerce sites that open smoothly on phones and are built search-ready.",
             "ar": "مواقع شركات وتعريفية وتجارة إلكترونية تعمل بسلاسة على الجوال وجاهزة لمحركات البحث."
           },
-          "img": "",
           "url": "web-tasarim"
         },
         {
-          "ikon": "smartphone",
           "baslik": {
             "tr": "Mobil uygulama",
             "en": "Mobile apps",
@@ -2146,11 +1878,9 @@
             "en": "iOS and Android from one Flutter codebase, store release included.",
             "ar": "تطبيقات iOS وAndroid من شيفرة Flutter واحدة مع النشر في المتاجر."
           },
-          "img": "",
           "url": "mobil-uygulama"
         },
         {
-          "ikon": "code",
           "baslik": {
             "tr": "Özel yazılım",
             "en": "Custom software",
@@ -2161,11 +1891,9 @@
             "en": "Panels and integrations where packages fall short.",
             "ar": "لوحات وتكاملات حين لا تكفي الحلول الجاهزة."
           },
-          "img": "",
           "url": "ozel-uygulama-gelistirme"
         },
         {
-          "ikon": "trending_up",
           "baslik": {
             "tr": "SEO",
             "en": "SEO",
@@ -2176,11 +1904,9 @@
             "en": "Technical base, content and local visibility, guided by measurement.",
             "ar": "أساس تقني ومحتوى وظهور محلي، خطوة بخطوة وفق القياس."
           },
-          "img": "",
           "url": "seo-hizmeti"
         },
         {
-          "ikon": "search",
           "baslik": {
             "tr": "Mobil uygulama SEO (ASO)",
             "en": "App store optimization (ASO)",
@@ -2191,11 +1917,9 @@
             "en": "Make your App Store and Google Play name, visuals and copy findable.",
             "ar": "نجعل اسم تطبيقك وصوره ونصوصه قابلة للعثور في App Store وGoogle Play."
           },
-          "img": "",
           "url": "mobil-uygulama-seo-aso"
         },
         {
-          "ikon": "storefront",
           "baslik": {
             "tr": "Pazaryeri entegrasyonu",
             "en": "Marketplace integration",
@@ -2206,7 +1930,6 @@
             "en": "Manage products, stock and orders between your store and marketplaces in one place.",
             "ar": "أدر المنتجات والمخزون والطلبات بين متجرك ومنصات البيع من مكان واحد."
           },
-          "img": "",
           "url": "pazaryeri-entegrasyonu"
         }
       ],
@@ -2215,10 +1938,10 @@
       "index": 23
     },
     {
-      "name": "Kart Bento — farklı boyutlu karo ızgara",
-      "description": "values-1 / ozellik-zigzag'ın görsel alternatifi: 4 kolonlu bento ızgara — ilk kart 2×2 öne çıkan karo (vurgu zemini; görseli varsa karartmalı zemin), kalan karolar sayıya göre genişleyip boş hücre bırakmaz. Karo: ikon + numara, etiket, başlık, metin; url varsa tüm karo bağlantı + köşe oku. Değerler, özellikler, hizmetler, avantajlar için. Metinler dil sözlüğü; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "name": "Tema Adres Dizini — görselli öne çıkanlar ve akan sektör adları",
+      "description": "Solda gerçek telefon ekran görüntüsü, sağda iki öne çıkan büyük bağlantı; altta sektör adları tam genişlikte büyük punto akan metin dizini. İkon kutusu ve boş karo yoktur, kelime bölünmez. «one» işaretli kayıt öne çıkar; işaret yoksa ilk iki kayıt. Adreste {{lang}} sayfa diline çözülür. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "dashboard",
+      "icon": "web",
       "category": "features",
       "subCategory": "bento",
       "tags": [
@@ -2231,12 +1954,7 @@
         "rtl"
       ],
       "desing": {
-        "max": "1240px",
-        "ust": {
-          "tr": "Temalar",
-          "en": "Themes",
-          "ar": "القوالب"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sitenize hazır bir temayla başlayın",
           "en": "Start your site from a ready theme",
@@ -2247,26 +1965,22 @@
           "en": "Live examples from Webyapar, our own theme system; choose your industry.",
           "ar": "أمثلة حية من نظام قوالبنا Webyapar؛ اختر قطاعك."
         },
-        "vurgu": true,
-        "numara": false,
-        "yuvarlak": "20px",
-        "bg": "var(--mx-site-surface-2, #E2EAF3)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "kartBg": "var(--mx-site-surface, #ffffff)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 10%, transparent)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "gorselText": "#ffffff",
-        "karartmaRenk": "#0b0d12",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "bgcolor": "var(--mx-site-surface-2, #E2EAF3)",
-        "color": "var(--mx-site-text, #111318)"
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "kimlik": "vitrin-tema",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "img": "referans/webyapar-com-mobil.webp",
+        "imgAlt": {
+          "tr": "webyapar.com web sitesinin telefon görünümü",
+          "en": "Phone view of the webyapar.com website",
+          "ar": "عرض الجوال لموقع webyapar.com"
+        },
+        "img_url": "https://webyapar.com"
       },
       "data": [
         {
-          "ikon": "palette",
           "baslik": {
             "tr": "Hazır web sitesi temaları",
             "en": "Ready-made website themes",
@@ -2277,10 +1991,10 @@
             "en": "Browse live themes in the Webyapar catalogue; we adapt the one you like.",
             "ar": "تصفّح القوالب الحية في كتالوج Webyapar ونكيّف ما يعجبك مع عملك."
           },
-          "url": "https://webyapar.com/{{lang}}/temalar/"
+          "url": "https://webyapar.com/{{lang}}/temalar/",
+          "one": true
         },
         {
-          "ikon": "category",
           "baslik": {
             "tr": "Sektörlere göre web sitesi",
             "en": "Websites by industry",
@@ -2291,113 +2005,112 @@
             "en": "Start from an example close to yours.",
             "ar": "ابدأ من مثال قريب من عملك."
           },
-          "url": "https://webyapar.com/{{lang}}/sektorler/"
+          "url": "https://webyapar.com/{{lang}}/sektorler/",
+          "one": true
         },
         {
-          "ikon": "campaign",
           "baslik": {
             "tr": "Ajans",
             "en": "Agency",
             "ar": "وكالات"
           },
-          "url": "https://webyapar.com/{{lang}}/ajans-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/ajans-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "restaurant",
           "baslik": {
             "tr": "Restoran",
             "en": "Restaurant",
             "ar": "مطاعم"
           },
-          "url": "https://webyapar.com/{{lang}}/restoran-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/restoran-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "local_hospital",
           "baslik": {
             "tr": "Klinik",
             "en": "Clinic",
             "ar": "عيادات"
           },
-          "url": "https://webyapar.com/{{lang}}/klinik-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/klinik-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "home",
           "baslik": {
             "tr": "Emlak",
             "en": "Real estate",
             "ar": "عقارات"
           },
-          "url": "https://webyapar.com/{{lang}}/emlak-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/emlak-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "gavel",
           "baslik": {
             "tr": "Hukuk bürosu",
             "en": "Law firm",
             "ar": "مكاتب محاماة"
           },
-          "url": "https://webyapar.com/{{lang}}/hukuk-burosu-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/hukuk-burosu-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "construction",
           "baslik": {
             "tr": "İnşaat",
             "en": "Construction",
             "ar": "مقاولات"
           },
-          "url": "https://webyapar.com/{{lang}}/insaat-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/insaat-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "factory",
           "baslik": {
             "tr": "Sanayi",
             "en": "Industry",
             "ar": "صناعة"
           },
-          "url": "https://webyapar.com/{{lang}}/sanayi-web-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/sanayi-web-sitesi/",
+          "one": false
         },
         {
-          "ikon": "checkroom",
           "baslik": {
             "tr": "Moda e-ticaret",
             "en": "Fashion e-commerce",
             "ar": "متاجر الأزياء"
           },
-          "url": "https://webyapar.com/{{lang}}/moda-eticaret-sitesi/"
+          "url": "https://webyapar.com/{{lang}}/moda-eticaret-sitesi/",
+          "one": false
         },
         {
-          "ikon": "shopping_cart",
           "baslik": {
             "tr": "E-ticaret kurulumu",
             "en": "E-commerce setup",
             "ar": "إنشاء متجر إلكتروني"
           },
-          "url": "https://webyapar.com/{{lang}}/e-ticaret-sitesi-kurulumu/"
+          "url": "https://webyapar.com/{{lang}}/e-ticaret-sitesi-kurulumu/",
+          "one": false
         }
       ],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "ikon": "Material Symbols adı",
           "baslik": "dil sözlüğü (zorunlu)",
-          "metin": "dil sözlüğü",
-          "etiket": "dil sözlüğü",
-          "img": "görsel yolu",
-          "url": "iç/dış bağlantı"
+          "metin": "dil sözlüğü (öne çıkanda basılır)",
+          "url": "iç/dış bağlantı (zorunlu)",
+          "one": "true → büyük bağlantı"
         }
       },
       "id": "h60ubb",
-      "path": "kart-bento",
+      "path": "tema-adres-dizini",
       "local": "body",
       "index": 24
     },
     {
-      "name": "Referans Açılan Panel — yan yana dikey şeritlerden genişleyen proje panelleri",
-      "description": "Masaüstünde yan yana dikey şeritler: kapalı şeritte sıra no ve dikey yazılmış ad, açık panel vurgu zeminde genişler — büyük amblem, sektör · yıl, kısa iş özeti, görüş sahibi ve bağlantı. Tıklayınca ya da üzerine gelince panel açılır; mobilde dikey akordeon. JS yokken tüm paneller açık iki sütunlu ızgaradır. referans-cevir-kart ve referans-perde ayrıntıyı karonun kendi alanında açar, referans-vitrin-secim çip + ayrı sahne kullanır; bu modül satırdaki şeritlerin genişliğini yeniden paylaştırır (esnek büyüme, dikey yazı, aria-expanded tetikler) — yatay açılan panel iskeleti ailede yok. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "name": "Referans Ekran Vitrini — dönüşümlü asimetrik ekran görüntüleri",
+      "description": "Gerçek sitelerin ekran görüntüleri iki öbekte: «kendi» kayıtları 7/5 bölünen kaydırmalı satırlar, «musteri» kayıtları bir geniş + üst üste iki dar kare, satır başına yön değiştirir. Her görsel gerçek adrese bağlanır; altında ad, sektör ve alan adı. Görselsiz kayıt basılmaz. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "view_week",
+      "icon": "web",
       "category": "referans",
       "subCategory": "expanding-panels",
       "tags": [
@@ -2410,14 +2123,7 @@
         "fabrika"
       ],
       "desing": {
-        "max": "1240px",
-        "bosluk": "clamp(56px, 8vw, 104px)",
-        "yuvarlak": "24px",
-        "ust": {
-          "tr": "Referanslar",
-          "en": "References",
-          "ar": "مراجعنا"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Kendi sitelerimiz en açık kanıtımız",
           "en": "Our own sites are our clearest proof",
@@ -2428,40 +2134,50 @@
           "en": "Open and explore sites we designed and keep online.",
           "ar": "افتح المواقع التي صممناها ونديرها وتفحّصها."
         },
-        "sayi": "",
-        "sayiEtiket": "",
-        "bg": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "kartBg": "var(--mx-site-surface, #f6f7f9)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
-        "listeEtiket": {
-          "tr": "Referanslar",
-          "en": "References",
-          "ar": "مراجعنا"
-        }
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "kimlik": "vitrin-referans",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "altBaslik": {
+          "tr": "Hepsi canlı, hepsi açık",
+          "en": "All live, all open",
+          "ar": "كلها منشورة ومفتوحة"
+        },
+        "altMetin": {
+          "tr": "Adrese tıklayın; hızını, menüsünü ve dil değiştirmeyi kendiniz deneyin.",
+          "en": "Click an address and test the speed, menu and language switch yourself.",
+          "ar": "انقر على العنوان وجرّب السرعة والقائمة وتبديل اللغة بنفسك."
+        },
+        "tumu_ad": {
+          "tr": "Tüm referanslar",
+          "en": "All references",
+          "ar": "جميع المراجع"
+        },
+        "tumu_url": "referanslar"
       },
       "data": [
         {
-          "ad": "Reklam Atölyesi",
-          "url": "https://reklamatolyesi.org",
+          "ad": "Webyapar",
+          "url": "https://webyapar.com",
           "sektor": {
-            "tr": "Kurumsal web sitesi",
-            "en": "Corporate website",
-            "ar": "موقع مؤسسي"
+            "tr": "Tema sistemi",
+            "en": "Theme system",
+            "ar": "نظام قوالب"
           },
           "metin": {
-            "tr": "Gaziantep’teki tabela ve reklam ajansımızın üç dilli kurumsal sitesi.",
-            "en": "The three-language corporate site of our sign and advertising agency in Gaziantep.",
-            "ar": "الموقع المؤسسي بثلاث لغات لوكالتنا للوحات والإعلان في غازي عنتاب."
-          }
+            "tr": "Hazır web sitesi temalarını canlı örneklerle sunan kendi sistemimiz.",
+            "en": "Our own system presenting ready-made website themes with live examples.",
+            "ar": "نظامنا الخاص الذي يعرض قوالب المواقع الجاهزة بأمثلة حية."
+          },
+          "img": "referans/webyapar-com.webp",
+          "alt": {
+            "tr": "webyapar.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the webyapar.com website",
+            "ar": "عرض سطح المكتب لموقع webyapar.com"
+          },
+          "grup": "kendi"
         },
         {
           "ad": "Yunus Sevğane",
@@ -2475,21 +2191,35 @@
             "tr": "Yapay zekâ proje liderliği üzerine beş dilli kişisel site.",
             "en": "A personal site in five languages about AI project leadership.",
             "ar": "موقع شخصي بخمس لغات عن قيادة مشاريع الذكاء الاصطناعي."
-          }
+          },
+          "img": "referans/sevgane-com.webp",
+          "alt": {
+            "tr": "sevgane.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the sevgane.com website",
+            "ar": "عرض سطح المكتب لموقع sevgane.com"
+          },
+          "grup": "kendi"
         },
         {
-          "ad": "Webyapar",
-          "url": "https://webyapar.com",
+          "ad": "Reklam Atölyesi",
+          "url": "https://reklamatolyesi.org",
           "sektor": {
-            "tr": "Tema sistemi",
-            "en": "Theme system",
-            "ar": "نظام قوالب"
+            "tr": "Kurumsal web sitesi",
+            "en": "Corporate website",
+            "ar": "موقع مؤسسي"
           },
           "metin": {
-            "tr": "Hazır web sitesi temalarını canlı örneklerle sunan kendi sistemimiz.",
-            "en": "Our own system presenting ready-made website themes with live examples.",
-            "ar": "نظامنا الخاص الذي يعرض قوالب المواقع الجاهزة بأمثلة حية."
-          }
+            "tr": "Gaziantep’teki tabela ve reklam ajansımızın üç dilli kurumsal sitesi.",
+            "en": "The three-language corporate site of our sign and advertising agency in Gaziantep.",
+            "ar": "الموقع المؤسسي بثلاث لغات لوكالتنا للوحات والإعلان في غازي عنتاب."
+          },
+          "img": "referans/reklamatolyesi-org.webp",
+          "alt": {
+            "tr": "reklamatolyesi.org web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the reklamatolyesi.org website",
+            "ar": "عرض سطح المكتب لموقع reklamatolyesi.org"
+          },
+          "grup": "kendi"
         },
         {
           "ad": "Arge Atölyesi",
@@ -2503,33 +2233,136 @@
             "tr": "Yapay zekâ, görüntü işleme ve robotik alanındaki Ar-Ge markamızın kurumsal sitesi.",
             "en": "The corporate site of our R&D brand in AI, image processing and robotics.",
             "ar": "الموقع المؤسسي لعلامتنا في البحث والتطوير: ذكاء اصطناعي ومعالجة صور وروبوتات."
-          }
+          },
+          "img": "referans/argeatolyesi-com.webp",
+          "alt": {
+            "tr": "argeatolyesi.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the argeatolyesi.com website",
+            "ar": "عرض سطح المكتب لموقع argeatolyesi.com"
+          },
+          "grup": "kendi"
+        },
+        {
+          "ad": "Arsera Seramik",
+          "url": "https://arseraseramik.com",
+          "sektor": {
+            "tr": "Seramik ve banyo showroom'u",
+            "en": "Ceramic and bathroom showroom",
+            "ar": "صالة عرض السيراميك والحمامات"
+          },
+          "img": "referans/arseraseramik-com.webp",
+          "alt": {
+            "tr": "arseraseramik.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the arseraseramik.com website",
+            "ar": "عرض سطح المكتب لموقع arseraseramik.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Dr. Halil İbrahim Öçalan",
+          "url": "https://drhiocalan.com",
+          "sektor": {
+            "tr": "Ortopedi ve travmatoloji",
+            "en": "Orthopedics and traumatology",
+            "ar": "جراحة العظام والإصابات"
+          },
+          "img": "referans/drhiocalan-com.webp",
+          "alt": {
+            "tr": "drhiocalan.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the drhiocalan.com website",
+            "ar": "عرض سطح المكتب لموقع drhiocalan.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Duru Agro",
+          "url": "https://duruagro.com",
+          "sektor": {
+            "tr": "Gıda makinaları",
+            "en": "Food machinery",
+            "ar": "آلات الأغذية"
+          },
+          "img": "referans/duruagro-com.webp",
+          "alt": {
+            "tr": "duruagro.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the duruagro.com website",
+            "ar": "عرض سطح المكتب لموقع duruagro.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Han Bros Cargo",
+          "url": "https://hanbroscargo.com",
+          "sektor": {
+            "tr": "Uluslararası kargo ve taşımacılık",
+            "en": "International cargo and freight",
+            "ar": "الشحن والنقل الدولي"
+          },
+          "img": "referans/hanbroscargo-com.webp",
+          "alt": {
+            "tr": "hanbroscargo.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the hanbroscargo.com website",
+            "ar": "عرض سطح المكتب لموقع hanbroscargo.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Antebinici",
+          "url": "https://www.antebinici.com.tr",
+          "sektor": {
+            "tr": "Gaziantep mutfağı",
+            "en": "Gaziantep cuisine",
+            "ar": "مطبخ غازي عنتاب"
+          },
+          "img": "referans/antebinici-com-tr.webp",
+          "alt": {
+            "tr": "antebinici.com.tr web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the antebinici.com.tr website",
+            "ar": "عرض سطح المكتب لموقع antebinici.com.tr"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Your Pistachio",
+          "url": "https://yourpistachio.com",
+          "sektor": {
+            "tr": "Antep fıstığı",
+            "en": "Gaziantep pistachio",
+            "ar": "فستق غازي عنتاب"
+          },
+          "img": "referans/yourpistachio-com.webp",
+          "alt": {
+            "tr": "yourpistachio.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the yourpistachio.com website",
+            "ar": "عرض سطح المكتب لموقع yourpistachio.com"
+          },
+          "grup": "musteri"
         }
       ],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
-          "img": "logo görseli yolu (boşsa yazı logosu)",
-          "url": "iç/dış bağlantı (dış → yeni sekme)",
-          "sektor": "dil sözlüğü (sektör / iş alanı)",
-          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
-          "kisi": "dil sözlüğü (görüş sahibi)",
-          "yil": "birlikte çalışma yılı (düz metin)"
+          "ad": "işin adı",
+          "url": "gerçek adres (zorunlu)",
+          "img": "masaüstü ekran görüntüsü 16:10 (zorunlu)",
+          "sektor": "dil sözlüğü",
+          "metin": "dil sözlüğü (kısa iş özeti)",
+          "alt": "görsel açıklaması (dil sözlüğü)",
+          "grup": "kendi | musteri"
         }
       },
       "id": "7mz3yc",
-      "path": "referans-acilan-panel",
+      "path": "referans-ekran-vitrini",
       "local": "body",
       "index": 25
     },
     {
       "name": "SSS — kn78ogd6i0",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "category": "faq",
       "subCategory": "split",
       "tags": [
@@ -2543,12 +2376,7 @@
         "rtl"
       ],
       "desing": {
-        "max": "1240px",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -2559,26 +2387,18 @@
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -2645,23 +2465,22 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "di98kb",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 26
     },
     {
       "name": "SSS — 83nnve4vj9",
-      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "description": "Solda başlık, sağda ince çizgili yerel details satırları; numara, etiket ve kart yok. Cevaptaki güvenli bağlantılar tıklanır basılır. JS'siz çalışır, RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "quiz",
+      "icon": "web",
       "category": "faq",
       "subCategory": "split",
       "tags": [
@@ -2675,12 +2494,7 @@
         "rtl"
       ],
       "desing": {
-        "max": "1240px",
-        "ust": {
-          "tr": "SSS",
-          "en": "FAQ",
-          "ar": "الأسئلة الشائعة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
@@ -2691,26 +2505,18 @@
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
         },
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "cta_goster": true,
         "cta_ad": {
           "tr": "Bize sorun",
           "en": "Ask us",
           "ar": "اسألنا"
         },
-        "cta_url": "iletisim",
-        "arama": false,
-        "filtre": false,
-        "tekAcik": true,
-        "ilkAcik": true,
-        "bg": "var(--mx-site-surface, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "kartBg": "var(--mx-site-bg, #F3F6FA)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "cta_url": "iletisim"
       },
       "data": [
         {
@@ -2777,23 +2583,22 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "soru": "dil sözlüğü (zorunlu)",
-          "cevap": "dil sözlüğü",
-          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+          "soru": "dil sözlüğü",
+          "cevap": "dil sözlüğü; yalnız <a href> korunur"
         }
       },
       "id": "7swun0",
-      "path": "sss-bolunmus",
+      "path": "sss-acik-satir",
       "local": "body",
       "index": 27
     },
     {
-      "name": "Referans Vitrin Seçim — çiplerle seçilen tek referans sahnesi",
-      "description": "Üstte referans adı çipleri, altta seçilen referansın büyük sahnesi: dev logo/yazı logosu, sektör ve yıl, görüş metni, görüş sahibi ve bağlantı. JS yoksa tüm sahneler alt alta. Aynı anda tek müşteri anlatılır (seçim etkileşimi); her referansa vaka sunumu ağırlığı verir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "name": "Referans Ekran Vitrini — dönüşümlü asimetrik ekran görüntüleri",
+      "description": "Gerçek sitelerin ekran görüntüleri iki öbekte: «kendi» kayıtları 7/5 bölünen kaydırmalı satırlar, «musteri» kayıtları bir geniş + üst üste iki dar kare, satır başına yön değiştirir. Her görsel gerçek adrese bağlanır; altında ad, sektör ve alan adı. Görselsiz kayıt basılmaz. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "highlight",
+      "icon": "web",
       "category": "referans",
       "subCategory": "spotlight-select",
       "tags": [
@@ -2806,14 +2611,7 @@
         "fabrika"
       ],
       "desing": {
-        "max": "1100px",
-        "bosluk": "clamp(56px, 8vw, 104px)",
-        "yuvarlak": "18px",
-        "ust": {
-          "tr": "Kendi markalarımız",
-          "en": "Our own brands",
-          "ar": "علاماتنا الخاصة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Önce kendi sitelerimizde kanıtlıyoruz",
           "en": "We prove it on our own sites first",
@@ -2824,20 +2622,24 @@
           "en": "We designed and run the sites of our four brands. Pick one and open it live.",
           "ar": "صممنا مواقع علاماتنا الأربع ونديرها. اختر موقعاً وافتحه مباشرة."
         },
-        "sayi": "",
-        "sayiEtiket": "",
-        "bg": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
-        "kartBg": "var(--mx-site-bg, #ffffff)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)"
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "kimlik": "referans-ekran",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 74%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "altBaslik": {
+          "tr": "Müşteri siteleri",
+          "en": "Client sites",
+          "ar": "مواقع العملاء"
+        },
+        "altMetin": {
+          "tr": "Adrese tıklayın; hızını, menüsünü ve dil değiştirmeyi kendiniz deneyin.",
+          "en": "Click an address and test the speed, menu and language switch yourself.",
+          "ar": "انقر على العنوان وجرّب السرعة والقائمة وتبديل اللغة بنفسك."
+        },
+        "tumu_ad": "",
+        "tumu_url": ""
       },
       "data": [
         {
@@ -2852,7 +2654,14 @@
             "tr": "Gaziantep’teki tabela ve reklam ajansımızın üç dilli kurumsal sitesi.",
             "en": "The three-language corporate site of our sign and advertising agency in Gaziantep.",
             "ar": "الموقع المؤسسي بثلاث لغات لوكالتنا للوحات والإعلان في غازي عنتاب."
-          }
+          },
+          "img": "referans/reklamatolyesi-org.webp",
+          "alt": {
+            "tr": "reklamatolyesi.org web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the reklamatolyesi.org website",
+            "ar": "عرض سطح المكتب لموقع reklamatolyesi.org"
+          },
+          "grup": "kendi"
         },
         {
           "ad": "Yunus Sevğane",
@@ -2866,7 +2675,14 @@
             "tr": "Yapay zekâ proje liderliği üzerine beş dilli kişisel site.",
             "en": "A personal site in five languages about AI project leadership.",
             "ar": "موقع شخصي بخمس لغات عن قيادة مشاريع الذكاء الاصطناعي."
-          }
+          },
+          "img": "referans/sevgane-com.webp",
+          "alt": {
+            "tr": "sevgane.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the sevgane.com website",
+            "ar": "عرض سطح المكتب لموقع sevgane.com"
+          },
+          "grup": "kendi"
         },
         {
           "ad": "Webyapar",
@@ -2880,7 +2696,14 @@
             "tr": "Hazır web sitesi temalarını canlı örneklerle sunan kendi sistemimiz.",
             "en": "Our own system presenting ready-made website themes with live examples.",
             "ar": "نظامنا الخاص الذي يعرض قوالب المواقع الجاهزة بأمثلة حية."
-          }
+          },
+          "img": "referans/webyapar-com.webp",
+          "alt": {
+            "tr": "webyapar.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the webyapar.com website",
+            "ar": "عرض سطح المكتب لموقع webyapar.com"
+          },
+          "grup": "kendi"
         },
         {
           "ad": "Arge Atölyesi",
@@ -2894,25 +2717,368 @@
             "tr": "Yapay zekâ, görüntü işleme ve robotik alanındaki Ar-Ge markamızın kurumsal sitesi.",
             "en": "The corporate site of our R&D brand in AI, image processing and robotics.",
             "ar": "الموقع المؤسسي لعلامتنا في البحث والتطوير: ذكاء اصطناعي ومعالجة صور وروبوتات."
-          }
+          },
+          "img": "referans/argeatolyesi-com.webp",
+          "alt": {
+            "tr": "argeatolyesi.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the argeatolyesi.com website",
+            "ar": "عرض سطح المكتب لموقع argeatolyesi.com"
+          },
+          "grup": "kendi"
+        },
+        {
+          "ad": "A.A. Roots İnşaat",
+          "url": "https://aaroots.com.tr",
+          "sektor": {
+            "tr": "İnşaat",
+            "en": "Construction",
+            "ar": "البناء"
+          },
+          "img": "referans/aaroots-com-tr.webp",
+          "alt": {
+            "tr": "aaroots.com.tr web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the aaroots.com.tr website",
+            "ar": "عرض سطح المكتب لموقع aaroots.com.tr"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Duru Agro",
+          "url": "https://duruagro.com",
+          "sektor": {
+            "tr": "Gıda makinaları",
+            "en": "Food machinery",
+            "ar": "آلات الأغذية"
+          },
+          "img": "referans/duruagro-com.webp",
+          "alt": {
+            "tr": "duruagro.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the duruagro.com website",
+            "ar": "عرض سطح المكتب لموقع duruagro.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Mesut Doğan Vinç",
+          "url": "https://mesutdoganvinc.com",
+          "sektor": {
+            "tr": "Vinç ve forklift kiralama",
+            "en": "Crane and forklift rental",
+            "ar": "تأجير الرافعات والرافعات الشوكية"
+          },
+          "img": "referans/mesutdoganvinc-com.webp",
+          "alt": {
+            "tr": "mesutdoganvinc.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the mesutdoganvinc.com website",
+            "ar": "عرض سطح المكتب لموقع mesutdoganvinc.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Oğuz İnşaat",
+          "url": "https://oguzinsaat.com.tr",
+          "sektor": {
+            "tr": "Beton delme ve kesme",
+            "en": "Concrete drilling and cutting",
+            "ar": "حفر وقطع الخرسانة"
+          },
+          "img": "referans/oguzinsaat-com-tr.webp",
+          "alt": {
+            "tr": "oguzinsaat.com.tr web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the oguzinsaat.com.tr website",
+            "ar": "عرض سطح المكتب لموقع oguzinsaat.com.tr"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Antebinici",
+          "url": "https://www.antebinici.com.tr",
+          "sektor": {
+            "tr": "Gaziantep mutfağı",
+            "en": "Gaziantep cuisine",
+            "ar": "مطبخ غازي عنتاب"
+          },
+          "img": "referans/antebinici-com-tr.webp",
+          "alt": {
+            "tr": "antebinici.com.tr web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the antebinici.com.tr website",
+            "ar": "عرض سطح المكتب لموقع antebinici.com.tr"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Okyaylar Gıda",
+          "url": "https://okyaylar.com",
+          "sektor": {
+            "tr": "Gıda üreticisi",
+            "en": "Food producer",
+            "ar": "منتج أغذية"
+          },
+          "img": "referans/okyaylar-com.webp",
+          "alt": {
+            "tr": "okyaylar.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the okyaylar.com website",
+            "ar": "عرض سطح المكتب لموقع okyaylar.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Tufan Organik",
+          "url": "https://tufanorganic.com",
+          "sektor": {
+            "tr": "Organik gıda",
+            "en": "Organic food",
+            "ar": "أغذية عضوية"
+          },
+          "img": "referans/tufanorganic-com.webp",
+          "alt": {
+            "tr": "tufanorganic.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the tufanorganic.com website",
+            "ar": "عرض سطح المكتب لموقع tufanorganic.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Your Pistachio",
+          "url": "https://yourpistachio.com",
+          "sektor": {
+            "tr": "Antep fıstığı",
+            "en": "Gaziantep pistachio",
+            "ar": "فستق غازي عنتاب"
+          },
+          "img": "referans/yourpistachio-com.webp",
+          "alt": {
+            "tr": "yourpistachio.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the yourpistachio.com website",
+            "ar": "عرض سطح المكتب لموقع yourpistachio.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Dr. Halil İbrahim Öçalan",
+          "url": "https://drhiocalan.com",
+          "sektor": {
+            "tr": "Ortopedi ve travmatoloji",
+            "en": "Orthopedics and traumatology",
+            "ar": "جراحة العظام والإصابات"
+          },
+          "img": "referans/drhiocalan-com.webp",
+          "alt": {
+            "tr": "drhiocalan.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the drhiocalan.com website",
+            "ar": "عرض سطح المكتب لموقع drhiocalan.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Opr. Dr. Saffet Ulutaş",
+          "url": "https://drsaffetulutas.com",
+          "sektor": {
+            "tr": "Doktor sitesi",
+            "en": "Physician website",
+            "ar": "موقع طبيب"
+          },
+          "img": "referans/drsaffetulutas-com.webp",
+          "alt": {
+            "tr": "drsaffetulutas.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the drsaffetulutas.com website",
+            "ar": "عرض سطح المكتب لموقع drsaffetulutas.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Han Bros Cargo",
+          "url": "https://hanbroscargo.com",
+          "sektor": {
+            "tr": "Uluslararası kargo ve taşımacılık",
+            "en": "International cargo and freight",
+            "ar": "الشحن والنقل الدولي"
+          },
+          "img": "referans/hanbroscargo-com.webp",
+          "alt": {
+            "tr": "hanbroscargo.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the hanbroscargo.com website",
+            "ar": "عرض سطح المكتب لموقع hanbroscargo.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Hanbros UK",
+          "url": "https://hanbroscargo.co.uk",
+          "sektor": {
+            "tr": "İngiltere kargo markası",
+            "en": "UK cargo brand",
+            "ar": "علامة شحن في بريطانيا"
+          },
+          "img": "referans/hanbroscargo-co-uk.webp",
+          "alt": {
+            "tr": "hanbroscargo.co.uk web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the hanbroscargo.co.uk website",
+            "ar": "عرض سطح المكتب لموقع hanbroscargo.co.uk"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Malbat Pack",
+          "url": "https://malbatpack.com",
+          "sektor": {
+            "tr": "Ambalaj",
+            "en": "Packaging",
+            "ar": "التغليف"
+          },
+          "img": "referans/malbatpack-com.webp",
+          "alt": {
+            "tr": "malbatpack.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the malbatpack.com website",
+            "ar": "عرض سطح المكتب لموقع malbatpack.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Mep Ambalaj",
+          "url": "https://mepambalaj.com",
+          "sektor": {
+            "tr": "Ambalaj",
+            "en": "Packaging",
+            "ar": "التغليف"
+          },
+          "img": "referans/mepambalaj-com.webp",
+          "alt": {
+            "tr": "mepambalaj.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the mepambalaj.com website",
+            "ar": "عرض سطح المكتب لموقع mepambalaj.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Alaabo",
+          "url": "https://alaabo.company",
+          "sektor": {
+            "tr": "Ayakkabı imalatı",
+            "en": "Footwear manufacturing",
+            "ar": "تصنيع الأحذية"
+          },
+          "img": "referans/alaabo-company.webp",
+          "alt": {
+            "tr": "alaabo.company web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the alaabo.company website",
+            "ar": "عرض سطح المكتب لموقع alaabo.company"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Gazi Koleji",
+          "url": "https://gazikoleji.com",
+          "sektor": {
+            "tr": "Özel okul",
+            "en": "Private school",
+            "ar": "مدرسة خاصة"
+          },
+          "img": "referans/gazikoleji-com.webp",
+          "alt": {
+            "tr": "gazikoleji.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the gazikoleji.com website",
+            "ar": "عرض سطح المكتب لموقع gazikoleji.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Anadolu Opera Derneği",
+          "url": "https://operadernegi.org",
+          "sektor": {
+            "tr": "Sanat derneği",
+            "en": "Arts association",
+            "ar": "جمعية فنية"
+          },
+          "img": "referans/operadernegi-org.webp",
+          "alt": {
+            "tr": "operadernegi.org web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the operadernegi.org website",
+            "ar": "عرض سطح المكتب لموقع operadernegi.org"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "SAİB Derneği",
+          "url": "https://saibdernegi.org",
+          "sektor": {
+            "tr": "İş insanları derneği",
+            "en": "Business association",
+            "ar": "جمعية رجال الأعمال"
+          },
+          "img": "referans/saibdernegi-org.webp",
+          "alt": {
+            "tr": "saibdernegi.org web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the saibdernegi.org website",
+            "ar": "عرض سطح المكتب لموقع saibdernegi.org"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Puro Cottone",
+          "url": "https://purocottone.com",
+          "sektor": {
+            "tr": "Kişiye özel terzihane",
+            "en": "Bespoke tailoring",
+            "ar": "خياطة حسب الطلب"
+          },
+          "img": "referans/purocottone-com.webp",
+          "alt": {
+            "tr": "purocottone.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the purocottone.com website",
+            "ar": "عرض سطح المكتب لموقع purocottone.com"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Ardıç Kuyumculuk",
+          "url": "https://ardickuyumculuk.com.tr",
+          "sektor": {
+            "tr": "Kuyumculuk",
+            "en": "Jewellery",
+            "ar": "المجوهرات"
+          },
+          "img": "referans/ardickuyumculuk-com-tr.webp",
+          "alt": {
+            "tr": "ardickuyumculuk.com.tr web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the ardickuyumculuk.com.tr website",
+            "ar": "عرض سطح المكتب لموقع ardickuyumculuk.com.tr"
+          },
+          "grup": "musteri"
+        },
+        {
+          "ad": "Arsera Seramik",
+          "url": "https://arseraseramik.com",
+          "sektor": {
+            "tr": "Seramik ve banyo showroom'u",
+            "en": "Ceramic and bathroom showroom",
+            "ar": "صالة عرض السيراميك والحمامات"
+          },
+          "img": "referans/arseraseramik-com.webp",
+          "alt": {
+            "tr": "arseraseramik.com web sitesinin masaüstü görünümü",
+            "en": "Desktop view of the arseraseramik.com website",
+            "ar": "عرض سطح المكتب لموقع arseraseramik.com"
+          },
+          "grup": "musteri"
         }
       ],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
-          "img": "logo görseli yolu (boşsa yazı logosu)",
-          "url": "iç/dış bağlantı (dış → yeni sekme)",
-          "sektor": "dil sözlüğü (sektör / iş alanı)",
-          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
-          "kisi": "dil sözlüğü (görüş sahibi)",
-          "yil": "birlikte çalışma yılı (düz metin)"
+          "ad": "işin adı",
+          "url": "gerçek adres (zorunlu)",
+          "img": "masaüstü ekran görüntüsü 16:10 (zorunlu)",
+          "sektor": "dil sözlüğü",
+          "metin": "dil sözlüğü (kısa iş özeti)",
+          "alt": "görsel açıklaması (dil sözlüğü)",
+          "grup": "kendi | musteri"
         }
       },
       "id": "dk0ov5",
-      "path": "referans-vitrin-secim",
+      "path": "referans-ekran-vitrini",
       "local": "body",
       "index": 28
     },
@@ -3294,10 +3460,10 @@
       "index": 29
     },
     {
-      "name": "Referans Tablo — sıra · ad · sektör · yıl satırları",
-      "description": "Yapışkan başlığın yanında satır satır referans listesi: sıra no, rozet, ad, sektör, yıl ve ok; üzerine gelince satır renklenir, ok kayar. Logo duvarı değil bir kayıt defteri: B2B/kamu referanslarını resmî liste ciddiyetiyle verir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "name": "Referans Açık Dizin — kutusuz iki sütun liste",
+      "description": "Uzun referans listesini rozet, numara ve kart olmadan iki sütunda verir: solda ad, sağda sektör, arada ince çizgi. Telefonda tek sütun; RTL uyumlu.",
       "version": "1.0.0",
-      "icon": "table_rows",
+      "icon": "web",
       "category": "referans",
       "subCategory": "table-list",
       "tags": [
@@ -3309,14 +3475,7 @@
         "fabrika"
       ],
       "desing": {
-        "max": "1200px",
-        "bosluk": "clamp(56px, 8vw, 104px)",
-        "yuvarlak": "18px",
-        "ust": {
-          "tr": "Tam liste",
-          "en": "Full list",
-          "ar": "القائمة الكاملة"
-        },
+        "max": "1320px",
         "baslik": {
           "tr": "Hepsi canlı, hepsi açık",
           "en": "All live, all open",
@@ -3327,20 +3486,11 @@
           "en": "Click an address and test the speed, menu and language switch yourself.",
           "ar": "انقر على العنوان وجرّب السرعة والقائمة وتبديل اللغة بنفسك."
         },
-        "sayi": "",
-        "sayiEtiket": "",
-        "bg": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
-        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
-        "kartBg": "var(--mx-site-bg, #ffffff)",
-        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "vurguBg": "var(--mx-site-primary, #2563eb)",
-        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "zemin": "var(--mx-site-bg, #ffffff)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 76%, var(--mx-site-bg, #ffffff))",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))"
       },
       "data": [
         {
@@ -3383,9 +3533,9 @@
           "ad": "Geveze Ajans",
           "url": "https://gevezeajans.com",
           "sektor": {
-            "tr": "Açıkhava reklamcılığı",
-            "en": "Outdoor advertising",
-            "ar": "الإعلان الخارجي"
+            "tr": "Reklam ajansı",
+            "en": "Advertising agency",
+            "ar": "وكالة إعلانات"
           }
         },
         {
@@ -3644,21 +3794,306 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "data",
+        "kaynak": "desing/data",
         "alanlar": {
-          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
-          "img": "logo görseli yolu (boşsa yazı logosu)",
-          "url": "iç/dış bağlantı (dış → yeni sekme)",
-          "sektor": "dil sözlüğü (sektör / iş alanı)",
-          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
-          "kisi": "dil sözlüğü (görüş sahibi)",
-          "yil": "birlikte çalışma yılı (düz metin)"
+          "ad": "dil sözlüğü ya da düz metin",
+          "url": "bağlantı",
+          "sektor": "dil sözlüğü"
         }
       },
       "id": "t48gm1",
-      "path": "referans-tablo",
+      "path": "referans-acik-dizin",
       "local": "body",
       "index": 30
+    },
+    {
+      "name": {
+        "tr": "Çerez İnce Şerit — tam genişlik",
+        "en": "Cookie Thin Strip — full width",
+        "ar": "شريط ملفات ارتباط رفيع بعرض كامل"
+      },
+      "description": "cerez-banner-2'nin ince, tam genişlik hâli: ham cookie.css'in .cookie-banner kutu ölçülerini (480px, ortalama kaydırması) sıfırlar, açılış başlığını ve çağrıyı örtmez. Rıza sözleşmesi cerez-banner ile aynı: localStorage mxCerezRizaV1 + mxCookieV1, «mx:cerez-riza» olayı, [data-mx-cerez-tercih] / window.mxCerezTercihAc.",
+      "path": "cerez-banner-4",
+      "local": "footer",
+      "category": "e-commerce",
+      "subCategory": "alt-serit",
+      "version": "1.0.0",
+      "update": "2026-11-01",
+      "icon": "cookie",
+      "tags": [
+        "çerez",
+        "cookie",
+        "kvkk",
+        "rıza",
+        "consent",
+        "ar"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing; rıza: localStorage mxCerezRizaV1 + «mx:cerez-riza» olayı (cerez-banner ile aynı)"
+      },
+      "desing": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "surface": "var(--mx-site-surface, #f6f6f4)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
+        "radius": "16px",
+        "privacyUrl": "cerez-politikasi",
+        "rizaSurumu": "1",
+        "title": {
+          "tr": "",
+          "en": "",
+          "ar": ""
+        },
+        "text": {
+          "tr": "Zorunlu çerezler dışındakileri yalnız izin verirseniz kullanırız.",
+          "en": "We use non-essential cookies only if you allow them.",
+          "ar": "لا نستخدم ملفات الارتباط غير الضرورية إلا بإذنك."
+        },
+        "acceptText": {
+          "tr": "Tümünü kabul et",
+          "en": "Accept all",
+          "ar": "قبول الكل"
+        },
+        "rejectText": {
+          "tr": "Reddet",
+          "en": "Reject",
+          "ar": "رفض"
+        },
+        "prefsText": {
+          "tr": "Tercihler",
+          "en": "Preferences",
+          "ar": "التفضيلات"
+        },
+        "saveText": {
+          "tr": "Seçimleri kaydet",
+          "en": "Save choices",
+          "ar": "حفظ الاختيارات"
+        },
+        "moreText": {
+          "tr": "Çerez politikası",
+          "en": "Cookie policy",
+          "ar": "سياسة ملفات الارتباط"
+        },
+        "zorunluText": {
+          "tr": "Zorunlu",
+          "en": "Strictly necessary",
+          "ar": "ضرورية"
+        },
+        "zorunluDesc": {
+          "tr": "Oturum ve güvenlik için gerekir; kapatılamaz.",
+          "en": "Needed for session and security; cannot be turned off.",
+          "ar": "مطلوبة للجلسة والأمان؛ لا يمكن إيقافها."
+        },
+        "islevselText": {
+          "tr": "İşlevsel",
+          "en": "Functional",
+          "ar": "وظيفية"
+        },
+        "islevselDesc": {
+          "tr": "Dil ve görünüm gibi tercihlerinizi hatırlar.",
+          "en": "Remembers preferences such as language and display.",
+          "ar": "تتذكر تفضيلاتك مثل اللغة والعرض."
+        },
+        "analitikText": {
+          "tr": "Analitik",
+          "en": "Analytics",
+          "ar": "تحليلية"
+        },
+        "analitikDesc": {
+          "tr": "Sitenin nasıl kullanıldığını ölçer.",
+          "en": "Measures how the site is used.",
+          "ar": "تقيس كيفية استخدام الموقع."
+        },
+        "pazarlamaText": {
+          "tr": "Pazarlama",
+          "en": "Marketing",
+          "ar": "تسويقية"
+        },
+        "pazarlamaDesc": {
+          "tr": "İlgi alanınıza göre içerik ve reklam gösterir.",
+          "en": "Shows content and ads based on your interests.",
+          "ar": "تعرض محتوى وإعلانات وفق اهتماماتك."
+        },
+        "kabulVurgu": false,
+        "ince": true
+      },
+      "data": [],
+      "id": "hmnrez",
+      "index": 31
+    },
+    {
+      "name": "Hizmet Manşet Dizin — kutusuz dev başlık satırları",
+      "description": "Kutu ve ikon olmadan satır başına bir hizmet: solda dev başlık bağlantısı, sağda açıklama, arada ince çizgi. Üzerine gelince başlık kayar ve vurgu rengini alır. Telefonda tek sütun. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "web",
+      "category": "hizmet-grid",
+      "subCategory": "headline-index",
+      "tags": [
+        "hizmet",
+        "services",
+        "index",
+        "typography",
+        "rtl"
+      ],
+      "desing": {
+        "kimlik": "hizmet-dizin",
+        "max": "1320px",
+        "zemin": "var(--mx-site-surface-2, #ebf1f7)",
+        "yazi": "var(--mx-site-text, #111318)",
+        "soluk": "color-mix(in srgb, var(--mx-site-text, #111318) 78%, var(--mx-site-surface-2, #ebf1f7))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 18%, transparent)",
+        "vurgu": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 88%, var(--mx-site-text, #111318))",
+        "baslik": {
+          "tr": "Web, mobil ve özel uygulama odaklı dijital hizmetler",
+          "en": "Digital services focused on web, mobile and custom apps",
+          "ar": "خدمات رقمية تركز على الويب والجوال والتطبيقات المخصصة"
+        },
+        "metin": {
+          "tr": "İhtiyacınıza uygun hizmeti seçin; ayrıntı için sayfasına geçin.",
+          "en": "Pick the service that fits your need and open its page for details.",
+          "ar": "اختر الخدمة المناسبة لاحتياجك وافتح صفحتها للتفاصيل."
+        }
+      },
+      "data": [
+        {
+          "baslik": {
+            "tr": "Web tasarım",
+            "en": "Web design",
+            "ar": "تصميم المواقع"
+          },
+          "metin": {
+            "tr": "Kurumsal site, tanıtım sitesi ve e-ticaret; mobil uyumlu, hızlı ve arama motorlarına hazır.",
+            "en": "Corporate, brochure and e-commerce sites; responsive, fast and search-ready.",
+            "ar": "مواقع شركات وتعريفية وتجارة إلكترونية؛ متجاوبة وسريعة وجاهزة لمحركات البحث."
+          },
+          "url": "web-tasarim"
+        },
+        {
+          "baslik": {
+            "tr": "Mobil uygulama",
+            "en": "Mobile apps",
+            "ar": "تطبيقات الجوال"
+          },
+          "metin": {
+            "tr": "Flutter ile iOS ve Android uygulamaları; mağaza yayını ve bakım dahil.",
+            "en": "iOS and Android apps with Flutter, including store release and maintenance.",
+            "ar": "تطبيقات iOS وAndroid بتقنية Flutter مع النشر في المتاجر والصيانة."
+          },
+          "url": "mobil-uygulama"
+        },
+        {
+          "baslik": {
+            "tr": "Özel uygulama geliştirme",
+            "en": "Custom application development",
+            "ar": "تطوير تطبيقات مخصصة"
+          },
+          "metin": {
+            "tr": "İşinize özel web tabanlı uygulamalar, yönetim panelleri ve entegrasyonlar.",
+            "en": "Custom web applications, admin panels and integrations for your business.",
+            "ar": "تطبيقات ويب ولوحات إدارة وتكاملات مخصصة لعملك."
+          },
+          "url": "ozel-uygulama-gelistirme"
+        },
+        {
+          "baslik": {
+            "tr": "SEO hizmeti",
+            "en": "SEO service",
+            "ar": "خدمة تحسين محركات البحث"
+          },
+          "metin": {
+            "tr": "Teknik SEO, içerik ve görünürlük çalışmaları.",
+            "en": "Technical SEO, content and visibility work.",
+            "ar": "تحسين تقني ومحتوى وزيادة الظهور."
+          },
+          "url": "seo-hizmeti"
+        },
+        {
+          "baslik": {
+            "tr": "Mobil uygulama SEO (ASO)",
+            "en": "App store optimization (ASO)",
+            "ar": "تحسين ظهور التطبيقات (ASO)"
+          },
+          "metin": {
+            "tr": "App Store ve Google Play sayfanızın adı, görselleri ve metni aranır hâle gelir.",
+            "en": "Make your App Store and Google Play name, visuals and copy findable.",
+            "ar": "نجعل اسم تطبيقك وصوره ونصوصه قابلة للعثور في App Store وGoogle Play."
+          },
+          "url": "mobil-uygulama-seo-aso"
+        },
+        {
+          "baslik": {
+            "tr": "Pazaryeri entegrasyonu",
+            "en": "Marketplace integration",
+            "ar": "التكامل مع منصات البيع"
+          },
+          "metin": {
+            "tr": "Ürün, stok ve siparişi mağazanızla pazaryerleri arasında tek yerden yönetin.",
+            "en": "Manage products, stock and orders between your store and marketplaces in one place.",
+            "ar": "أدر المنتجات والمخزون والطلبات بين متجرك ومنصات البيع من مكان واحد."
+          },
+          "url": "pazaryeri-entegrasyonu"
+        },
+        {
+          "baslik": {
+            "tr": "Reklam yönetimi",
+            "en": "Advertising management",
+            "ar": "إدارة الإعلانات"
+          },
+          "metin": {
+            "tr": "Google Ads ve sosyal medya reklam kampanyalarının kurulumu ve yönetimi.",
+            "en": "Setup and management of Google Ads and social media ad campaigns.",
+            "ar": "إعداد وإدارة حملات إعلانات Google ووسائل التواصل."
+          },
+          "url": "reklam-yonetimi"
+        },
+        {
+          "baslik": {
+            "tr": "Sosyal medya yönetimi",
+            "en": "Social media management",
+            "ar": "إدارة وسائل التواصل"
+          },
+          "metin": {
+            "tr": "Hesap yönetimi, içerik planı ve topluluk yönetimi.",
+            "en": "Account management, content planning and community management.",
+            "ar": "إدارة الحسابات وخطة المحتوى وإدارة المجتمع."
+          },
+          "url": "sosyal-media"
+        },
+        {
+          "baslik": {
+            "tr": "Fotoğraf çekimi",
+            "en": "Photography",
+            "ar": "التصوير"
+          },
+          "metin": {
+            "tr": "Ürün ve kurumsal tanıtım fotoğrafları.",
+            "en": "Product and corporate promotional photography.",
+            "ar": "صور المنتجات والتعريف بالشركة."
+          },
+          "url": "fotograf-cekimi"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data",
+        "alanlar": {
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "url": "iç/dış bağlantı"
+        }
+      },
+      "id": "bpj0bz",
+      "path": "hizmet-manset-dizin",
+      "local": "body",
+      "index": 32
     }
   ]
 }
