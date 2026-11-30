@@ -13,5 +13,5 @@
 <path d="M215 450h470" stroke-opacity=".5"/>
 <rect x="240" y="370" width="64" height="80" rx="8" fill="#1D71B8" stroke="none"/><rect x="340" y="330" width="64" height="120" rx="8" fill="#1D71B8" stroke="none"/><rect x="440" y="290" width="64" height="160" rx="8" fill="#1D71B8" stroke="none"/><rect x="540" y="256" width="64" height="194" rx="8" fill="#7DBBF5" stroke="none"/>
 <path d="M240 345l100-44 100-38 140-24"/><path d="M540 239l36-3-10 34" />
-<circle cx="650" cy="262" r="40" fill="#0C1724"/><text x="650" y="276" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="40" fill="#fff" stroke="none">#1</text></g></g>
+<circle cx="650" cy="262" r="40" fill="#0C1724"/><polygon points="650.0,238.0 655.9,253.9 672.8,254.6 659.5,265.1 664.1,281.4 650.0,272.0 635.9,281.4 640.5,265.1 627.2,254.6 644.1,253.9" fill="#7DBBF5" stroke="none"/></g></g>
 </svg>
