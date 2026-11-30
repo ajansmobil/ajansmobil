@@ -109,9 +109,10 @@
   .b0000-sayfa-acik-yan-mbas { margin-block-end: 10px; color: color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff)); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
   .b0000-sayfa-acik-yan-urun { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: start; }
   .b0000-sayfa-acik-yan-urun--yalin { grid-template-columns: minmax(0, 1fr); }
-  .b0000-sayfa-acik-yan-medya { overflow: hidden; border-radius: 18px; background: var(--mx-site-surface, #f6f7f9); }
-  .b0000-sayfa-acik-yan-gorsel { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.5s ease; }
-  .b0000-sayfa-acik-yan-medya:hover .b0000-sayfa-acik-yan-gorsel { transform: scale(1.03); }
+  
+  .b0000-sayfa-acik-yan-medya { overflow: hidden; border-radius: 18px; background: var(--mx-site-surface, #f6f7f9); transition: transform 0.5s ease; }
+  .b0000-sayfa-acik-yan-gorsel { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+  .b0000-sayfa-acik-yan-medya:hover { transform: scale(1.03); }
   .b0000-sayfa-acik-yan-bilgi { display: grid; align-content: start; gap: 16px; }
   .b0000-sayfa-acik-yan-rozet { justify-self: start; padding: 4px 12px; border-radius: 999px; background: color-mix(in srgb, var(--mx-site-primary, #2563eb) 12%, var(--mx-site-bg, #ffffff)); color: color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318)); font-size: 0.82rem; font-weight: 700; }
   .b0000-sayfa-acik-yan-giris { color: color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff)); font-size: 1.1rem; line-height: 1.7; }
