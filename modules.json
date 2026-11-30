@@ -2,23 +2,99 @@
   "data": [
     {
       "index": 0,
-      "name": "Menü 4",
-      "path": "menu-4",
+      "name": "Üst Alt Çubuk — mobilde ekranın altında sabit sekme çubuğu",
+      "path": "ust-alt-cubuk",
       "local": "header",
       "desing": {
-        "logo": "logo.svg",
-        "color": "#0B1120",
-        "height": "100px",
-        "background-color": "#FFFFFF",
-        "sticky": "true",
-        "menubg": "#155A93",
-        "menutext": "#FFFFFF",
-        "menuhoverbg": "rgba(255,255,255,.18)"
+        "color": "#0C1724",
+        "max": "1240px",
+        "bosluk": "0px",
+        "yuvarlak": "18px",
+        "bg": "#FFFFFF",
+        "text": "#0C1724",
+        "muted": "#4A5A6B",
+        "kartBg": "#F3F6FA",
+        "cizgi": "#D5DEE8",
+        "accent": "#1D71B8",
+        "accentInk": "#1D71B8",
+        "accentText": "#FFFFFF",
+        "vurguBg": "#1D71B8",
+        "vurguText": "#FFFFFF",
+        "logoH": "46px",
+        "bgcolor": "#FFFFFF",
+        "cta_ad": "WhatsApp",
+        "cta_url": "https://wa.me/905316791014",
+        "tel": "0531 679 10 14",
+        "eposta": "info@ajansmobil.com",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "logoimg": ""
       },
       "id": "f3hsb0",
       "category": "menu",
       "version": "1.0.0",
-      "icon": "menu"
+      "icon": "bottom_navigation",
+      "description": "Geniş ekranda logo, menü, dil ve düğme tek satır. Telefonda menü başparmak bölgesine iner: ekranın altında sabit, ikonlu ilk dört sayfa + «Menü» sekmesi; Menü alttan kayan bir sayfa (sheet) açar: iki sütun sayfa kutuları, telefon, e-posta, dil. JS yoksa üstte sarılan liste. Hamburger üstte değil, uygulamalardaki gibi altta sekme çubuğu: tek elle kullanım, sayfalar her an görünür; menü alttan açılan sayfa. Sayfalar site sayfalarından, dil seçici {{langbar}}, logo {{logo}}. Mobil menü erişilebilir (aria-expanded, Esc, odak). Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "name": "ek bağlantı adı (dil sözlüğü)",
+          "url": "iç yol ya da dış adres (dış adres yeni sekmede)"
+        }
+      },
+      "data": [
+        {
+          "name": {
+            "tr": "Web",
+            "en": "Web",
+            "ar": "ويب"
+          },
+          "url": "web-tasarim"
+        },
+        {
+          "name": {
+            "tr": "Mobil",
+            "en": "Apps",
+            "ar": "تطبيقات"
+          },
+          "url": "mobil-uygulama"
+        },
+        {
+          "name": {
+            "tr": "Yazılım",
+            "en": "Software",
+            "ar": "برمجيات"
+          },
+          "url": "ozel-uygulama-gelistirme"
+        },
+        {
+          "name": {
+            "tr": "SEO",
+            "en": "SEO",
+            "ar": "سيو"
+          },
+          "url": "seo-hizmeti"
+        },
+        {
+          "name": {
+            "tr": "ASO",
+            "en": "ASO",
+            "ar": "ASO"
+          },
+          "url": "mobil-uygulama-seo-aso"
+        },
+        {
+          "name": {
+            "tr": "Pazaryeri",
+            "en": "Markets",
+            "ar": "منصات البيع"
+          },
+          "url": "pazaryeri-entegrasyonu"
+        }
+      ]
     },
     {
       "index": 1,
@@ -44,54 +120,66 @@
     },
     {
       "index": 2,
-      "name": "İletişim",
-      "path": "contact-3",
+      "name": "İletişim Büyük Düğmeler — dokunmaya hazır eylem düğmeleri",
+      "path": "iletisim-buyuk-dugmeler",
       "local": "body",
       "desing": {
-        "color": "var(--mx-site-text, #0B1120)",
-        "name": {
+        "max": "1240px",
+        "yuvarlak": "24px",
+        "baslik": {
           "tr": "Bize Ulaşın",
           "en": "Contact Us",
           "ar": "اتصل بنا"
         },
-        "margin": "30px 0px 30px 0px",
-        "stil": "",
-        "linkcolor": "var(--mx-site-primary, #1D71B8)"
+        "metin": {
+          "tr": "Size en kolay gelen yoldan yazın ya da arayın.",
+          "en": "Write or call, whichever is easiest for you.",
+          "ar": "راسلنا أو اتصل بنا بالطريقة الأسهل لك."
+        },
+        "telefon": "0531 679 10 14",
+        "whatsapp": "905316791014",
+        "eposta": "info@ajansmobil.com",
+        "adres": {
+          "tr": "Gaziantep, Türkiye",
+          "en": "Gaziantep, Turkey",
+          "ar": "غازي عنتاب، تركيا"
+        },
+        "haritaUrl": "https://maps.google.com/?q=Gaziantep",
+        "bg": "var(--mx-site-bg, #F3F6FA)",
+        "kartBg": "var(--mx-site-surface, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "ust": "",
+        "saat": "",
+        "haritaGomme": "",
+        "waMesaj": "",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
-      "data": [
-        {
-          "icon": "phone",
-          "text": "0531 679 10 14",
-          "url": "tel:05316791014"
-        },
-        {
-          "icon": "chat",
-          "text": {
-            "tr": "WhatsApp ile yazın: 0531 679 10 14",
-            "en": "Message us on WhatsApp: 0531 679 10 14",
-            "ar": "راسلنا عبر واتساب: 0531 679 10 14"
-          },
-          "url": "https://wa.me/905316791014"
-        },
-        {
-          "icon": "email",
-          "text": "info@ajansmobil.com",
-          "url": "mailto:info@ajansmobil.com"
-        },
-        {
-          "icon": "map",
-          "text": {
-            "tr": "Gaziantep, Türkiye",
-            "en": "Gaziantep, Turkey",
-            "ar": "غازي عنتاب، تركيا"
-          },
-          "url": "https://maps.google.com/?q=Gaziantep"
-        }
-      ],
+      "data": [],
       "id": "a5mvw9",
       "category": "contact",
       "version": "1.0.0",
-      "icon": "contact_mail"
+      "icon": "touch_app",
+      "description": "Her kanal ekran genişliğinde büyük, dokunmatik bir düğme: ikon, eylem yazısı ve değer; telefonda başparmakla tek dokunuş. Mobil-öncelikli: liste değil eylem; özellikle telefonla arama/WhatsApp'ın baskın olduğu yerel işletmeler için. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      }
     },
     {
       "index": 3,
@@ -190,24 +278,11 @@
     {
       "index": 7,
       "name": "Page Desing",
-      "path": "page-desing-5",
+      "path": "sayfa-bant-yan",
       "local": "body",
       "category": "page",
       "desing": {
-        "height": "100",
-        "opacity": "0.5",
-        "font-size": "36",
-        "backgroundcolor": "#0B1120",
-        "menu-active": "var(--mx-site-primary, #1D71B8)",
-        "textcolor": "#fff",
-        "stil": "",
-        "activetext": "var(--mx-site-primary-contrast, #ffffff)",
-        "bgcolor": "var(--mx-site-surface, #ffffff)",
-        "border_radius": "8px",
-        "card_shadow": "0 10px 28px rgba(0, 0, 0, 0.12)",
-        "color": "var(--mx-site-text, #111111)",
-        "colortitle": "var(--mx-site-text, #111111)",
-        "coloractive": "var(--mx-site-text, #000000)",
+        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
         "ui": {
           "tr": {
             "home": "Anasayfa",
@@ -240,79 +315,81 @@
             "next": "التالي"
           }
         },
-        "noTitle": {
-          "tr": "Başlık Yok",
-          "en": "No title",
-          "ar": "بدون عنوان"
-        },
-        "productNavAria": {
-          "tr": "Ürün navigasyonu",
-          "en": "Product navigation",
-          "ar": "تنقل المنتج"
-        }
+        "max": "1240px",
+        "yuvarlak": "20px",
+        "whatsapp": "905316791014",
+        "contact_path": "iletisim",
+        "vurguBg": "#0C1724",
+        "vurguText": "#FFFFFF",
+        "bg": "var(--mx-site-bg, #F3F6FA)",
+        "kartBg": "var(--mx-site-surface, #ffffff)",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "id": "dajchd",
       "version": "1.0.0",
-      "icon": "web"
+      "icon": "view_sidebar",
+      "description": "Tam genişlikte vurgu renkli başlık bandı (varsa sayfa bant görseli üstünde), içinde gezinti yolu ve başlık; altında yapışkan yan menü ve içerik sütunu. Bant bölümün tamamını kaplar, menü çizgisiz yalın satırlardan oluşur ve kaydırırken sabit kalır; dar ekranda menü çekmeceye girer. Sayfa metni, menü, ürün detayı ve önceki/sonraki page-desing-5 ile aynı veriden; arayüz metinleri desing.ui ya da 24 dilli sözlük. Renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "page",
+        "alanlar": {
+          "page.text": "sayfa metni (dil sözlüğü; HTML ise olduğu gibi, düz metin satır başına paragraf)",
+          "page.img": "sayfa/ürün görseli (/page/<id>/)",
+          "page.bgimg": "bant/kapak görseli (/page/<id>/bg/)",
+          "page.desc": "ürün ölçüleri (genislik · derinlik · yukseklik · agirlik · malzeme)",
+          "desing.ui": "arayüz metinleri {dil: {home, products, dimensions, dimNote, quote, whatsapp, prev, next}} — yoksa lang.json",
+          "desing.contact_path": "Teklif düğmesinin sayfası (varsayılan iletisim)",
+          "desing.whatsapp": "WhatsApp numarası (yalnız rakamlar kullanılır)"
+        }
+      }
     },
     {
       "index": 10,
-      "name": "WhatsApp 6",
-      "path": "whatsapp-6",
+      "name": "WhatsApp",
+      "path": "whatsapp",
       "local": "footer",
       "category": "contact",
       "id": "pjkf5g",
       "desing": {
         "number": "905316791014",
-        "img": "logo.svg",
-        "name": {
-          "tr": "Müşteri Desteği",
-          "en": "Customer Support",
-          "ar": "دعم العملاء"
-        },
-        "status": {
-          "tr": "Şu anda çevrimiçi",
-          "en": "Currently online",
-          "ar": "متصل الآن"
-        },
-        "message": {
-          "tr": "Merhaba! Size nasıl yardımcı olabilirim?",
-          "en": "Hello! How can I help you?",
-          "ar": "مرحباً! كيف يمكنني مساعدتك؟"
-        },
-        "time": {
-          "tr": "Şimdi",
-          "en": "Now",
-          "ar": "الآن"
-        },
-        "button_text": {
-          "tr": "Sohbete Başla",
-          "en": "Start Chat",
-          "ar": "ابدأ المحادثة"
-        },
-        "avatar": "agent.png",
+        "name": "WhatsApp",
         "position": "fixed",
-        "color": "#25D366",
-        "z_index": 10000,
-        "advanced_features": true,
-        "custom_functions": true,
-        "advanced_integration": true,
-        "avatarAlt": {
-          "tr": "Destek temsilcisi",
-          "en": "Support agent",
-          "ar": "ممثل الدعم"
-        }
+        "color": "#0B6B4F",
+        "z_index": 890,
+        "bottom": "24px",
+        "wa_yazi": "#FFFFFF",
+        "responsive": true,
+        "cerezKacin": true
       },
-      "data": []
+      "data": [],
+      "icon": "chat",
+      "version": "1.0.0",
+      "description": "Sabit floating WhatsApp butonu modülü. Sayfanın sağ alt köşesinde yeşil WhatsApp ikonu gösterir, tıklandığında otomatik mesaj başlatır. 7 farklı projede kullanılır: üretim, lojistik, ajans, inşaat ve e-ticaret sektörlerinde. Z-index yüksek önceliği, responsive pozisyonlama ve custom mesaj template özellikleri vardır.",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      }
     },
     {
       "name": "Page Desing 2",
       "desing": {
         "height": "100",
         "opacity": "0.5",
-        "font-size": "50",
-        "backgroundcolor": "#000",
-        "textcolor": "#fff",
+        "font-size": "30",
+        "backgroundcolor": "#0C1724",
+        "textcolor": "#FFFFFF",
         "category": "page"
       },
       "category": "page",
@@ -355,18 +432,10 @@
       "index": 10
     },
     {
-      "name": {
-        "tr": "Hero 5 — Tam ekran parallax / video",
-        "en": "Hero 5 — Full-screen parallax / video",
-        "ar": "هيرو 5 — شاشة كاملة بارالاكس / فيديو"
-      },
-      "description": {
-        "tr": "Tam ekran hero: arka plan görseli (desing.img) ya da sessiz döngü video (desing.video + zorunlu poster; reduced-motion'da yalnız poster). Üstte koyu→şeffaf gradient scrim (overlay/overlayText çifti), hafif parallax (JS, reduced-motion'da kapalı), aşağı kaydır oku. desing.stil: ortali | sol | alt-serit (metin alt şeritte yarı saydam kart). Yükseklik desing.yukseklik (vh, min 480px). Üç dil + RTL.",
-        "en": "Full-screen hero: background image (desing.img) or muted looping video (desing.video + required poster; poster only under reduced-motion). Dark→transparent gradient scrim on top (overlay/overlayText pair), light parallax (JS, off under reduced-motion), scroll-down arrow. desing.stil: ortali | sol | alt-serit (text in a translucent bottom strip card). Height desing.yukseklik (vh, min 480px). Three languages + RTL.",
-        "ar": "هيرو بملء الشاشة: صورة خلفية (desing.img) أو فيديو صامت متكرر (desing.video مع poster إلزامي؛ عند تقليل الحركة يظهر الـ poster فقط). تدرّج داكن→شفاف فوق الصورة (زوج overlay/overlayText)، بارالاكس خفيف (JS، يتوقف عند تقليل الحركة)، سهم التمرير للأسفل. desing.stil: ortali | sol | alt-serit (النص في شريط سفلي شبه شفاف). الارتفاع desing.yukseklik (vh، الحد الأدنى 480px). ثلاث لغات + RTL."
-      },
+      "name": "Açılış Hizmet Seçici — metin + hızlı geçiş satırları kartı",
+      "description": "Solda h1, metin ve düğmeler; sağda üstü görsel bantlı bir kart ve içinde maddeler oklu geçiş satırları (url varsa satırın tamamı bağlantı, hover'da ok kayar). Maddeler bilgi değil yönlendirmedir: ziyaretçi açılışta doğrudan hizmetine/bölümüne geçer. Başlık h1, ilk görsel eager. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "fullscreen",
+      "icon": "list_alt",
       "category": "hero",
       "tags": [
         "hero",
@@ -377,73 +446,139 @@
         "ar"
       ],
       "desing": {
-        "stil": "sol",
-        "hiza": "sol",
-        "yukseklik": 82,
-        "max": "1200px",
+        "max": "1240px",
         "img": "hero-ajansmobil.webp",
-        "video": "",
-        "poster": "",
         "alt": {
           "tr": "Web sitesi, mobil uygulama ve kod ekranı çizimi",
           "en": "Illustration of a website, a mobile app and a code editor",
           "ar": "رسم توضيحي لموقع وتطبيق جوال ومحرر شيفرة"
         },
-        "overlay": "color-mix(in srgb, #155A93 18%, #08131E)",
-        "overlayText": "#ffffff",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "bg": "var(--mx-site-bg, #ffffff)",
-        "radius": "16px",
-        "eyebrow": {
-          "tr": "Gaziantep · web · mobil · özel uygulama",
-          "en": "Gaziantep · web · mobile · custom apps",
-          "ar": "غازي عنتاب · ويب · جوال · تطبيقات مخصصة"
-        },
-        "title": {
-          "tr": "Fikrinizi çalışan web sitesine, mobil uygulamaya ve özel yazılıma dönüştürüyoruz",
-          "en": "We turn your idea into a working website, mobile app and custom software",
-          "ar": "نحوّل فكرتك إلى موقع وتطبيق جوال وبرمجيات مخصصة تعمل بكفاءة"
-        },
+        "accent": "#7CC0F5",
+        "accentText": "#08131E",
+        "bg": "#0C1724",
         "metin": {
           "tr": "Ajans Mobil; kurumsal web sitelerini, iOS ve Android uygulamalarını ve işinize özel yönetim panellerini tasarlar, geliştirir ve yayında yanınızda durur.",
           "en": "Ajans Mobil designs, builds and supports corporate websites, iOS and Android apps and custom management panels made for your business.",
           "ar": "تصمّم أجانس موبيل مواقع الشركات وتطبيقات iOS وAndroid ولوحات الإدارة المخصصة لعملك وتطوّرها وتبقى بجانبك بعد الإطلاق."
         },
-        "cta1": {
+        "cta2_url": "hizmetlerimiz",
+        "text": "#FFFFFF",
+        "muted": "#B9C7D6",
+        "kartBg": "#14263A",
+        "cizgi": "rgba(255,255,255,.16)",
+        "accentInk": "#7CC0F5",
+        "vurguBg": "#7CC0F5",
+        "vurguText": "#08131E",
+        "bgcolor": "#0C1724",
+        "color": "#FFFFFF",
+        "bosluk": "clamp(40px, 6vw, 84px)",
+        "yuvarlak": "24px",
+        "ust": {
+          "tr": "Gaziantep · web · mobil · özel uygulama",
+          "en": "Gaziantep · web · mobile · custom apps",
+          "ar": "غازي عنتاب · ويب · جوال · تطبيقات مخصصة"
+        },
+        "baslik": {
+          "tr": "Web siteniz, uygulamanız ve yazılımınız tek ekipten",
+          "en": "Your website, app and software from one team",
+          "ar": "موقعك وتطبيقك وبرمجياتك من فريق واحد"
+        },
+        "cta_ad": {
           "tr": "Projenizi anlatın",
           "en": "Tell us about your project",
           "ar": "حدّثنا عن مشروعك"
         },
-        "cta1_url": "iletisim",
-        "cta2": {
+        "cta_url": "iletisim",
+        "cta2_ad": {
           "tr": "Hizmetleri inceleyin",
           "en": "Explore services",
           "ar": "استعرض الخدمات"
         },
-        "cta2_url": "hizmetlerimiz",
-        "scroll_label": {
-          "tr": "Aşağı kaydır",
-          "en": "Scroll down",
-          "ar": "مرّر للأسفل"
-        }
+        "img2": "",
+        "video": "",
+        "poster": "",
+        "rozet_ikon": "",
+        "rozet_deger": "",
+        "rozet_metin": ""
       },
-      "data": [],
+      "data": [
+        {
+          "ikon": "web",
+          "metin": {
+            "tr": "Web tasarım",
+            "en": "Web design",
+            "ar": "تصميم المواقع"
+          },
+          "url": "web-tasarim"
+        },
+        {
+          "ikon": "smartphone",
+          "metin": {
+            "tr": "Mobil uygulama",
+            "en": "Mobile apps",
+            "ar": "تطبيقات الجوال"
+          },
+          "url": "mobil-uygulama"
+        },
+        {
+          "ikon": "code",
+          "metin": {
+            "tr": "Özel yazılım",
+            "en": "Custom software",
+            "ar": "برمجيات مخصصة"
+          },
+          "url": "ozel-uygulama-gelistirme"
+        },
+        {
+          "ikon": "trending_up",
+          "metin": {
+            "tr": "SEO",
+            "en": "SEO",
+            "ar": "تحسين محركات البحث"
+          },
+          "url": "seo-hizmeti"
+        },
+        {
+          "ikon": "search",
+          "metin": {
+            "tr": "Mobil uygulama SEO (ASO)",
+            "en": "App store optimization (ASO)",
+            "ar": "تحسين ظهور التطبيقات (ASO)"
+          },
+          "url": "mobil-uygulama-seo-aso"
+        },
+        {
+          "ikon": "storefront",
+          "metin": {
+            "tr": "Pazaryeri entegrasyonu",
+            "en": "Marketplace integration",
+            "ar": "التكامل مع منصات البيع"
+          },
+          "url": "pazaryeri-entegrasyonu"
+        }
+      ],
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing/data",
+        "alanlar": {
+          "ikon": "madde ikonu (Material Symbols)",
+          "deger": "sayı/değer (ör. 1.200+, dil sözlüğü olabilir)",
+          "metin": "madde metni (dil sözlüğü)",
+          "img": "madde görseli (mozaik yerleşimlerde)",
+          "url": "madde bağlantısı"
+        }
       },
       "id": "dykuk8",
-      "path": "hero-5",
+      "path": "acilis-hizmet-secici",
       "local": "body",
       "index": 10
     },
     {
-      "name": "Zigzag Özellik",
-      "description": "Görsel-metin sırası satır satır değişen (sol/sağ) özellik anlatımı: numara rozeti, h3, paragraf, mini CTA; görsel kenarında dekoratif çerçeve/gölge. Kaydırmada satırlar sırayla belirir (IntersectionObserver; reduced-motion ya da JS yoksa hep görünür). desing.stil: cerceve | yuzen | sade. RTL'de sıra kendiliğinden aynalanır. Veri: data[] = [{baslik{tr,en,ar}, metin{}, img, alt{}, url, ctaLabel{}?}]. Renkler yalnız token; koyu mod otomatik.",
+      "name": "Özellik Yapışkan Görsel — sabit görselin yanında akan numaralı özellikler",
+      "description": "Bir yanda ana görsel kaydırırken ekranda sabit kalır, öbür yanda numaralı özellikler geniş aralıklarla akar; her özelliğin önünde ince çizgi ve büyük sıra numarası. Görsel ve metin ayrı hızda akar (sticky görsel); uzun özellik anlatımlarında görsel bağlam kaybolmaz. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "view_agenda",
+      "icon": "vertical_split",
       "category": "ozellik",
       "tags": [
         "özellik",
@@ -453,38 +588,47 @@
         "ar"
       ],
       "desing": {
-        "stil": "cerceve",
-        "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "textcolor": "var(--mx-site-text, #1b1b1b)",
-        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
-        "surface": "var(--mx-site-surface, #f6f6f4)",
-        "surface2": "var(--mx-site-surface-2, #ececea)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
-        "radius": "20px",
-        "numara": true,
-        "eyebrow": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
+        "yuvarlak": "24px",
+        "ust": {
           "tr": "Neden Ajans Mobil?",
           "en": "Why Ajans Mobil?",
           "ar": "لماذا أجانس موبيل؟"
         },
-        "title": {
+        "baslik": {
           "tr": "İşinizi anlayan, söz verdiğini yazılı veren ekip",
           "en": "A team that understands your business and puts promises in writing",
           "ar": "فريق يفهم عملك ويكتب وعوده"
         },
-        "description": {
+        "metin": {
           "tr": "Çalışma biçimimiz üç basit ilkeye dayanır.",
           "en": "Our way of working rests on three simple principles.",
           "ar": "يرتكز أسلوب عملنا على ثلاثة مبادئ بسيطة."
         },
-        "ctaLabel": {
+        "img": "ozellik-ekip.webp",
+        "imgAlt": {
+          "tr": "Tek ekip ve tek muhatap çizimi",
+          "en": "Illustration of one team and one contact",
+          "ar": "رسم توضيحي لفريق واحد وجهة اتصال واحدة"
+        },
+        "linkMetin": {
           "tr": "İletişime geçin",
           "en": "Get in touch",
           "ar": "تواصل معنا"
-        }
+        },
+        "bg": "var(--mx-site-bg, #F3F6FA)",
+        "kartBg": "var(--mx-site-surface, #ffffff)",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
@@ -548,10 +692,19 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "baslik": "özellik adı — dil sözlüğü (zorunlu)",
+          "metin": "açıklama — dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "img": "görsel yolu (destekleyen yerleşimde; ana görsel yoksa ilk görsel)",
+          "alt": "görsel alt metni — dil sözlüğü",
+          "url": "bağlantı",
+          "linkMetin": "bağlantı yazısı (yoksa eski `ctaLabel`, o da yoksa «Devamını oku»)"
+        }
       },
       "id": "ja94k1",
-      "path": "ozellik-zigzag",
+      "path": "ozellik-yapiskan-gorsel",
       "local": "body",
       "index": 11
     },
@@ -708,10 +861,10 @@
       "index": 12
     },
     {
-      "name": "Süreç Adımları",
-      "description": "3–6 adımlık süreç anlatımı: çizgi/ok ile bağlı daire numaralar, altında başlık + metin. Aktif adım vurgusu kaydırmayla ilerler (IntersectionObserver; JS yoksa tüm adımlar düz görünür). desing.stil: yatay (çizgiyle bağlı sıra; mobilde dikey zaman çizgisi) | dikey (iki yanlı zaman çizgisi) | kartli (kart + ok ayraç). Veri: data[] = [{no?, baslik{tr,en,ar}, metin{}, ikon?}]. Renkler yalnız token; koyu mod otomatik; RTL'de ok/çizgi yönü aynalanır.",
+      "name": "Süreç Yatay Ray — kaydırılan koyu adım kartları",
+      "description": "Koyu zeminde adımlar yatay kaydırılan uzun kartlar: üstte kontur dev numara, varsa görsel, altta etiket, başlık, metin ve süre; önceki/sonraki düğmeleri. Çok adımlı süreç tek ekran yüksekliğinde kalır (yatay ray); kontur numaralar sinematik, koyu bir dil verir. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
-      "icon": "timeline",
+      "icon": "view_carousel",
       "category": "surec",
       "tags": [
         "süreç",
@@ -722,42 +875,41 @@
         "ar"
       ],
       "desing": {
-        "stil": "yatay",
-        "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "textcolor": "var(--mx-site-text, #1b1b1b)",
-        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
-        "surface": "var(--mx-site-surface, #f6f6f4)",
-        "surface2": "var(--mx-site-surface-2, #ececea)",
-        "accent": "var(--mx-site-primary, #2563eb)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent)",
-        "radius": "16px",
-        "eyebrow": {
+        "max": "1240px",
+        "bgcolor": "#0C1724",
+        "accent": "#7CC0F5",
+        "accentText": "#08131E",
+        "bg": "#0C1724",
+        "text": "#FFFFFF",
+        "muted": "#B9C7D6",
+        "kartBg": "#14263A",
+        "cizgi": "rgba(255,255,255,.16)",
+        "accentInk": "#7CC0F5",
+        "vurguBg": "#7CC0F5",
+        "vurguText": "#08131E",
+        "color": "#FFFFFF",
+        "yuvarlak": "24px",
+        "ust": {
           "tr": "Nasıl çalışıyoruz?",
           "en": "How we work",
           "ar": "كيف نعمل؟"
         },
-        "title": {
+        "baslik": {
           "tr": "Dört adımda fikirden yayına",
           "en": "From idea to launch in four steps",
           "ar": "من الفكرة إلى الإطلاق في أربع خطوات"
         },
-        "description": {
+        "metin": {
           "tr": "İlk görüşmeden teslime kadar her aşamada ne olacağını önceden bilirsiniz.",
           "en": "From the first call to handover, you know in advance what happens at every stage.",
           "ar": "من أول اتصال حتى التسليم، تعرف مسبقًا ما سيحدث في كل مرحلة."
         },
-        "stepLabel": {
+        "adimEtiket": {
           "tr": "Adım {n}",
           "en": "Step {n}",
           "ar": "الخطوة {n}"
         },
-        "listLabel": {
-          "tr": "Süreç adımları",
-          "en": "Process steps",
-          "ar": "خطوات العملية"
-        }
+        "bosluk": "clamp(56px, 8vw, 104px)"
       },
       "data": [
         {
@@ -816,31 +968,26 @@
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "baslik": "adım adı — dil sözlüğü (zorunlu)",
+          "metin": "adımın açıklaması — dil sözlüğü",
+          "ikon": "Material Symbols adı",
+          "sure": "süre / takvim (ör. «1 hafta») — dil sözlüğü",
+          "no": "elle numara (yoksa 01, 02 …)",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı"
+        }
       },
       "id": "ev1sz3",
-      "path": "surec-adimlar",
+      "path": "surec-yatay-ray",
       "local": "body",
       "index": 13
     },
     {
-      "name": "CTA Şerit 1",
+      "name": "Çağrı WhatsApp — sohbet penceresi kartı",
       "desing": {
-        "stil": "",
-        "max": "1200px",
-        "gradient": "linear-gradient(135deg, #0B2A47 0%, #155A93 100%)",
-        "btnbg": "#FFFFFF",
-        "btncolor": "#0B2A47",
-        "title": {
-          "tr": "Projenizi birlikte planlayalım",
-          "en": "Let's plan your project together",
-          "ar": "لنخطط لمشروعك معًا"
-        },
-        "description": {
-          "tr": "Web sitesi, mobil uygulama ya da özel yazılım ihtiyacınızı yazın; size dönüş yapalım. WhatsApp'tan da ulaşabilirsiniz.",
-          "en": "Tell us about your website, mobile app or custom software need and we'll get back to you. You can also reach us on WhatsApp.",
-          "ar": "اكتب لنا عن احتياجك من موقع أو تطبيق جوال أو برمجيات مخصصة وسنعاود الاتصال بك. يمكنك أيضًا مراسلتنا عبر واتساب."
-        },
+        "max": "1240px",
         "btn1Text": {
           "tr": "İletişime geç",
           "en": "Contact us",
@@ -852,143 +999,131 @@
           "en": "Our services",
           "ar": "خدماتنا"
         },
-        "btn2Url": "hizmetlerimiz"
+        "btn2Url": "hizmetlerimiz",
+        "yuvarlak": "24px",
+        "ust": {
+          "tr": "Teklif",
+          "en": "Quote",
+          "ar": "عرض سعر"
+        },
+        "baslik": {
+          "tr": "Projenizi birlikte planlayalım",
+          "en": "Let's plan your project together",
+          "ar": "لنخطط لمشروعك معًا"
+        },
+        "metin": {
+          "tr": "Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.",
+          "en": "Write to us about your website, app or software need and let’s talk scope.",
+          "ar": "اكتب لنا عن حاجتك من موقع أو تطبيق أو برمجيات ولنتحدث عن النطاق."
+        },
+        "number": "905316791014",
+        "numberText": "0531 679 10 14",
+        "waLabel": {
+          "tr": "WhatsApp ile yazın",
+          "en": "Message on WhatsApp",
+          "ar": "راسلنا عبر واتساب"
+        },
+        "waTitle": "Ajans Mobil",
+        "waMessage": {
+          "tr": "Merhaba, projem için bilgi almak istiyorum.",
+          "en": "Hello, I would like information for my project.",
+          "ar": "مرحبًا، أود معلومات عن مشروعي."
+        },
+        "bg": "var(--mx-site-bg, #F3F6FA)",
+        "kartBg": "var(--mx-site-surface, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #F3F6FA)",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "img": "",
+        "alt": "",
+        "ikon": "",
+        "not": "",
+        "hours": "",
+        "hoursLabel": "",
+        "yaziRenk": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
       },
       "category": "cta",
-      "description": "Harekete geçirici çağrı (CTA) şerit modülü. Gradient arka plan üzerinde başlık, açıklama ve iki buton gösterir. Buton URL'leri dil öneki olmadan pathnext (iletisim, urunler) — site routing ekler. Çok dilli metin ve animasyonlu giriş içerir. Görsel varyant desing.stil (31 Eki 2026): \"\" klasik (gradient anahtarı tam genişlik bant, bugünkü görünüm) · \"gradient\" (token gradient primary→koyu, yuvarlak köşeli iç bant, ortalı yığın, ışık daireleri, hap düğmeler) · \"kart-yuzen\" (sayfa zemininde yüzen yüzey kartı, dekoratif primary daireler, sol vurgu çizgisi). Varyant renkleri yalnız var(--mx-site-*) token çiftleri.",
-      "version": "1.2.0",
-      "icon": "campaign",
+      "description": "Solda başlık + düğmeler; sağda sohbet penceresi görünümlü kart: üst çubukta WhatsApp başlığı, balonda çalışma saati, altta «yaz» düğmesi. Numara yoksa yalnız sol taraf ortalanır. cta-3'ün düz WhatsApp kartı yerine gerçek mesajlaşma arayüzü taklidi (balon + gönder çubuğu); anlık iletişime çağırır. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Başlık da düğme de yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "chat",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (madde)",
+          "baslik": "dil sözlüğü (madde yazısı, zorunlu)",
+          "aciklama": "dil sözlüğü (madde alt yazısı)"
+        }
       },
       "id": "2dbd36",
-      "path": "cta-1",
+      "path": "cagri-whatsapp",
       "local": "body",
       "data": [],
       "index": 14
     },
     {
-      "name": "Footer 9 — Kurumsal",
+      "name": "Footer Bento — Karo ızgara",
       "desing": {
         "showlang": true,
         "maxpages": 8,
-        "bgcolor": "var(--mx-site-surface-2, #1f2937)",
-        "color": "var(--mx-site-text, #f3f4f6)",
-        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #f3f4f6) 72%, transparent)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #1D71B8) 80%, var(--mx-site-text, #192027))",
-        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #f3f4f6) 18%, transparent)",
-        "logo_maxh": "56px",
-        "logo_plate": true,
-        "about": {
+        "bgcolor": "var(--mx-site-surface-2, #E2EAF3)",
+        "social": [
+          {
+            "ad": "WhatsApp",
+            "url": "https://wa.me/905316791014"
+          }
+        ],
+        "logo": "logo.svg",
+        "logo_h": "56px",
+        "max": "1240px",
+        "yuvarlak": "22px",
+        "hakkinda": {
           "tr": "Gaziantep merkezli web, mobil ve özel uygulama geliştirme ajansı.",
           "en": "Gaziantep-based web, mobile and custom application development agency.",
           "ar": "وكالة في غازي عنتاب لتطوير المواقع وتطبيقات الجوال والتطبيقات المخصصة."
         },
-        "title_pages": {
-          "tr": "Sayfalar",
-          "en": "Pages",
-          "ar": "الصفحات"
+        "cta_ad": {
+          "tr": "Projenizi anlatın",
+          "en": "Tell us about your project",
+          "ar": "حدّثنا عن مشروعك"
         },
-        "title_contact": {
-          "tr": "İletişim",
-          "en": "Contact",
-          "ar": "اتصل بنا"
+        "cta_url": "iletisim",
+        "tel": "0531 679 10 14",
+        "eposta": "info@ajansmobil.com",
+        "adres": {
+          "tr": "Gaziantep, Türkiye",
+          "en": "Gaziantep, Turkey",
+          "ar": "غازي عنتاب، تركيا"
         },
-        "title_social": {
-          "tr": "Bizi Takip Edin",
-          "en": "Follow Us",
-          "ar": "تابعنا"
-        },
-        "address": "Gaziantep, Türkiye",
-        "phone": "0531 679 10 14",
-        "email": "info@ajansmobil.com",
-        "social": [],
-        "legal": [
-          {
-            "text": {
-              "tr": "Misyon",
-              "en": "Mission",
-              "ar": "المهمة"
-            },
-            "href": "misyon"
-          },
-          {
-            "text": {
-              "tr": "Vizyon",
-              "en": "Vision",
-              "ar": "الرؤية"
-            },
-            "href": "vizyon"
-          },
-          {
-            "text": {
-              "tr": "Kalite Politikamız",
-              "en": "Quality Policy",
-              "ar": "سياسة الجودة"
-            },
-            "href": "kalite-politikamiz"
-          },
-          {
-            "text": {
-              "tr": "Gizlilik Politikası",
-              "en": "Privacy Policy",
-              "ar": "سياسة الخصوصية"
-            },
-            "href": "gizlilik-politikasi"
-          },
-          {
-            "text": {
-              "tr": "Kişisel Veriler",
-              "en": "Personal Data",
-              "ar": "البيانات الشخصية"
-            },
-            "href": "kisisel-veriler-be2"
-          },
-          {
-            "text": {
-              "tr": "Kullanıcı Hakları",
-              "en": "User Rights",
-              "ar": "حقوق المستخدم"
-            },
-            "href": "kullanici-haklari"
-          },
-          {
-            "text": {
-              "tr": "Yasal Uyarı",
-              "en": "Legal Notice",
-              "ar": "إشعار قانوني"
-            },
-            "href": "yasal-uyari-mh6"
-          },
-          {
-            "text": {
-              "tr": "Çerez Politikası",
-              "en": "Cookie Policy",
-              "ar": "سياسة ملفات تعريف الارتباط"
-            },
-            "href": "cerez-politikasi"
-          }
-        ],
-        "rightsText": {
-          "tr": "Tüm hakları saklıdır.",
-          "en": "All rights reserved.",
-          "ar": "جميع الحقوق محفوظة."
-        }
+        "showsocial": true,
+        "bg": "var(--mx-site-surface-2, #E2EAF3)",
+        "karo": "var(--mx-site-surface, #ffffff)",
+        "text": "var(--mx-site-text, #17181c)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #17181c) 66%, var(--mx-site-surface, #ffffff))",
+        "accent": "var(--mx-site-primary, #6d28d9)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "color": "var(--mx-site-text, #17181c)"
       },
       "category": "footer",
       "data": [],
-      "description": "Kurumsal alt bilgi (footer): 4 sütun — marka (logo + kısa metin), sayfalar, iletişim (address/phone/email; boşsa setting.phone/email, hiçbiri yoksa sütun gizli), sosyal (social: [{ad,url}]; boşsa gizli). Alt şerit: telif (yıl otomatik), yasal bağlantılar (legal: [{text,href}], dil önekli), dil seçici. Renkler yalnız desing anahtarı + var(--mx-site-*, fallback): token'sız sitede fallback, colorScheme:auto sitede koyu mod uyumlu. logo_maxh / logo_plate footer-3 ile aynı.",
+      "description": "Her bilgi bloğu ayrı yuvarlak karo: büyük marka karosu (logo + kısa metin + isteğe bağlı CTA hapı) · sayfalar · iletişim · sosyal · telif · dil · vurgu renkli «başa dön» karosu. Eksik karo boş hücre bırakmaz (ızgara alanları sınıfla yeniden dağılır). 4 sütun → 2 sütun (≤1024) → tek sütun + yan yana dil/yukarı (≤768). Veri yoksa karo basılmaz (hakkında → setting.description, iletişim → setting, sosyal → wmSocialBar). Metinler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
       "version": "1.0.0",
-      "icon": "footer",
+      "icon": "dashboard",
       "veri": {
         "statik": true,
         "dinamik": false,
         "kaynak": "desing/data"
       },
       "id": "twauvw",
-      "path": "footer-9",
+      "path": "footer-bento",
       "local": "footer",
       "index": 15
     },
@@ -1097,6 +1232,32 @@
         },
         {
           "baslik": {
+            "tr": "Mobil uygulama SEO (ASO)",
+            "en": "App store optimization (ASO)",
+            "ar": "تحسين ظهور التطبيقات (ASO)"
+          },
+          "metin": {
+            "tr": "App Store ve Google Play sayfanızın adı, görselleri ve metni aranır hâle gelir.",
+            "en": "Make your App Store and Google Play name, visuals and copy findable.",
+            "ar": "نجعل اسم تطبيقك وصوره ونصوصه قابلة للعثور في App Store وGoogle Play."
+          },
+          "url": "mobil-uygulama-seo-aso"
+        },
+        {
+          "baslik": {
+            "tr": "Pazaryeri entegrasyonu",
+            "en": "Marketplace integration",
+            "ar": "التكامل مع منصات البيع"
+          },
+          "metin": {
+            "tr": "Ürün, stok ve siparişi mağazanızla pazaryerleri arasında tek yerden yönetin.",
+            "en": "Manage products, stock and orders between your store and marketplaces in one place.",
+            "ar": "أدر المنتجات والمخزون والطلبات بين متجرك ومنصات البيع من مكان واحد."
+          },
+          "url": "pazaryeri-entegrasyonu"
+        },
+        {
+          "baslik": {
             "tr": "Reklam yönetimi",
             "en": "Advertising management",
             "ar": "إدارة الإعلانات"
@@ -1142,74 +1303,87 @@
     {
       "name": "SSS — ytf1pt3kuv",
       "desing": {
-        "max": "900px",
-        "bgcolor": "transparent",
-        "cardbg": "#f8fafc",
-        "bordercolor": "#e2e8f0",
-        "titlecolor": "#1e293b",
-        "textcolor": "#475569",
-        "accent": "var(--mx-site-primary, #1D71B8)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "ust": {
           "tr": "SSS",
           "en": "FAQ",
           "ar": "الأسئلة الشائعة"
         },
-        "title": {
+        "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
           "ar": "الأسئلة الشائعة"
         },
-        "description": {
+        "metin": {
           "tr": "Merak ettiğiniz soruların kısa cevapları.",
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
-        }
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
-          "question": {
+          "soru": {
             "tr": "Gaziantep'te web tasarım hizmeti veriyor musunuz?",
             "en": "Do you offer web design services in Gaziantep?",
             "ar": "هل تقدمون خدمة تصميم المواقع في غازي عنتاب؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Ajans Mobil Gaziantep merkezli çalışır; kurumsal site, tanıtım sitesi ve e-ticaret sitesi tasarlar. Görüşmeler telefon, WhatsApp veya e-posta üzerinden yürütülebilir.",
             "en": "Yes. Ajans Mobil is based in Gaziantep and designs corporate sites, brochure sites and e-commerce sites. Meetings can be held by phone, on WhatsApp or by e-mail.",
             "ar": "نعم. أجانس موبيل مقرها غازي عنتاب وتصمم المواقع المؤسسية والتعريفية والمتاجر الإلكترونية. يمكن إجراء الاجتماعات بالهاتف أو عبر واتساب أو البريد الإلكتروني."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Web siteniz mobil uyumlu mu olur?",
             "en": "Will my website work well on mobile?",
             "ar": "هل سيكون موقعي متوافقًا مع الجوال؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Tüm siteler mobil uyumlu (responsive) hazırlanır ve yayından önce telefon ve masaüstü ekranlarında kontrol edilir.",
             "en": "Yes. Every site is built responsive and checked on phone and desktop screens before launch.",
             "ar": "نعم. تُبنى جميع المواقع بتصميم متجاوب وتُفحص على شاشات الهاتف والحاسوب قبل الإطلاق."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Sitem hangi dillerde yayınlanabilir?",
             "en": "Which languages can my site be published in?",
             "ar": "بأي لغات يمكن نشر موقعي؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Türkçe, İngilizce ve Arapça desteklenir. Arapça sayfalarda sağdan sola yerleşim kullanılır.",
             "en": "Turkish, English and Arabic are supported. Arabic pages use a right-to-left layout.",
             "ar": "ندعم التركية والإنجليزية والعربية. وتستخدم الصفحات العربية اتجاه الكتابة من اليمين إلى اليسار."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Web siteniz Google'da ilk sırada çıkar mı?",
             "en": "Will my site rank first on Google?",
             "ar": "هل سيظهر موقعي في المركز الأول على جوجل؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Sıralama garantisi vermeyiz. Teknik SEO zeminini, özgün içeriği ve yapısal veriyi hazırlarız; sonuçları ölçer ve raporlarız.",
             "en": "We do not guarantee rankings. We prepare the technical SEO foundation, original content and structured data, then measure and report the results.",
             "ar": "لا نضمن ترتيبًا معينًا. نجهز الأساس التقني للسيو والمحتوى الأصلي والبيانات المنظمة، ثم نقيس النتائج ونبلغ بها."
@@ -1217,114 +1391,132 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
       },
       "id": "xji27t",
-      "path": "faq-1",
+      "path": "sss-bolunmus",
       "local": "body",
       "index": 17
     },
     {
       "name": "SSS — zh2u4fbto0",
       "desing": {
-        "max": "900px",
-        "bgcolor": "transparent",
-        "cardbg": "#f8fafc",
-        "bordercolor": "#e2e8f0",
-        "titlecolor": "#1e293b",
-        "textcolor": "#475569",
-        "accent": "var(--mx-site-primary, #1D71B8)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "ust": {
           "tr": "SSS",
           "en": "FAQ",
           "ar": "الأسئلة الشائعة"
         },
-        "title": {
+        "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
           "ar": "الأسئلة الشائعة"
         },
-        "description": {
+        "metin": {
           "tr": "Merak ettiğiniz soruların kısa cevapları.",
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
-        }
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
-          "question": {
+          "soru": {
             "tr": "Gaziantep'te mobil uygulama geliştirme hizmeti veriyor musunuz?",
             "en": "Do you develop mobile apps in Gaziantep?",
             "ar": "هل تطورون تطبيقات الجوال في غازي عنتاب؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Ajans Mobil Gaziantep merkezlidir ve iOS ile Android için mobil uygulama geliştirir.",
             "en": "Yes. Ajans Mobil is based in Gaziantep and develops mobile apps for iOS and Android.",
             "ar": "نعم. أجانس موبيل مقرها غازي عنتاب وتطوّر تطبيقات الجوال لنظامي iOS وAndroid."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Uygulamayı hem iOS hem Android için yapıyor musunuz?",
             "en": "Do you build the app for both iOS and Android?",
             "ar": "هل تبنون التطبيق لنظامي iOS وAndroid معًا؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Flutter ile tek kod tabanından iki platforma da çıkıyoruz; bu, geliştirme ve güncelleme sürecini sadeleştirir.",
             "en": "Yes. With Flutter we ship to both platforms from a single codebase, which simplifies development and updates.",
             "ar": "نعم. بتقنية Flutter نصدر التطبيق للنظامين من قاعدة شيفرة واحدة، مما يبسّط التطوير والتحديث."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Mağaza yayınını ve onayını siz mi alıyorsunuz?",
             "en": "Do you handle the store release and approval?",
             "ar": "هل تتولون النشر في المتاجر والحصول على الموافقة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Uygulama App Store ve Google Play'in inceleme sürecinden geçer; onay kararını mağazalar verir. Bu süreçte yayına hazırlık ve gönderimde destek veriyoruz.",
             "en": "The app goes through the App Store and Google Play review process; the stores make the approval decision. We support you with release preparation and submission.",
             "ar": "يمر التطبيق بعملية المراجعة في App Store وGoogle Play، وقرار الموافقة يعود إلى المتاجر. ندعمك في التحضير للنشر وإرسال التطبيق."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Uygulama yayınlandıktan sonra destek veriyor musunuz?",
             "en": "Do you provide support after the app is published?",
             "ar": "هل تقدمون الدعم بعد نشر التطبيق؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Hata düzeltme, güncelleme ve yeni özellik geliştirme için bakım desteği sağlıyoruz.",
             "en": "Yes. We provide maintenance for bug fixes, updates and new feature development.",
             "ar": "نعم. نقدم دعم الصيانة لإصلاح الأخطاء والتحديثات وتطوير ميزات جديدة."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Mobil uygulama maliyeti neye göre belirlenir?",
             "en": "What determines the cost of a mobile app?",
             "ar": "ما الذي يحدد تكلفة تطبيق الجوال؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Maliyet kapsama bağlıdır: ekran sayısı, kullanıcı girişi, bildirim ve ödeme gibi özellikler ile web sitesi ya da yönetim paneliyle bağlantı ihtiyacı belirleyicidir. İhtiyaç netleştikten sonra size yazılı bir yol haritasıyla dönüş yaparız.",
             "en": "Cost depends on scope: the number of screens, features such as login, notifications and payments, and whether the app must work with a website or admin panel. Once the need is clear, we reply with a written roadmap.",
             "ar": "تعتمد التكلفة على النطاق: عدد الشاشات، وميزات مثل تسجيل الدخول والإشعارات والدفع، والحاجة إلى الربط بموقع إلكتروني أو لوحة إدارة. بعد وضوح الاحتياج نرد عليك بخارطة طريق مكتوبة."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Mobil uygulama ne kadar sürede hazırlanır?",
             "en": "How long does it take to build a mobile app?",
             "ar": "كم يستغرق إعداد تطبيق الجوال؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Süre uygulamanın kapsamına göre değişir. Geliştirme kısa aşamalarla ilerler ve her aşamada sizden geri bildirim alırız; aşamalar ihtiyaç netleştirme adımından sonra hazırladığımız yol haritasında yer alır.",
             "en": "The timeline depends on the app's scope. Development moves in short stages with your feedback at each one; the stages are set out in the roadmap we prepare after clarifying the need.",
             "ar": "تختلف المدة حسب نطاق التطبيق. يتقدم التطوير على مراحل قصيرة ونأخذ ملاحظاتك في كل مرحلة؛ وتُحدَّد المراحل في خارطة الطريق التي نعدّها بعد توضيح الاحتياج."
@@ -1332,138 +1524,156 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
       },
       "id": "uejvey",
-      "path": "faq-1",
+      "path": "sss-bolunmus",
       "local": "body",
       "index": 18
     },
     {
       "name": "SSS — egsgh4ls65",
       "desing": {
-        "max": "900px",
-        "bgcolor": "transparent",
-        "cardbg": "#f8fafc",
-        "bordercolor": "#e2e8f0",
-        "titlecolor": "#1e293b",
-        "textcolor": "#475569",
-        "accent": "var(--mx-site-primary, #1D71B8)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "ust": {
           "tr": "SSS",
           "en": "FAQ",
           "ar": "الأسئلة الشائعة"
         },
-        "title": {
+        "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
           "ar": "الأسئلة الشائعة"
         },
-        "description": {
+        "metin": {
           "tr": "Merak ettiğiniz soruların kısa cevapları.",
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
-        }
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
-          "question": {
+          "soru": {
             "tr": "Özel yazılım ile hazır yazılım arasındaki fark nedir?",
             "en": "What is the difference between custom and ready-made software?",
             "ar": "ما الفرق بين البرمجيات المخصصة والجاهزة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Hazır yazılım herkese uygun genel bir üründür. Özel yazılım ise yalnızca sizin süreçleriniz için tasarlanır; gereksiz özellik taşımaz ve işinizle birlikte büyüyebilir.",
             "en": "Ready-made software is a general product for everyone. Custom software is designed only for your processes, carries no unnecessary features and can grow with your business.",
             "ar": "البرنامج الجاهز منتج عام يناسب الجميع، أما البرنامج المخصص فيُصمَّم لإجراءاتك وحدها دون ميزات زائدة ويمكنه النمو مع عملك."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Excel ile yürüttüğüm işi uygulamaya taşıyabilir misiniz?",
             "en": "Can you move the work I run in Excel into an application?",
             "ar": "هل يمكنكم نقل عملي من إكسل إلى تطبيق؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Excel'de yürüyen kayıt, takip ve raporlama işleri; kullanıcı yetkileri ve yedekleme ile birlikte web tabanlı bir uygulamaya taşınabilir.",
             "en": "Yes. Records, tracking and reporting done in Excel can be moved to a web-based application together with user permissions and backups.",
             "ar": "نعم. يمكن نقل أعمال التسجيل والمتابعة والتقارير من إكسل إلى تطبيق قائم على الويب مع صلاحيات المستخدمين والنسخ الاحتياطي."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Uygulama web sitem veya mobil uygulamamla bağlanabilir mi?",
             "en": "Can the application connect to my website or mobile app?",
             "ar": "هل يمكن ربط التطبيق بموقعي أو تطبيق الجوال؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Arka uç (API) aracılığıyla web siteniz, mobil uygulamanız ve mevcut sistemlerinizle veri alışverişi yapacak şekilde tasarlanabilir.",
             "en": "Yes. Through a back end (API) it can exchange data with your website, mobile app and existing systems.",
             "ar": "نعم. عبر واجهة خلفية (API) يمكن تبادل البيانات مع موقعك وتطبيق الجوال وأنظمتك الحالية."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Verilerim güvende olur mu?",
             "en": "Will my data be safe?",
             "ar": "هل ستكون بياناتي آمنة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Kullanıcı yetkileri, veri güvenliği ve yedekleme planı geliştirme sürecinin başından itibaren tasarıma dahil edilir.",
             "en": "User permissions, data security and a backup plan are part of the design from the start of development.",
             "ar": "تدخل صلاحيات المستخدمين وأمان البيانات وخطة النسخ الاحتياطي في التصميم منذ بداية التطوير."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Özel yazılımın maliyeti nasıl belirlenir?",
             "en": "How is the cost of custom software determined?",
             "ar": "كيف تُحدَّد تكلفة البرمجيات المخصصة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Maliyet kapsama bağlıdır: ekranlar, kullanıcı rolleri, entegrasyonlar ve raporlama ihtiyacı belirleyicidir. Küçük ve net bir ihtiyaç, kapsamı sınırlı tutularak aşamalı geliştirilebilir; ihtiyaç küçükse önce hazır bir çözümün yeterli olup olmadığına birlikte bakarız.",
             "en": "Cost depends on scope: screens, user roles, integrations and reporting needs. A small, clear need can be built in stages with a limited scope; if the need is small, we first check together whether a ready-made solution is enough.",
             "ar": "تعتمد التكلفة على النطاق: الشاشات وأدوار المستخدمين والتكاملات واحتياجات التقارير. يمكن تطوير احتياج صغير وواضح على مراحل بنطاق محدود، وإذا كان الاحتياج صغيرًا نتحقق معًا أولًا مما إذا كان حل جاهز يكفي."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Özel yazılım ne kadar sürede hazırlanır?",
             "en": "How long does custom software take?",
             "ar": "كم يستغرق إعداد برمجية مخصصة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Süre kapsama göre değişir. İş kısa aşamalarla ilerler ve her aşamada geri bildirim alınır; böylece ihtiyaç netleştikçe yön değiştirmek mümkündür. İhtiyaç analizinden sonra size yazılı bir yol haritası sunarız.",
             "en": "It depends on scope. Work moves in short stages with feedback at each one, so the direction can change as the need becomes clearer. After the needs analysis we give you a written roadmap.",
             "ar": "تختلف المدة حسب النطاق. يتقدم العمل على مراحل قصيرة مع ملاحظات في كل مرحلة، ما يتيح تغيير الاتجاه كلما اتضح الاحتياج. بعد تحليل الاحتياج نقدّم لك خارطة طريق مكتوبة."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Üretim veya ticaret işletmesi için yazılım geliştiriyor musunuz?",
             "en": "Do you build software for manufacturing or trading businesses?",
             "ar": "هل تطوّرون برمجيات لشركات الإنتاج أو التجارة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Üretim, ticaret ve hizmet alanındaki işletmeler için sipariş, teklif ve müşteri takip araçları, kayıt takip uygulamaları ve yönetim panelleri geliştiriyoruz.",
             "en": "Yes. We build order, quote and customer tracking tools, record-keeping apps and admin panels for manufacturing, trading and service businesses.",
             "ar": "نعم. نطوّر أدوات تتبع الطلبات وعروض الأسعار والعملاء وتطبيقات تتبع السجلات ولوحات الإدارة لشركات الإنتاج والتجارة والخدمات."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Yayından sonra bakım ve geliştirme sürüyor mu?",
             "en": "Does maintenance and development continue after launch?",
             "ar": "هل تستمر الصيانة والتطوير بعد الإطلاق؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Yeni ihtiyaçlar çıktıkça uygulamayı genişletiriz; kullanıcı yetkileri, veri güvenliği ve yedekleme planı geliştirmenin başından itibaren tasarıma dahildir.",
             "en": "Yes. We extend the application as new needs arise; user permissions, data security and the backup plan are part of the design from the start.",
             "ar": "نعم. نوسّع التطبيق كلما ظهرت احتياجات جديدة؛ وصلاحيات المستخدمين وأمن البيانات وخطة النسخ الاحتياطي جزء من التصميم منذ البداية."
@@ -1471,90 +1681,108 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
       },
       "id": "jexpws",
-      "path": "faq-1",
+      "path": "sss-bolunmus",
       "local": "body",
       "index": 19
     },
     {
       "name": "SSS — h9f506txbw",
       "desing": {
-        "max": "900px",
-        "bgcolor": "transparent",
-        "cardbg": "#f8fafc",
-        "bordercolor": "#e2e8f0",
-        "titlecolor": "#1e293b",
-        "textcolor": "#475569",
-        "accent": "var(--mx-site-primary, #1D71B8)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "ust": {
           "tr": "SSS",
           "en": "FAQ",
           "ar": "الأسئلة الشائعة"
         },
-        "title": {
+        "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
           "ar": "الأسئلة الشائعة"
         },
-        "description": {
+        "metin": {
           "tr": "Merak ettiğiniz soruların kısa cevapları.",
           "en": "Short answers to common questions.",
           "ar": "إجابات مختصرة عن الأسئلة الشائعة."
-        }
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
-          "question": {
+          "soru": {
             "tr": "SEO nedir ve neden gereklidir?",
             "en": "What is SEO and why is it needed?",
             "ar": "ما هو السيو ولماذا هو ضروري؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "SEO, sitenizin arama motorlarında ilgili aramalarda bulunabilmesi için yapılan teknik ve içerik çalışmasıdır. Müşterileriniz sizi ararken karşılarına çıkmanızı sağlar.",
             "en": "SEO is the technical and content work that lets your site be found for relevant searches. It helps you appear when your customers are looking for you.",
             "ar": "السيو هو العمل التقني وعمل المحتوى الذي يتيح ظهور موقعك في عمليات البحث ذات الصلة، فيجدك عملاؤك حين يبحثون عنك."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "SEO ile Google'da ilk sıra garanti edilir mi?",
             "en": "Does SEO guarantee the first place on Google?",
             "ar": "هل يضمن السيو المركز الأول على جوجل؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Hayır. Hiçbir ajans dürüstçe sıra garantisi veremez. Biz ölçülebilir iyileştirmeler yapar, sıra ve görünürlük değişimini Search Console verisiyle raporlarız.",
             "en": "No. No agency can honestly guarantee a position. We make measurable improvements and report changes in position and visibility using Search Console data.",
             "ar": "لا. لا تستطيع أي وكالة أن تضمن مركزًا معينًا بصدق. نجري تحسينات قابلة للقياس ونبلغ بتغيّر الترتيب والظهور ببيانات Search Console."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Gaziantep için yerel SEO nasıl yapılır?",
             "en": "How is local SEO done for Gaziantep?",
             "ar": "كيف يتم السيو المحلي لغازي عنتاب؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Hizmet sayfalarında şehir ve hizmet ifadelerini doğal biçimde kullanır, adres ve telefon bilgisini her yerde tutarlı yazar ve Google işletme profili önerileri hazırlarız.",
             "en": "We use city and service phrases naturally on service pages, write address and phone details consistently everywhere and prepare Google Business Profile suggestions.",
             "ar": "نستخدم عبارات المدينة والخدمة بشكل طبيعي في صفحات الخدمات، ونكتب العنوان والهاتف بشكل متسق في كل مكان، ونجهز اقتراحات لملف النشاط التجاري على جوجل."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Yapay zekâ cevaplarında sitemin anılması için ne yapıyorsunuz?",
             "en": "What do you do to get my site mentioned in AI answers?",
             "ar": "ماذا تفعلون ليُذكر موقعي في إجابات الذكاء الاصطناعي؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Net varlık tanımı, soru-cevap bölümleri, yapısal veri ve llms.txt dosyası hazırlarız. Bunlar anılma olasılığını artırmaya yönelik düzenlemelerdir; kesin sonuç vaat etmeyiz.",
             "en": "We prepare a clear entity definition, question-and-answer sections, structured data and an llms.txt file. These aim to raise the likelihood of being mentioned; we do not promise a specific outcome.",
             "ar": "نجهز تعريفًا واضحًا للكيان وأقسام أسئلة وأجوبة وبيانات منظمة وملف llms.txt. تهدف هذه التعديلات إلى رفع احتمال الذكر ولا نعد بنتيجة محددة."
@@ -1562,162 +1790,180 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
       },
       "id": "3vepg2",
-      "path": "faq-1",
+      "path": "sss-bolunmus",
       "local": "body",
       "index": 20
     },
     {
       "name": "SSS — genel",
       "desing": {
-        "max": "900px",
-        "bgcolor": "transparent",
-        "cardbg": "#f8fafc",
-        "bordercolor": "#e2e8f0",
-        "titlecolor": "#1e293b",
-        "textcolor": "#475569",
-        "accent": "var(--mx-site-primary, #1D71B8)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "ust": {
           "tr": "SSS",
           "en": "FAQ",
           "ar": "الأسئلة الشائعة"
         },
-        "title": {
+        "baslik": {
           "tr": "Sıkça Sorulan Sorular",
           "en": "Frequently Asked Questions",
           "ar": "الأسئلة الشائعة"
         },
-        "description": {
+        "metin": {
           "tr": "Ajans Mobil hakkında en çok sorulan sorular.",
           "en": "The most common questions about Ajans Mobil.",
           "ar": "أكثر الأسئلة شيوعًا عن أجانس موبيل."
-        }
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
-          "question": {
+          "soru": {
             "tr": "Ajans Mobil nedir, ne iş yapar?",
             "en": "What is Ajans Mobil and what does it do?",
             "ar": "ما هي أجانس موبيل وماذا تعمل؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Ajans Mobil, Gaziantep merkezli bir dijital ajanstır. Web tasarım, mobil uygulama, özel yazılım ve uygulama geliştirme, SEO, sosyal medya yönetimi, dijital reklam yönetimi, grafik tasarım ve fotoğraf çekimi hizmetleri verir.",
             "en": "Ajans Mobil is a digital agency based in Gaziantep. It provides web design, mobile apps, custom software and application development, SEO, social media management, digital advertising management, graphic design and photography.",
             "ar": "أجانس موبيل وكالة رقمية مقرها غازي عنتاب. تقدم خدمات تصميم المواقع وتطبيقات الجوال وتطوير البرمجيات والتطبيقات المخصصة والسيو وإدارة وسائل التواصل وإدارة الإعلانات الرقمية والتصميم الجرافيكي والتصوير."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Gaziantep'te web tasarım hizmeti veriyor musunuz?",
             "en": "Do you offer web design in Gaziantep?",
             "ar": "هل تقدمون خدمة تصميم المواقع في غازي عنتاب؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Kurumsal web sitesi, tanıtım sitesi ve e-ticaret sitesi tasarlıyoruz. Siteler mobil uyumlu ve arama motorlarına hazır olarak yayınlanır.",
             "en": "Yes. We design corporate websites, brochure sites and e-commerce sites. Sites are published mobile-friendly and ready for search engines.",
             "ar": "نعم. نصمم المواقع المؤسسية والتعريفية والمتاجر الإلكترونية، وتُنشر المواقع متوافقة مع الجوال وجاهزة لمحركات البحث."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Mobil uygulamayı hangi teknolojiyle geliştiriyorsunuz?",
             "en": "Which technology do you use for mobile apps?",
             "ar": "ما التقنية التي تستخدمونها لتطوير تطبيقات الجوال؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Flutter kullanıyoruz. Tek kod tabanıyla hem iOS hem Android uygulaması çıkarabildiğimiz için geliştirme ve bakım süreci sadeleşir.",
             "en": "We use Flutter. Because one codebase produces both the iOS and Android app, development and maintenance stay simple.",
             "ar": "نستخدم Flutter. فبما أن قاعدة شيفرة واحدة تنتج تطبيقي iOS وAndroid يصبح التطوير والصيانة أبسط."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Özel yazılım hangi durumlarda gerekir?",
             "en": "When is custom software needed?",
             "ar": "متى نحتاج إلى برمجيات مخصصة؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Hazır yazılımlar süreçlerinizi karşılamıyorsa, aynı işi birden fazla araçta tekrar ediyorsanız veya Excel ile yürüttüğünüz işler büyüdüyse işletmenize özel uygulama düşünülebilir.",
             "en": "When ready-made software does not fit your processes, you repeat the same work in several tools, or the work you run in Excel has outgrown it, a custom application can be considered.",
             "ar": "عندما لا تغطي البرامج الجاهزة إجراءاتك، أو تكرر العمل نفسه في عدة أدوات، أو يكبر العمل الذي تديره في إكسل، يمكن التفكير في تطبيق مخصص لنشاطك."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Sitem hangi dillerde yayınlanabilir?",
             "en": "Which languages can my site be published in?",
             "ar": "بأي لغات يمكن نشر موقعي؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Türkçe, İngilizce ve Arapça desteklenir. Arapça sayfalarda sağdan sola yerleşim kullanılır.",
             "en": "Turkish, English and Arabic are supported. Arabic pages use a right-to-left layout.",
             "ar": "ندعم التركية والإنجليزية والعربية، وتستخدم الصفحات العربية اتجاه الكتابة من اليمين إلى اليسار."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Fiyatlar nasıl belirleniyor?",
             "en": "How are prices determined?",
             "ar": "كيف تُحدَّد الأسعار؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Fiyat projenin kapsamına göre belirlenir. İhtiyacınızı dinledikten sonra kapsamı, adımları ve fiyatı içeren yazılı bir teklif veririz.",
             "en": "Price depends on the scope of the project. After listening to your need we give a written proposal with scope, steps and price.",
             "ar": "يعتمد السعر على نطاق المشروع. بعد الاستماع إلى احتياجك نقدم عرضًا مكتوبًا يشمل النطاق والخطوات والسعر."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Çalışma süreci nasıl işliyor?",
             "en": "How does the working process go?",
             "ar": "كيف تسير عملية العمل؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Tanışma, planlama (yazılı teklif), tasarım ve geliştirme, test ve yayın, ardından bakım adımlarından oluşur. Her aşamada ne olacağını önceden bilirsiniz.",
             "en": "It consists of discovery, planning (written proposal), design and development, testing and launch, then maintenance. At every stage you know in advance what will happen.",
             "ar": "تتكون من التعارف والتخطيط (عرض مكتوب) والتصميم والتطوير والاختبار والإطلاق ثم الصيانة. وتعرف مسبقًا في كل مرحلة ما سيحدث."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Yayından sonra destek veriyor musunuz?",
             "en": "Do you provide support after launch?",
             "ar": "هل تقدمون الدعم بعد الإطلاق؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Site ve uygulamalar için içerik güncelleme, hata düzeltme, bakım ve yeni özellik geliştirme desteği veriyoruz.",
             "en": "Yes. For sites and apps we provide content updates, bug fixes, maintenance and new feature development.",
             "ar": "نعم. نقدم للمواقع والتطبيقات تحديث المحتوى وإصلاح الأخطاء والصيانة وتطوير ميزات جديدة."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Size nasıl ulaşabilirim?",
             "en": "How can I reach you?",
             "ar": "كيف يمكنني التواصل معكم؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "0531 679 10 14 numarasından telefon veya WhatsApp ile, info@ajansmobil.com adresinden e-posta ile ya da iletişim sayfasındaki bilgilerle bize ulaşabilirsiniz.",
             "en": "You can reach us by phone or WhatsApp at 0531 679 10 14, by e-mail at info@ajansmobil.com, or through the contact page.",
             "ar": "يمكنك التواصل معنا بالهاتف أو واتساب على الرقم 0531 679 10 14 أو بالبريد info@ajansmobil.com أو عبر صفحة الاتصال."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "SEO ile Google'da ilk sıra garanti ediliyor mu?",
             "en": "Is the first place on Google guaranteed with SEO?",
             "ar": "هل يُضمن المركز الأول على جوجل بالسيو؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Hayır. Sıralama garantisi vermeyiz; teknik zemini ve içeriği iyileştirir, sıra ve görünürlük değişimini ölçüp raporlarız.",
             "en": "No. We do not guarantee rankings; we improve the technical foundation and content, then measure and report changes in position and visibility.",
             "ar": "لا. لا نضمن ترتيبًا معينًا؛ بل نحسّن الأساس التقني والمحتوى ونقيس تغيّر الترتيب والظهور ونبلغ به."
@@ -1725,102 +1971,120 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
       },
       "id": "0u68u4",
-      "path": "faq-1",
+      "path": "sss-bolunmus",
       "local": "body",
       "index": 21
     },
     {
       "name": "SSS — iletişim",
       "desing": {
-        "max": "900px",
-        "bgcolor": "transparent",
-        "cardbg": "#f8fafc",
-        "bordercolor": "#e2e8f0",
-        "titlecolor": "#1e293b",
-        "textcolor": "#475569",
-        "accent": "var(--mx-site-primary, #1D71B8)",
-        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
-        "badge": {
+        "max": "1240px",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "ust": {
           "tr": "SSS",
           "en": "FAQ",
           "ar": "الأسئلة الشائعة"
         },
-        "title": {
+        "baslik": {
           "tr": "İletişim hakkında sık sorulanlar",
           "en": "Contact: frequently asked questions",
           "ar": "أسئلة شائعة حول التواصل"
         },
-        "description": {
+        "metin": {
           "tr": "Bize yazmadan önce merak edilenler.",
           "en": "What people ask before getting in touch.",
           "ar": "ما يُسأل عنه قبل التواصل معنا."
-        }
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "color": "var(--mx-site-text, #111318)"
       },
       "data": [
         {
-          "question": {
+          "soru": {
             "tr": "Ajans Mobil'e nasıl ulaşırım?",
             "en": "How can I reach Ajans Mobil?",
             "ar": "كيف أتواصل مع أجانس موبيل؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Ajans Mobil, Gaziantep merkezli bir dijital ajanstır. Bize 0531 679 10 14 numarasından telefon veya <a href=\"https://wa.me/905316791014\" rel=\"noopener\">WhatsApp</a> ile, info@ajansmobil.com adresinden e-posta ile ulaşabilirsiniz.",
             "en": "Ajans Mobil is a digital agency based in Gaziantep. You can reach us by phone or <a href=\"https://wa.me/905316791014\" rel=\"noopener\">WhatsApp</a> at 0531 679 10 14, or by e-mail at info@ajansmobil.com.",
             "ar": "أجانس موبيل وكالة رقمية مقرها غازي عنتاب. يمكنك التواصل معنا بالهاتف أو <a href=\"https://wa.me/905316791014\" rel=\"noopener\">واتساب</a> على الرقم 0531 679 10 14 أو بالبريد info@ajansmobil.com."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "İlk mesajımda neleri yazmalıyım?",
             "en": "What should my first message include?",
             "ar": "ماذا أكتب في رسالتي الأولى؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Kısa bir not yeterlidir: ne istediğiniz (web sitesi, mobil uygulama, özel yazılım veya SEO), işletmenizin ne iş yaptığı, varsa mevcut siteniz veya sisteminiz, beklediğiniz takvim ve bütçe aralığı.",
             "en": "A short note is enough: what you want (website, mobile app, custom software or SEO), what your business does, your current site or system if any, and your expected timeline and budget range.",
             "ar": "تكفي ملاحظة قصيرة: ما تريده (موقع أو تطبيق جوال أو برمجيات مخصصة أو سيو) وطبيعة نشاطك وموقعك أو نظامك الحالي إن وجد والجدول الزمني ونطاق الميزانية المتوقعين."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Yazdıktan sonra ne olur?",
             "en": "What happens after I write?",
             "ar": "ماذا يحدث بعد أن أكتب؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Mesajınızı okur, gerekirse birkaç soruyla ihtiyacınızı netleştiririz. Ardından kapsamı, adımları ve fiyatı içeren yazılı bir teklifle dönüş yaparız; teklifi onaylamadan çalışmaya başlanmaz.",
             "en": "We read your message and, if needed, clarify your need with a few questions. Then we reply with a written proposal covering scope, steps and price; work does not start before you approve it.",
             "ar": "نقرأ رسالتك ونوضح احتياجك عند الحاجة ببعض الأسئلة، ثم نرد بعرض مكتوب يشمل النطاق والخطوات والسعر، ولا يبدأ العمل قبل موافقتك عليه."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Gaziantep dışındaki işletmelerle çalışıyor musunuz?",
             "en": "Do you work with businesses outside Gaziantep?",
             "ar": "هل تعملون مع شركات خارج غازي عنتاب؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "Evet. Görüşmeler telefon, WhatsApp ve e-posta ile yürütülebildiği için farklı şehirlerdeki işletmelerle de çalışabiliriz.",
             "en": "Yes. Since meetings can be held by phone, WhatsApp and e-mail, we can also work with businesses in other cities.",
             "ar": "نعم. بما أن الاجتماعات تُجرى بالهاتف وواتساب والبريد يمكننا العمل مع شركات في مدن أخرى."
           }
         },
         {
-          "question": {
+          "soru": {
             "tr": "Hizmetlerin ayrıntısını nereden görebilirim?",
             "en": "Where can I see the details of your services?",
             "ar": "أين أجد تفاصيل خدماتكم؟"
           },
-          "answer": {
+          "cevap": {
             "tr": "<a href=\"/tr/web-tasarim/\">Web tasarım</a>, <a href=\"/tr/mobil-uygulama/\">mobil uygulama</a>, <a href=\"/tr/ozel-uygulama-gelistirme/\">özel yazılım</a> ve <a href=\"/tr/seo-hizmeti/\">SEO</a> sayfalarına ya da <a href=\"/tr/sss/\">sık sorulan sorulara</a> bakabilirsiniz.",
             "en": "See the <a href=\"/en/web-tasarim/\">web design</a>, <a href=\"/en/mobil-uygulama/\">mobile app</a>, <a href=\"/en/ozel-uygulama-gelistirme/\">custom software</a> and <a href=\"/en/seo-hizmeti/\">SEO</a> pages, or the <a href=\"/en/sss/\">frequently asked questions</a>.",
             "ar": "راجع صفحات <a href=\"/ar/web-tasarim/\">تصميم المواقع</a> و<a href=\"/ar/mobil-uygulama/\">تطبيقات الجوال</a> و<a href=\"/ar/ozel-uygulama-gelistirme/\">البرمجيات المخصصة</a> و<a href=\"/ar/seo-hizmeti/\">السيو</a> أو <a href=\"/ar/sss/\">الأسئلة الشائعة</a>."
@@ -1828,18 +2092,750 @@
         }
       ],
       "category": "faq",
-      "description": "SSS akordeon modülü. Soru-cevap listesini tek seferde bir açık olacak şekilde akordeon düzende gösterir. Çok dilli veri, animasyonlu açılış, mobil uyum ve erişilebilirlik (aria-expanded) desteği içerir.",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
       "version": "1.0.0",
       "icon": "quiz",
       "veri": {
         "statik": true,
         "dinamik": false,
-        "kaynak": "desing/data"
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
       },
       "id": "sa1p69",
-      "path": "faq-1",
+      "path": "sss-bolunmus",
       "local": "body",
       "index": 22
+    },
+    {
+      "name": {
+        "tr": "Hizmet Grid 3 — Bento ızgara",
+        "en": "Service Grid 3 — Bento grid"
+      },
+      "description": {
+        "tr": "Bento ızgara: farklı boyutlu karolar (altılı döngü: 1. büyük 2×2, 2-3. normal, 4-6. geniş 2×1 — 4 sütunda boşluksuz 3 satır). Görselli karoda metin koyu gradient scrim üstünde --on-image rengiyle; görselsiz karo yüzey renginde ikonlu. Veri data[] ya da sayfa kovası.",
+        "en": "Bento grid: tiles of different sizes (cycle of 6: 1st large 2×2, 2nd-3rd normal, 4th-6th wide 2×1 — three full rows in 4 columns). On image tiles text sits on a dark gradient scrim in the --on-image color; tiles without image use the surface color with an icon. Data from data[] or the page bucket."
+      },
+      "path": "hizmet-grid-3",
+      "category": "hizmet-grid",
+      "subCategory": "bento",
+      "version": "1.0.0",
+      "update": "2026-11-01",
+      "icon": "dashboard",
+      "tags": [
+        "hizmet",
+        "services",
+        "bento",
+        "izgara"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data (render zamanı)"
+      },
+      "desing": {
+        "max": "1240px",
+        "eyebrow": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "title": {
+          "tr": "Altı alanda, baştan sona aynı ekip",
+          "en": "Six areas, one team from start to finish",
+          "ar": "ستة مجالات وفريق واحد من البداية إلى النهاية"
+        },
+        "description": {
+          "tr": "İhtiyacınızı seçin; kapsamı, süreci ve teslimatı sayfasında okuyun.",
+          "en": "Pick what you need and read its scope, process and deliverables.",
+          "ar": "اختر ما تحتاجه واقرأ نطاقه ومراحله ومخرجاته."
+        },
+        "onImage": "#ffffff",
+        "scrim": "linear-gradient(180deg, rgba(8,19,30,.20) 0%, rgba(8,19,30,.88) 78%)",
+        "listeLabel": {
+          "tr": "Hizmetler",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "kaynak": "data",
+        "page": "products",
+        "category": "",
+        "size": 6,
+        "varsayilanIkon": "design_services"
+      },
+      "data": [
+        {
+          "ikon": "web",
+          "baslik": {
+            "tr": "Web tasarım",
+            "en": "Web design",
+            "ar": "تصميم المواقع"
+          },
+          "metin": {
+            "tr": "Kurumsal site, tanıtım sitesi ve e-ticaret; telefonda sorunsuz açılır, arama motorlarına hazır kurulur.",
+            "en": "Corporate, brochure and e-commerce sites that open smoothly on phones and are built search-ready.",
+            "ar": "مواقع شركات وتعريفية وتجارة إلكترونية تعمل بسلاسة على الجوال وجاهزة لمحركات البحث."
+          },
+          "img": "",
+          "url": "web-tasarim"
+        },
+        {
+          "ikon": "smartphone",
+          "baslik": {
+            "tr": "Mobil uygulama",
+            "en": "Mobile apps",
+            "ar": "تطبيقات الجوال"
+          },
+          "metin": {
+            "tr": "Flutter ile tek koddan iOS ve Android; mağaza yayını dahil.",
+            "en": "iOS and Android from one Flutter codebase, store release included.",
+            "ar": "تطبيقات iOS وAndroid من شيفرة Flutter واحدة مع النشر في المتاجر."
+          },
+          "img": "",
+          "url": "mobil-uygulama"
+        },
+        {
+          "ikon": "code",
+          "baslik": {
+            "tr": "Özel yazılım",
+            "en": "Custom software",
+            "ar": "برمجيات مخصصة"
+          },
+          "metin": {
+            "tr": "Hazır paketin yetmediği iş için panel ve entegrasyon.",
+            "en": "Panels and integrations where packages fall short.",
+            "ar": "لوحات وتكاملات حين لا تكفي الحلول الجاهزة."
+          },
+          "img": "",
+          "url": "ozel-uygulama-gelistirme"
+        },
+        {
+          "ikon": "trending_up",
+          "baslik": {
+            "tr": "SEO",
+            "en": "SEO",
+            "ar": "تحسين محركات البحث"
+          },
+          "metin": {
+            "tr": "Teknik altyapı, içerik ve yerel görünürlük; ölçerek ilerleriz.",
+            "en": "Technical base, content and local visibility, guided by measurement.",
+            "ar": "أساس تقني ومحتوى وظهور محلي، خطوة بخطوة وفق القياس."
+          },
+          "img": "",
+          "url": "seo-hizmeti"
+        },
+        {
+          "ikon": "search",
+          "baslik": {
+            "tr": "Mobil uygulama SEO (ASO)",
+            "en": "App store optimization (ASO)",
+            "ar": "تحسين ظهور التطبيقات (ASO)"
+          },
+          "metin": {
+            "tr": "App Store ve Google Play sayfanızın adı, görselleri ve metni aranır hâle gelir.",
+            "en": "Make your App Store and Google Play name, visuals and copy findable.",
+            "ar": "نجعل اسم تطبيقك وصوره ونصوصه قابلة للعثور في App Store وGoogle Play."
+          },
+          "img": "",
+          "url": "mobil-uygulama-seo-aso"
+        },
+        {
+          "ikon": "storefront",
+          "baslik": {
+            "tr": "Pazaryeri entegrasyonu",
+            "en": "Marketplace integration",
+            "ar": "التكامل مع منصات البيع"
+          },
+          "metin": {
+            "tr": "Ürün, stok ve siparişi mağazanızla pazaryerleri arasında tek yerden yönetin.",
+            "en": "Manage products, stock and orders between your store and marketplaces in one place.",
+            "ar": "أدر المنتجات والمخزون والطلبات بين متجرك ومنصات البيع من مكان واحد."
+          },
+          "img": "",
+          "url": "pazaryeri-entegrasyonu"
+        }
+      ],
+      "id": "y2k06q",
+      "local": "body",
+      "index": 23
+    },
+    {
+      "name": "Kart Bento — farklı boyutlu karo ızgara",
+      "description": "values-1 / ozellik-zigzag'ın görsel alternatifi: 4 kolonlu bento ızgara — ilk kart 2×2 öne çıkan karo (vurgu zemini; görseli varsa karartmalı zemin), kalan karolar sayıya göre genişleyip boş hücre bırakmaz. Karo: ikon + numara, etiket, başlık, metin; url varsa tüm karo bağlantı + köşe oku. Değerler, özellikler, hizmetler, avantajlar için. Metinler dil sözlüğü; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "dashboard",
+      "category": "features",
+      "subCategory": "bento",
+      "tags": [
+        "features",
+        "values",
+        "cards",
+        "bento",
+        "grid",
+        "services",
+        "rtl"
+      ],
+      "desing": {
+        "max": "1240px",
+        "ust": {
+          "tr": "Temalar",
+          "en": "Themes",
+          "ar": "القوالب"
+        },
+        "baslik": {
+          "tr": "Sitenize hazır bir temayla başlayın",
+          "en": "Start your site from a ready theme",
+          "ar": "ابدأ موقعك من قالب جاهز"
+        },
+        "metin": {
+          "tr": "Kendi tema sistemimiz Webyapar’daki canlı örnekler; sektörünüzü seçin.",
+          "en": "Live examples from Webyapar, our own theme system; choose your industry.",
+          "ar": "أمثلة حية من نظام قوالبنا Webyapar؛ اختر قطاعك."
+        },
+        "vurgu": true,
+        "numara": false,
+        "yuvarlak": "20px",
+        "bg": "var(--mx-site-surface-2, #E2EAF3)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 10%, transparent)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "gorselText": "#ffffff",
+        "karartmaRenk": "#0b0d12",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "bgcolor": "var(--mx-site-surface-2, #E2EAF3)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "palette",
+          "baslik": {
+            "tr": "Hazır web sitesi temaları",
+            "en": "Ready-made website themes",
+            "ar": "قوالب مواقع جاهزة"
+          },
+          "metin": {
+            "tr": "Webyapar kataloğunda temaları canlı gezin, beğendiğinizi işinize uyarlayalım.",
+            "en": "Browse live themes in the Webyapar catalogue; we adapt the one you like.",
+            "ar": "تصفّح القوالب الحية في كتالوج Webyapar ونكيّف ما يعجبك مع عملك."
+          },
+          "url": "https://webyapar.com/{{lang}}/temalar/"
+        },
+        {
+          "ikon": "category",
+          "baslik": {
+            "tr": "Sektörlere göre web sitesi",
+            "en": "Websites by industry",
+            "ar": "مواقع حسب القطاع"
+          },
+          "metin": {
+            "tr": "İşinize yakın örnekten başlayın.",
+            "en": "Start from an example close to yours.",
+            "ar": "ابدأ من مثال قريب من عملك."
+          },
+          "url": "https://webyapar.com/{{lang}}/sektorler/"
+        },
+        {
+          "ikon": "campaign",
+          "baslik": {
+            "tr": "Ajans",
+            "en": "Agency",
+            "ar": "وكالات"
+          },
+          "url": "https://webyapar.com/{{lang}}/ajans-web-sitesi/"
+        },
+        {
+          "ikon": "restaurant",
+          "baslik": {
+            "tr": "Restoran",
+            "en": "Restaurant",
+            "ar": "مطاعم"
+          },
+          "url": "https://webyapar.com/{{lang}}/restoran-web-sitesi/"
+        },
+        {
+          "ikon": "local_hospital",
+          "baslik": {
+            "tr": "Klinik",
+            "en": "Clinic",
+            "ar": "عيادات"
+          },
+          "url": "https://webyapar.com/{{lang}}/klinik-web-sitesi/"
+        },
+        {
+          "ikon": "home",
+          "baslik": {
+            "tr": "Emlak",
+            "en": "Real estate",
+            "ar": "عقارات"
+          },
+          "url": "https://webyapar.com/{{lang}}/emlak-web-sitesi/"
+        },
+        {
+          "ikon": "gavel",
+          "baslik": {
+            "tr": "Hukuk bürosu",
+            "en": "Law firm",
+            "ar": "مكاتب محاماة"
+          },
+          "url": "https://webyapar.com/{{lang}}/hukuk-burosu-web-sitesi/"
+        },
+        {
+          "ikon": "construction",
+          "baslik": {
+            "tr": "İnşaat",
+            "en": "Construction",
+            "ar": "مقاولات"
+          },
+          "url": "https://webyapar.com/{{lang}}/insaat-web-sitesi/"
+        },
+        {
+          "ikon": "factory",
+          "baslik": {
+            "tr": "Sanayi",
+            "en": "Industry",
+            "ar": "صناعة"
+          },
+          "url": "https://webyapar.com/{{lang}}/sanayi-web-sitesi/"
+        },
+        {
+          "ikon": "checkroom",
+          "baslik": {
+            "tr": "Moda e-ticaret",
+            "en": "Fashion e-commerce",
+            "ar": "متاجر الأزياء"
+          },
+          "url": "https://webyapar.com/{{lang}}/moda-eticaret-sitesi/"
+        },
+        {
+          "ikon": "shopping_cart",
+          "baslik": {
+            "tr": "E-ticaret kurulumu",
+            "en": "E-commerce setup",
+            "ar": "إنشاء متجر إلكتروني"
+          },
+          "url": "https://webyapar.com/{{lang}}/e-ticaret-sitesi-kurulumu/"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ikon": "Material Symbols adı",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "etiket": "dil sözlüğü",
+          "img": "görsel yolu",
+          "url": "iç/dış bağlantı"
+        }
+      },
+      "id": "h60ubb",
+      "path": "kart-bento",
+      "local": "body",
+      "index": 24
+    },
+    {
+      "name": "Referans Açılan Panel — yan yana dikey şeritlerden genişleyen proje panelleri",
+      "description": "Masaüstünde yan yana dikey şeritler: kapalı şeritte sıra no ve dikey yazılmış ad, açık panel vurgu zeminde genişler — büyük amblem, sektör · yıl, kısa iş özeti, görüş sahibi ve bağlantı. Tıklayınca ya da üzerine gelince panel açılır; mobilde dikey akordeon. JS yokken tüm paneller açık iki sütunlu ızgaradır. referans-cevir-kart ve referans-perde ayrıntıyı karonun kendi alanında açar, referans-vitrin-secim çip + ayrı sahne kullanır; bu modül satırdaki şeritlerin genişliğini yeniden paylaştırır (esnek büyüme, dikey yazı, aria-expanded tetikler) — yatay açılan panel iskeleti ailede yok. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "view_week",
+      "category": "referans",
+      "subCategory": "expanding-panels",
+      "tags": [
+        "referans",
+        "expanding",
+        "panels",
+        "accordion",
+        "projects",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1240px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "24px",
+        "ust": {
+          "tr": "Referanslar",
+          "en": "References",
+          "ar": "مراجعنا"
+        },
+        "baslik": {
+          "tr": "Kendi sitelerimiz en açık kanıtımız",
+          "en": "Our own sites are our clearest proof",
+          "ar": "مواقعنا الخاصة هي دليلنا الأوضح"
+        },
+        "metin": {
+          "tr": "Tasarladığımız ve yayında tuttuğumuz siteleri açıp inceleyin.",
+          "en": "Open and explore sites we designed and keep online.",
+          "ar": "افتح المواقع التي صممناها ونديرها وتفحّصها."
+        },
+        "sayi": "",
+        "sayiEtiket": "",
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "listeEtiket": {
+          "tr": "Referanslar",
+          "en": "References",
+          "ar": "مراجعنا"
+        }
+      },
+      "data": [
+        {
+          "ad": "Reklam Atölyesi",
+          "url": "https://reklamatolyesi.org",
+          "sektor": {
+            "tr": "Kurumsal web sitesi",
+            "en": "Corporate website",
+            "ar": "موقع مؤسسي"
+          },
+          "metin": {
+            "tr": "Gaziantep’teki tabela ve reklam ajansımızın üç dilli kurumsal sitesi.",
+            "en": "The three-language corporate site of our sign and advertising agency in Gaziantep.",
+            "ar": "الموقع المؤسسي بثلاث لغات لوكالتنا للوحات والإعلان في غازي عنتاب."
+          }
+        },
+        {
+          "ad": "Yunus Sevğane",
+          "url": "https://sevgane.com",
+          "sektor": {
+            "tr": "Kişisel web sitesi",
+            "en": "Personal website",
+            "ar": "موقع شخصي"
+          },
+          "metin": {
+            "tr": "Yapay zekâ proje liderliği üzerine beş dilli kişisel site.",
+            "en": "A personal site in five languages about AI project leadership.",
+            "ar": "موقع شخصي بخمس لغات عن قيادة مشاريع الذكاء الاصطناعي."
+          }
+        },
+        {
+          "ad": "Webyapar",
+          "url": "https://webyapar.com",
+          "sektor": {
+            "tr": "Tema sistemi",
+            "en": "Theme system",
+            "ar": "نظام قوالب"
+          },
+          "metin": {
+            "tr": "Hazır web sitesi temalarını canlı örneklerle sunan kendi sistemimiz.",
+            "en": "Our own system presenting ready-made website themes with live examples.",
+            "ar": "نظامنا الخاص الذي يعرض قوالب المواقع الجاهزة بأمثلة حية."
+          }
+        },
+        {
+          "ad": "Arge Atölyesi",
+          "url": "https://argeatolyesi.com",
+          "sektor": {
+            "tr": "Kurumsal web sitesi",
+            "en": "Corporate website",
+            "ar": "موقع مؤسسي"
+          },
+          "metin": {
+            "tr": "Yapay zekâ, görüntü işleme ve robotik alanındaki Ar-Ge markamızın kurumsal sitesi.",
+            "en": "The corporate site of our R&D brand in AI, image processing and robotics.",
+            "ar": "الموقع المؤسسي لعلامتنا في البحث والتطوير: ذكاء اصطناعي ومعالجة صور وروبوتات."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ad": "marka / kurum adı (dil sözlüğü ya da düz metin; logo alt yazısı)",
+          "img": "logo görseli yolu (boşsa yazı logosu)",
+          "url": "iç/dış bağlantı (dış → yeni sekme)",
+          "sektor": "dil sözlüğü (sektör / iş alanı)",
+          "metin": "dil sözlüğü (kısa görüş / iş özeti)",
+          "kisi": "dil sözlüğü (görüş sahibi)",
+          "yil": "birlikte çalışma yılı (düz metin)"
+        }
+      },
+      "id": "7mz3yc",
+      "path": "referans-acilan-panel",
+      "local": "body",
+      "index": 25
+    },
+    {
+      "name": "SSS — kn78ogd6i0",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "quiz",
+      "category": "faq",
+      "subCategory": "split",
+      "tags": [
+        "faq",
+        "sss",
+        "accordion",
+        "details",
+        "search",
+        "filter",
+        "sticky",
+        "rtl"
+      ],
+      "desing": {
+        "max": "1240px",
+        "ust": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "baslik": {
+          "tr": "Sıkça Sorulan Sorular",
+          "en": "Frequently Asked Questions",
+          "ar": "الأسئلة الشائعة"
+        },
+        "metin": {
+          "tr": "Merak ettiğiniz soruların kısa cevapları.",
+          "en": "Short answers to common questions.",
+          "ar": "إجابات مختصرة عن الأسئلة الشائعة."
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "soru": {
+            "tr": "ASO ile SEO arasındaki fark nedir?",
+            "en": "What is the difference between ASO and SEO?",
+            "ar": "ما الفرق بين ASO والسيو؟"
+          },
+          "cevap": {
+            "tr": "SEO web sayfalarının arama motorlarında, ASO mobil uygulamaların App Store ve Google Play aramalarında bulunması içindir. İkisi birbirini destekler: web sitesi uygulamayı, uygulama da markayı tanıtır.",
+            "en": "SEO helps web pages be found in search engines; ASO helps mobile apps be found in App Store and Google Play searches. They support each other: the website presents the app and the app presents the brand.",
+            "ar": "السيو لظهور صفحات الويب في محركات البحث، وASO لظهور التطبيقات في بحث App Store وGoogle Play. وكلاهما يدعم الآخر: الموقع يعرّف بالتطبيق والتطبيق يعرّف بالعلامة."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Uygulamamı siz geliştirmediyseniz de ASO yapabilir misiniz?",
+            "en": "Can you do ASO if you did not build my app?",
+            "ar": "هل تقدمون ASO إذا لم تكونوا من طوّر تطبيقي؟"
+          },
+          "cevap": {
+            "tr": "Evet. Mağaza konsollarında sınırlı yetki vermeniz yeterlidir; uygulama koduna gerek olmadan metin, görsel ve dil sürümleri düzenlenebilir.",
+            "en": "Yes. Limited access to the store consoles is enough; copy, visuals and language versions can be edited without touching the app code.",
+            "ar": "نعم. تكفي صلاحية محدودة في لوحات المتاجر، ويمكن تعديل النصوص والصور ونسخ اللغات دون المساس بشيفرة التطبيق."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Üst sıra veya indirme garantisi veriyor musunuz?",
+            "en": "Do you guarantee top ranking or downloads?",
+            "ar": "هل تضمنون الترتيب الأول أو عدد التنزيلات؟"
+          },
+          "cevap": {
+            "tr": "Hayır. Sıralamayı mağazalar belirler. Biz metni ve görselleri düzenler, değişimi mağaza konsolu verisiyle ölçer ve raporlarız.",
+            "en": "No. The stores decide rankings. We edit copy and visuals, measure the change with store console data and report it.",
+            "ar": "لا. المتاجر هي التي تحدد الترتيب. نحن نعدّل النصوص والصور ونقيس التغيّر ببيانات لوحة المتجر ونرفع تقريرًا به."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Mağaza sayfası hangi dillerde hazırlanır?",
+            "en": "In which languages is the store page prepared?",
+            "ar": "بأي لغات تُعدّ صفحة المتجر؟"
+          },
+          "cevap": {
+            "tr": "Türkçe, İngilizce ve Arapça metinleri ayrı ayrı hazırlarız; kelime planı her dilde yeniden yapılır.",
+            "en": "We prepare Turkish, English and Arabic copy separately; the keyword plan is redone for each language.",
+            "ar": "نعدّ النصوص بالتركية والإنجليزية والعربية كلًا على حدة، وتُعاد خطة الكلمات لكل لغة."
+          }
+        },
+        {
+          "soru": {
+            "tr": "ASO çalışması ne kadar sürer?",
+            "en": "How long does ASO take?",
+            "ar": "كم يستغرق عمل ASO؟"
+          },
+          "cevap": {
+            "tr": "Süre uygulama, dil ve mağaza sayısına bağlıdır. İlk düzenlemeden sonra ölçüp yineleyerek ilerleriz; aşamaları yazılı yol haritasında belirtiriz.",
+            "en": "It depends on the number of apps, languages and stores. After the first edit we measure and iterate; the stages are set out in a written roadmap.",
+            "ar": "تعتمد المدة على عدد التطبيقات واللغات والمتاجر. بعد التعديل الأول نقيس ونكرر، وتُذكر المراحل في خطة مكتوبة."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
+      },
+      "id": "di98kb",
+      "path": "sss-bolunmus",
+      "local": "body",
+      "index": 26
+    },
+    {
+      "name": "SSS — 83nnve4vj9",
+      "description": "faq-1'in (ortalı kart akordeon) görsel alternatifi: iki sütun — başlık/metin/CTA yapışkan yan sütunda, sorular ince çizgili numaralı <details> listesinde (yerel akordeon, JS'siz çalışır; tekAcik → details[name]). Kategori çipleri (≥2 kategori) ve arama (≥4 soru) istemci tarafında süzer; sonuç yoksa @no-results@. Başlık boşsa @faq-title@. Metinler dil sözlüğü; etiketler lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "quiz",
+      "category": "faq",
+      "subCategory": "split",
+      "tags": [
+        "faq",
+        "sss",
+        "accordion",
+        "details",
+        "search",
+        "filter",
+        "sticky",
+        "rtl"
+      ],
+      "desing": {
+        "max": "1240px",
+        "ust": {
+          "tr": "SSS",
+          "en": "FAQ",
+          "ar": "الأسئلة الشائعة"
+        },
+        "baslik": {
+          "tr": "Sıkça Sorulan Sorular",
+          "en": "Frequently Asked Questions",
+          "ar": "الأسئلة الشائعة"
+        },
+        "metin": {
+          "tr": "Merak ettiğiniz soruların kısa cevapları.",
+          "en": "Short answers to common questions.",
+          "ar": "إجابات مختصرة عن الأسئلة الشائعة."
+        },
+        "cta_ad": {
+          "tr": "Bize sorun",
+          "en": "Ask us",
+          "ar": "اسألنا"
+        },
+        "cta_url": "iletisim",
+        "arama": false,
+        "filtre": false,
+        "tekAcik": true,
+        "ilkAcik": true,
+        "bg": "var(--mx-site-surface, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-bg, #F3F6FA)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 14%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "soru": {
+            "tr": "Hangi pazaryerleriyle entegrasyon yapılabilir?",
+            "en": "Which marketplaces can be integrated?",
+            "ar": "ما المنصات التي يمكن التكامل معها؟"
+          },
+          "cevap": {
+            "tr": "Satıcılara API sunan pazaryerleri değerlendirilir; Trendyol, Hepsiburada, N11 ve Amazon bu kapsamdadır. Bağlantıdan önce satıcı hesabınızın yetkisi ve platform kuralları kontrol edilir.",
+            "en": "Marketplaces that offer sellers an API are assessed; Trendyol, Hepsiburada, N11 and Amazon are in this scope. Your seller account permissions and platform rules are checked first.",
+            "ar": "تُقيَّم المنصات التي تتيح API للبائعين، ومنها Trendyol وHepsiburada وN11 وAmazon. ويُتحقق أولًا من صلاحيات حسابك وقواعد المنصة."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Stok bir yerde satılınca diğerlerinde düşer mi?",
+            "en": "When stock sells in one place, does it drop in the others?",
+            "ar": "عند بيع المخزون في مكان، هل ينقص في البقية؟"
+          },
+          "cevap": {
+            "tr": "Evet, kurulan akış bunu amaçlar. Güncellemenin hızı pazaryeri arayüzünün sınırlarına bağlıdır; bu sınırları planda yazılı olarak paylaşırız.",
+            "en": "Yes, that is what the flow is for. Update speed depends on the limits of the marketplace interface, which we share in writing in the plan.",
+            "ar": "نعم، هذا هدف الربط. وتعتمد سرعة التحديث على حدود واجهة المنصة، ونوضحها كتابةً في الخطة."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Muhasebe programıma da bağlanabilir mi?",
+            "en": "Can it connect to my accounting software too?",
+            "ar": "هل يمكن ربطه ببرنامج المحاسبة أيضًا؟"
+          },
+          "cevap": {
+            "tr": "Kullandığınız programın dışarıya açık bir arayüzü varsa evet. Önce programı ve lisansını inceleyip mümkün olup olmadığını söyleriz.",
+            "en": "Yes, if the program you use has an open interface. We review the program and its licence first and tell you whether it is possible.",
+            "ar": "نعم إذا كان للبرنامج واجهة مفتوحة. نراجع البرنامج وترخيصه أولًا ونخبرك إن كان ذلك ممكنًا."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Web sitem yoksa ne yapmalıyım?",
+            "en": "What if I do not have a website?",
+            "ar": "ماذا أفعل إن لم يكن لدي موقع؟"
+          },
+          "cevap": {
+            "tr": "Önce e-ticaret sitesi kurarız, ürünleri orada düzenleriz ve pazaryeri bağlantısını bu kaynaktan başlatırız.",
+            "en": "We first build an e-commerce site, organise the products there and start the marketplace connection from that source.",
+            "ar": "نبني أولًا متجرًا إلكترونيًا ونرتب المنتجات فيه ثم نبدأ الربط مع المنصات من هذا المصدر."
+          }
+        },
+        {
+          "soru": {
+            "tr": "Entegrasyonun bakımı kime ait?",
+            "en": "Who maintains the integration?",
+            "ar": "من يتولى صيانة التكامل؟"
+          },
+          "cevap": {
+            "tr": "Platform arayüzleri değişebildiği için bakım planı öneririz. Kapsamı yazılı olarak belirlenir; güncelleme gerektiğinde bağlantıyı uyarlarız.",
+            "en": "Platform interfaces can change, so we suggest a maintenance plan. Its scope is set in writing and we adapt the connection when an update is needed.",
+            "ar": "قد تتغيّر واجهات المنصات لذلك نقترح خطة صيانة. يُحدَّد نطاقها كتابةً ونكيّف الربط عند الحاجة إلى تحديث."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "soru": "dil sözlüğü (zorunlu)",
+          "cevap": "dil sözlüğü",
+          "kategori": "dil sözlüğü (≥2 farklı değer → çipler)"
+        }
+      },
+      "id": "7swun0",
+      "path": "sss-bolunmus",
+      "local": "body",
+      "index": 27
     }
   ]
 }

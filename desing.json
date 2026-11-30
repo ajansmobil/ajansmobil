@@ -4,7 +4,9 @@
   ],
   "body": [
     "dykuk8",
-    "699ncc",
+    "y2k06q",
+    "h60ubb",
+    "7mz3yc",
     "ja94k1",
     "ev1sz3",
     "2dbd36"
@@ -22,7 +24,7 @@
     "twauvw"
   ],
   "headtop": "",
-  "headbottom": "<meta name=\"google-site-verification\" content=\"9UY_kGQb1IGXMFMd4tQHzXABrXhZG-SiJ_lXYjWE69M\" /><style id=\"am-logo-fix\">.f0001-f9__logo img{height:56px;width:auto;max-width:100%}</style>",
+  "headbottom": "<meta name=\"google-site-verification\" content=\"9UY_kGQb1IGXMFMd4tQHzXABrXhZG-SiJ_lXYjWE69M\" /><style id=\"am-tasarim\">@media(max-width:768px){:root{--mx-altbar-h:64px}body [class$=\"-ust-alt-cubuk-tab-ad\"]{white-space:normal;text-align:center}}body header[class*=\"-ust-alt-cubuk\"]{position:sticky;top:0;border-block-end:1px solid #D5DEE8}body [class$=\"-ust-alt-cubuk-logo\"]{flex:none}body [class$=\"-ust-alt-cubuk-logo\"] img{height:46px;width:91px;max-width:none}body [class$=\"-bnt-logo\"] img{background:#fff;border-radius:12px;padding:6px}body [class$=\"-hg3__h2\"]{font-family:var(--mx-font-heading,inherit);font-weight:750;letter-spacing:-.025em;font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1.1}html[lang=\"ar\"] body [class$=\"-hg3__h2\"]{letter-spacing:0;line-height:1.35}body [class$=\"-hg3__title\"],body [class$=\"-hg3__title\"] a{font-family:var(--mx-font-heading,inherit);font-weight:700;font-size:1.15rem}body [class*=\"-hg3__tile--buyuk\"]{background:radial-gradient(120% 90% at 85% 0%,#1D71B8 0%,#155A93 32%,#0C1724 78%);border:0;color:#fff}body [class*=\"-hg3__tile--buyuk\"] [class$=\"-hg3__text\"],body [class*=\"-hg3__tile--buyuk\"] [class$=\"-hg3__title\"]{color:#fff}body [class*=\"-hg3__tile--buyuk\"] [class*=\"-hg3__ic\"]{background:#fff;color:#155A93}body [class*=\"-hg3__tile--buyuk\"] [class$=\"-hg3__title\"] a{font-size:clamp(1.4rem,2.4vw,2rem)}@media(max-width:768px){body [class$=\"-kbn-izgara\"]{grid-template-columns:repeat(2,minmax(0,1fr))}body [class$=\"-kbn-izgara\"]>*{grid-column:auto;min-height:132px}body [class$=\"-kbn-izgara\"]>[class*=\"--vurgu\"]{grid-column:1/-1;min-height:200px;grid-row:auto}body a[href^=\"https://api.whatsapp.com/send/\"]{font-size:0;gap:0;padding:0;width:56px;height:56px;min-height:0;justify-content:center;border-radius:50%}}body h1{overflow-wrap:break-word}body [class$=\"-title f36\"]+div a{color:var(--mx-site-primary,#1D71B8);text-decoration:underline;text-underline-offset:3px}body [class$=\"-title f36\"]+div ul{padding-inline-start:20px;list-style:disc}body [class$=\"-title f36\"]+div :is(p,li){line-height:1.6}body [class$=\"-title f36\"] h1{padding-inline:20px;text-align:center}@media(min-width:769px){body header [class$=\"-ust-alt-cubuk-cubuk\"]{column-gap:18px}body header [class$=\"-ust-alt-cubuk-cubuk\"]>[class$=\"-ust-alt-cubuk-nav\"]>[class$=\"-ust-alt-cubuk-liste\"]{column-gap:14px}body header [class$=\"-ust-alt-cubuk-cubuk\"]>[class$=\"-ust-alt-cubuk-nav\"]>[class$=\"-ust-alt-cubuk-liste\"]>li:first-child{display:none}body header [class$=\"-ust-alt-cubuk-uc\"]{flex:none}}body [class$=\"-title f36\"]+div ul{list-style:disc!important}body [class$=\"-title f36\"]+div li{list-style:inherit!important}body [class$=\"-title f36\"]+div ol{padding-inline-start:22px;list-style:decimal!important}body [class$=\"-title f36\"]+div strong{font-weight:700}body [class$=\"-title f36\"]+div{padding-block-end:32px}</style>",
   "colors": {
     "lite": [
       {
@@ -31,15 +33,15 @@
       },
       {
         "name": "--color2--",
-        "value": "#EBF1F7"
+        "value": "#E2EAF3"
       },
       {
         "name": "--bg--",
-        "value": "#F7FBFE"
+        "value": "#F3F6FA"
       },
       {
         "name": "--text--",
-        "value": "#192027"
+        "value": "#0C1724"
       },
       {
         "name": "--button--",
@@ -51,25 +53,25 @@
       },
       {
         "name": "--accent--",
-        "value": "#155A93"
+        "value": "#A4492A"
       }
     ],
     "dark": [
       {
         "name": "--color1--",
-        "value": "#151A1F"
+        "value": "#13202E"
       },
       {
         "name": "--color2--",
-        "value": "#1F252B"
+        "value": "#1B2B3C"
       },
       {
         "name": "--bg--",
-        "value": "#0B0F13"
+        "value": "#0A131D"
       },
       {
         "name": "--text--",
-        "value": "#E7ECF0"
+        "value": "#E8EEF4"
       },
       {
         "name": "--button--",
@@ -81,7 +83,7 @@
       },
       {
         "name": "--accent--",
-        "value": "#8CC0F0"
+        "value": "#E39A80"
       }
     ]
   }

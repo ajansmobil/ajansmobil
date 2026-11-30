@@ -1,0 +1,45 @@
+{
+  "id": "8rxlss9ncw",
+  "name": {
+    "tr": "Referanslar",
+    "en": "References",
+    "ar": "مراجعنا"
+  },
+  "description": {
+    "tr": "Ajans Mobil referansları: Reklam Atölyesi, Yunus Sevğane, Webyapar ve Arge Atölyesi. Tasarladığımız ve yayında tuttuğumuz siteleri canlı açıp inceleyin.",
+    "en": "Ajans Mobil references: Reklam Atölyesi, Yunus Sevğane, Webyapar and Arge Atölyesi. Open the sites we designed and keep online and see them live.",
+    "ar": "مراجع أجانس موبيل: Reklam Atölyesi وYunus Sevğane وWebyapar وArge Atölyesi. افتح المواقع التي صممناها ونبقيها منشورة وتفحّصها مباشرة على هاتفك."
+  },
+  "keyword": {
+    "tr": "ajans mobil referanslar, web tasarım referansları, reklam atölyesi, yunus sevğane, webyapar, arge atölyesi",
+    "en": "ajans mobil references, web design references, reklam atölyesi, yunus sevğane, webyapar, arge atölyesi",
+    "ar": "مراجع أجانس موبيل، مراجع تصميم المواقع، reklam atölyesi، webyapar، arge atölyesi"
+  },
+  "path": "referanslar",
+  "icon": "verified",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "vnze3j",
+      "7mz3yc",
+      "2dbd36"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {
+    "tr": "<h2>Referanslar — kendi yayınladığımız siteler</h2>\n<p><strong>Ajans Mobil'in referansları, tasarladığımız ve yayında tuttuğumuz kendi sitelerimizdir.</strong> Ekran görüntüsü yerine canlı adres veriyoruz; telefonunuzda açıp hızını, menüsünü ve metnini kendiniz görebilirsiniz.</p>\n<h3>Dört site, dört farklı iş</h3>\n<ul>\n<li><strong><a href=\"https://reklamatolyesi.org\" target=\"_blank\" rel=\"noopener\">Reklam Atölyesi</a>:</strong> Gaziantep'teki tabela ve reklam ajansımızın kurumsal sitesi; Türkçe, İngilizce ve Arapça yayında.</li>\n<li><strong><a href=\"https://sevgane.com\" target=\"_blank\" rel=\"noopener\">Yunus Sevğane</a>:</strong> yapay zekâ proje liderliği üzerine beş dilli kişisel site; deneyim, projeler ve iletişim tek yerde.</li>\n<li><strong><a href=\"https://webyapar.com\" target=\"_blank\" rel=\"noopener\">Webyapar</a>:</strong> hazır web sitesi temalarını sektör sektör ve canlı demoyla gösteren kendi tema sistemimiz.</li>\n<li><strong><a href=\"https://argeatolyesi.com\" target=\"_blank\" rel=\"noopener\">Arge Atölyesi</a>:</strong> yapay zekâ, görüntü işleme ve robotik alanında çalışan Ar-Ge markamızın kurumsal sitesi.</li>\n</ul>\n<h3>İncelerken nelere bakabilirsiniz?</h3>\n<ul>\n<li>Telefonda menü, yazı boyutu ve düğmeler rahat kullanılıyor mu?</li>\n<li>Dil değiştirildiğinde aynı sayfanın çevirisi açılıyor mu?</li>\n<li>Hizmetin ne olduğu ilk ekranda anlaşılıyor mu?</li>\n<li>İletişime bir dokunuşla ulaşılabiliyor mu?</li>\n</ul>\n<h3>Siz de benzer bir site isterseniz</h3>\n<p>Beğendiğiniz siteyi yazmanız yeterli. Sıfırdan tasarım için <a href=\"/tr/web-tasarim/\">web tasarım</a>, hazır bir düzenle başlamak için <a href=\"/tr/temalar/\">temalar</a>, arama görünürlüğü için <a href=\"/tr/seo-hizmeti/\">SEO hizmeti</a> sayfamıza bakabilirsiniz. Sorularınız için <a href=\"https://wa.me/905316791014\" rel=\"noopener\">WhatsApp</a> veya <a href=\"/tr/iletisim/\">iletişim sayfası</a>.</p>\n\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"@id\":\"https://ajansmobil.com/tr/referanslar/#liste\",\"name\":\"Referanslar\",\"inLanguage\":\"tr\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Reklam Atölyesi\",\"url\":\"https://reklamatolyesi.org\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Yunus Sevğane\",\"url\":\"https://sevgane.com\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Webyapar\",\"url\":\"https://webyapar.com\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Arge Atölyesi\",\"url\":\"https://argeatolyesi.com\"}]}</script>",
+    "en": "<h2>References — sites we publish ourselves</h2>\n<p><strong>The references of Ajans Mobil are our own sites, designed and kept online by us.</strong> Instead of screenshots we give live addresses, so you can open them on your phone and judge the speed, menu and copy yourself.</p>\n<h3>Four sites, four different jobs</h3>\n<ul>\n<li><strong><a href=\"https://reklamatolyesi.org\" target=\"_blank\" rel=\"noopener\">Reklam Atölyesi</a>:</strong> the corporate site of our sign and advertising agency in Gaziantep, published in Turkish, English and Arabic.</li>\n<li><strong><a href=\"https://sevgane.com\" target=\"_blank\" rel=\"noopener\">Yunus Sevğane</a>:</strong> a personal site in five languages about AI project leadership, with experience, projects and contact in one place.</li>\n<li><strong><a href=\"https://webyapar.com\" target=\"_blank\" rel=\"noopener\">Webyapar</a>:</strong> our own theme system, showing ready-made website themes by industry with live demos.</li>\n<li><strong><a href=\"https://argeatolyesi.com\" target=\"_blank\" rel=\"noopener\">Arge Atölyesi</a>:</strong> the corporate site of our R&amp;D brand working on AI, image processing and robotics.</li>\n</ul>\n<h3>What to look at</h3>\n<ul>\n<li>Are the menu, text size and buttons comfortable on a phone?</li>\n<li>Does switching language open the translation of the same page?</li>\n<li>Is the service clear on the first screen?</li>\n<li>Can you get in touch with a single tap?</li>\n</ul>\n<h3>If you want something similar</h3>\n<p>Just tell us which site you like. See <a href=\"/en/web-tasarim/\">web design</a> for a design from scratch, <a href=\"/en/temalar/\">themes</a> to start from a ready layout, and <a href=\"/en/seo-hizmeti/\">SEO service</a> for search visibility. For questions use <a href=\"https://wa.me/905316791014\" rel=\"noopener\">WhatsApp</a> or the <a href=\"/en/iletisim/\">contact page</a>.</p>\n\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"@id\":\"https://ajansmobil.com/en/referanslar/#liste\",\"name\":\"References\",\"inLanguage\":\"en\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Reklam Atölyesi\",\"url\":\"https://reklamatolyesi.org\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Yunus Sevğane\",\"url\":\"https://sevgane.com\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Webyapar\",\"url\":\"https://webyapar.com\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Arge Atölyesi\",\"url\":\"https://argeatolyesi.com\"}]}</script>",
+    "ar": "<h2>مراجعنا — مواقع ننشرها بأنفسنا</h2>\n<p><strong>مراجع أجانس موبيل هي مواقعنا الخاصة التي صممناها ونبقيها منشورة.</strong> بدل صور الشاشة نقدم عناوين حية، لتفتحها على هاتفك وتقيّم السرعة والقائمة والنصوص بنفسك.</p>\n<h3>أربعة مواقع لأربعة أعمال مختلفة</h3>\n<ul>\n<li><strong><a href=\"https://reklamatolyesi.org\" target=\"_blank\" rel=\"noopener\">Reklam Atölyesi</a>:</strong> الموقع المؤسسي لوكالتنا للوحات والإعلان في غازي عنتاب، منشور بالتركية والإنجليزية والعربية.</li>\n<li><strong><a href=\"https://sevgane.com\" target=\"_blank\" rel=\"noopener\">Yunus Sevğane</a>:</strong> موقع شخصي بخمس لغات عن قيادة مشاريع الذكاء الاصطناعي، يجمع الخبرة والمشاريع والتواصل في مكان واحد.</li>\n<li><strong><a href=\"https://webyapar.com\" target=\"_blank\" rel=\"noopener\">Webyapar</a>:</strong> نظام القوالب الخاص بنا، يعرض قوالب مواقع جاهزة حسب القطاع مع عروض حية.</li>\n<li><strong><a href=\"https://argeatolyesi.com\" target=\"_blank\" rel=\"noopener\">Arge Atölyesi</a>:</strong> الموقع المؤسسي لعلامتنا في البحث والتطوير، العاملة في الذكاء الاصطناعي ومعالجة الصور والروبوتات.</li>\n</ul>\n<h3>ما الذي يمكنك ملاحظته؟</h3>\n<ul>\n<li>هل القائمة وحجم الخط والأزرار مريحة على الهاتف؟</li>\n<li>هل يفتح تغيير اللغة ترجمة الصفحة نفسها؟</li>\n<li>هل تتضح الخدمة من الشاشة الأولى؟</li>\n<li>هل يمكن التواصل بلمسة واحدة؟</li>\n</ul>\n<h3>إن أردت موقعًا مشابهًا</h3>\n<p>يكفي أن تكتب لنا أي موقع أعجبك. للتصميم من الصفر راجع <a href=\"/ar/web-tasarim/\">تصميم المواقع</a>، وللبدء من تخطيط جاهز راجع <a href=\"/ar/temalar/\">القوالب</a>، وللظهور في البحث راجع <a href=\"/ar/seo-hizmeti/\">خدمة السيو</a>. لأسئلتك <a href=\"https://wa.me/905316791014\" rel=\"noopener\">WhatsApp</a> أو <a href=\"/ar/iletisim/\">صفحة الاتصال</a>.</p>\n\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"ItemList\",\"@id\":\"https://ajansmobil.com/ar/referanslar/#liste\",\"name\":\"مراجعنا\",\"inLanguage\":\"ar\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Reklam Atölyesi\",\"url\":\"https://reklamatolyesi.org\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Yunus Sevğane\",\"url\":\"https://sevgane.com\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Webyapar\",\"url\":\"https://webyapar.com\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Arge Atölyesi\",\"url\":\"https://argeatolyesi.com\"}]}</script>"
+  },
+  "title": {
+    "tr": "Gaziantep Web Tasarım Referansları | Ajans Mobil",
+    "en": "Web Design References in Gaziantep | Ajans Mobil",
+    "ar": "مراجع تصميم المواقع في غازي عنتاب | أجانس موبيل"
+  },
+  "date": "2026-11-30T02:38:04.602Z",
+  "update": "2026-11-30T03:00:11.093Z"
+}

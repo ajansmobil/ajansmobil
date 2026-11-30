@@ -19,9 +19,9 @@
   "colorScheme": "auto",
   "country": "TR",
   "description": {
-    "ar": "أجانس موبيل غازي عنتاب: تصميم مواقع وتطبيقات جوال وتطبيقات مخصصة وSEO وإدارة وسائل التواصل والإعلانات الرقمية. راسلنا عبر واتساب.",
-    "en": "Ajans Mobil Gaziantep: web design, mobile app and custom application development, SEO, social media and digital advertising management. Message us on WhatsApp.",
-    "tr": "Ajans Mobil Gaziantep: web tasarım, mobil uygulama ve özel uygulama geliştirme, SEO, sosyal medya ve dijital reklam yönetimi. WhatsApp ile hemen yazın."
+    "ar": "أجانس موبيل وكالة في غازي عنتاب لتصميم المواقع وتطبيقات الجوال والبرمجيات المخصصة: مواقع بثلاث لغات وتطبيقات iOS وAndroid وسيو. راسلنا عبر واتساب.",
+    "en": "Ajans Mobil is a Gaziantep agency for web design, mobile apps and custom software: trilingual sites, iOS and Android apps, SEO. Message us on WhatsApp.",
+    "tr": "Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın."
   },
   "domain": "ajansmobil.com",
   "email": "info@ajansmobil.com",
@@ -34,22 +34,23 @@
     "unvan": "Ajans Mobil"
   },
   "font": {
+    "body": "inter",
+    "heading": "rubik",
     "ar": {
       "body": "ibm-plex-sans-arabic",
-      "heading": "ibm-plex-sans-arabic"
-    },
-    "body": "inter",
-    "heading": "poppins"
+      "heading": "noto-kufi-arabic"
+    }
   },
   "keyword": {
-    "ar": "تصميم مواقع غازي عنتاب، تطوير تطبيقات جوال، برمجيات مخصصة، تطوير تطبيقات مخصصة، خدمة seo، إدارة وسائل التواصل، وكالة رقمية، أجانس موبيل",
-    "en": "web design gaziantep, mobile app development, custom software, custom application development, seo service, social media management, digital agency, ajans mobil",
-    "tr": "web tasarım gaziantep, mobil uygulama geliştirme, özel yazılım, özel uygulama geliştirme, seo hizmeti, sosyal medya yönetimi, dijital ajans, ajans mobil"
+    "ar": "تصميم مواقع غازي عنتاب، تطبيقات جوال غازي عنتاب، برمجيات مخصصة غازي عنتاب، سيو غازي عنتاب، تحسين التطبيقات، تكامل المنصات، أجانس موبيل",
+    "en": "web design gaziantep, mobile app gaziantep, custom software gaziantep, seo gaziantep, app store optimization, marketplace integration, ajans mobil",
+    "tr": "gaziantep web tasarım, gaziantep mobil uygulama, gaziantep özel yazılım, gaziantep seo, mobil uygulama seo (aso), pazaryeri entegrasyonu, ajans mobil"
   },
   "langs": {
+    "tr": true,
+    "en": true,
     "ar": true,
     "de": false,
-    "en": true,
     "es": false,
     "fr": false,
     "it": false,
@@ -57,7 +58,6 @@
     "ko": false,
     "pt": false,
     "ru": false,
-    "tr": true,
     "zh": false
   },
   "logo": "logo.svg",
@@ -78,5 +78,23 @@
     "en": "Ajans Mobil Gaziantep | Web Design, Mobile Apps and Custom Application Development",
     "tr": "Ajans Mobil Gaziantep | Web Tasarım, Mobil Uygulama ve Özel Uygulama Geliştirme"
   },
-  "user": false
+  "user": false,
+  "social": {
+    "whatsapp": "https://wa.me/905316791014"
+  },
+  "kokSayfa": "icerik",
+  "seo": {
+    "title": {
+      "tr": "Gaziantep Web Tasarım, Mobil Uygulama, Yazılım | Ajans Mobil",
+      "en": "Gaziantep Web Design, Mobile App & Software | Ajans Mobil",
+      "ar": "تصميم مواقع وتطبيقات وبرمجيات في غازي عنتاب | أجانس موبيل"
+    }
+  },
+  "addressRegion": {
+    "tr": "Gaziantep",
+    "en": "Gaziantep",
+    "ar": "غازي عنتاب"
+  },
+  "offerCatalog": "services",
+  "og_image": "hero-ajansmobil.webp"
 }

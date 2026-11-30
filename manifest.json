@@ -1,13 +1,13 @@
 {
-  "name": "أجانس موبيل غازي عنتاب | تصميم مواقع وتطبيقات جوال",
-  "short_name": "أجانس موبيل",
-  "description": "أجانس موبيل غازي عنتاب: تصميم مواقع وتطبيقات جوال وتطبيقات مخصصة وSEO وإدارة وسائل التواصل والإعلانات الرقمية. راسلنا عبر واتساب.",
-  "start_url": "/ar/",
+  "name": "Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama",
+  "short_name": "Ajans Mobil",
+  "description": "Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın.",
+  "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#1D71B8",
-  "lang": "ar",
+  "lang": "tr",
   "icons": [
     {
       "src": "/img/logo.svg",

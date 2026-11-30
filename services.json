@@ -1,30 +1,35 @@
 {
   "data": [
     {
-      "id": "egsgh4ls65",
       "name": {
-        "tr": "Özel Uygulama Geliştirme",
-        "en": "Custom Application Development",
-        "ar": "تطوير التطبيقات المخصصة"
+        "tr": "Web Tasarım",
+        "en": "Web Design",
+        "ar": "تصميم الويب"
       },
-      "description": {
-        "tr": "Gaziantep özel yazılım ve uygulama geliştirme: işletmenize özel web tabanlı uygulamalar, yönetim panelleri, API ve entegrasyonlar. Hemen WhatsApp'tan yazın.",
-        "en": "Custom software and application development in Gaziantep: web-based applications, admin panels, APIs and integrations built for your business.",
-        "ar": "تطوير برمجيات وتطبيقات مخصصة في غازي عنتاب: تطبيقات ويب ولوحات إدارة وواجهات API وتكاملات مصممة لنشاطك. راسلنا عبر واتساب للبدء."
-      },
-      "path": "ozel-uygulama-gelistirme",
-      "icon": "home",
-      "category": "",
       "status": "play",
+      "category": "",
+      "id": "ytf1pt3kuv",
+      "url": "",
+      "path": "web-tasarim",
+      "index": 0,
       "desing": {
         "header": [],
         "body": [
-          "jexpws"
+          "h60ubb",
+          "7mz3yc",
+          "xji27t",
+          "2dbd36"
         ],
         "footer": []
       },
-      "index": 0,
-      "img": "ozel1.webp"
+      "pathnext": "",
+      "icon": "home",
+      "img": "gh69q.webp",
+      "description": {
+        "tr": "Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret. Mobil uyumlu, SEO uyumlu, Türkçe-İngilizce-Arapça çok dilli siteler. WhatsApp'tan yazın.",
+        "en": "Web design in Gaziantep: corporate sites, brochure sites and e-commerce. Mobile-friendly, SEO-ready, multilingual in Turkish, English and Arabic.",
+        "ar": "تصميم مواقع في غازي عنتاب: مواقع مؤسسية وتعريفية ومتاجر إلكترونية متوافقة مع الجوال ومحركات البحث وبثلاث لغات: التركية والإنجليزية والعربية. راسلنا عبر واتساب."
+      }
     },
     {
       "id": "zh2u4fbto0",
@@ -45,7 +50,8 @@
       "desing": {
         "header": [],
         "body": [
-          "uejvey"
+          "uejvey",
+          "2dbd36"
         ],
         "footer": []
       },
@@ -53,32 +59,112 @@
       "img": "mobil1.webp"
     },
     {
+      "id": "egsgh4ls65",
       "name": {
-        "tr": "Web Tasarım",
-        "en": "Web Design",
-        "ar": "تصميم الويب"
+        "tr": "Özel Uygulama Geliştirme",
+        "en": "Custom Application Development",
+        "ar": "تطوير التطبيقات المخصصة"
       },
-      "status": "play",
+      "description": {
+        "tr": "Gaziantep özel yazılım ve uygulama geliştirme: işletmenize özel web tabanlı uygulamalar, yönetim panelleri, API ve entegrasyonlar. Hemen WhatsApp'tan yazın.",
+        "en": "Custom software and application development in Gaziantep: web-based applications, admin panels, APIs and integrations built for your business.",
+        "ar": "تطوير برمجيات وتطبيقات مخصصة في غازي عنتاب: تطبيقات ويب ولوحات إدارة وواجهات API وتكاملات مصممة لنشاطك. راسلنا عبر واتساب للبدء."
+      },
+      "path": "ozel-uygulama-gelistirme",
+      "icon": "home",
       "category": "",
-      "id": "ytf1pt3kuv",
-      "url": "",
-      "path": "web-tasarim",
-      "index": 2,
+      "status": "play",
       "desing": {
         "header": [],
         "body": [
-          "xji27t"
+          "jexpws",
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 2,
+      "img": "ozel1.webp"
+    },
+    {
+      "name": {
+        "tr": "Seo Hizmeti",
+        "en": "SEO Service",
+        "ar": "خدمة SEO"
+      },
+      "status": "play",
+      "category": "",
+      "id": "h9f506txbw",
+      "url": "",
+      "path": "seo-hizmeti",
+      "index": 3,
+      "icon": "home",
+      "desing": {
+        "header": [],
+        "body": [
+          "3vepg2",
+          "2dbd36"
         ],
         "footer": []
       },
       "pathnext": "",
-      "icon": "home",
-      "img": "gh69q.webp",
+      "img": "xxeqs.webp",
       "description": {
-        "tr": "Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret. Mobil uyumlu, SEO uyumlu, Türkçe-İngilizce-Arapça çok dilli siteler. WhatsApp'tan yazın.",
-        "en": "Web design in Gaziantep: corporate sites, brochure sites and e-commerce. Mobile-friendly, SEO-ready, multilingual in Turkish, English and Arabic.",
-        "ar": "تصميم مواقع في غازي عنتاب: مواقع مؤسسية وتعريفية ومتاجر إلكترونية متوافقة مع الجوال ومحركات البحث وبثلاث لغات: التركية والإنجليزية والعربية. راسلنا عبر واتساب."
+        "tr": "Gaziantep SEO hizmeti: teknik SEO denetimi, anahtar kelime ve içerik planı, yapısal veri, yerel SEO, yapay zekâ aramalarına hazırlık ve düzenli raporlama.",
+        "en": "SEO service in Gaziantep: technical SEO audit, keyword and content plan, structured data, local SEO, AI-search readiness and regular reporting.",
+        "ar": "خدمة السيو في غازي عنتاب: تدقيق تقني وخطة كلمات مفتاحية ومحتوى وبيانات منظمة وسيو محلي وتهيئة للبحث بالذكاء الاصطناعي وتقارير منتظمة. راسلنا عبر واتساب."
       }
+    },
+    {
+      "id": "kn78ogd6i0",
+      "name": {
+        "tr": "Mobil Uygulama SEO (ASO)",
+        "en": "App Store Optimization (ASO)",
+        "ar": "تحسين ظهور التطبيقات (ASO)"
+      },
+      "description": {
+        "tr": "Gaziantep mobil uygulama SEO (ASO): App Store ve Google Play için anahtar kelime planı, mağaza metni, görsel düzeni ve ölçüm raporu. WhatsApp'tan yazın.",
+        "en": "App store optimization (ASO) from Gaziantep: keyword plan, store copy, visuals and measurement reports for the App Store and Google Play.",
+        "ar": "تحسين ظهور التطبيقات (ASO) من غازي عنتاب: خطة كلمات مفتاحية ونصوص وصور المتجر وتقارير قياس لمتجري App Store وGoogle Play. راسلنا عبر واتساب."
+      },
+      "path": "mobil-uygulama-seo-aso",
+      "icon": "home",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "di98kb",
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "id": "83nnve4vj9",
+      "name": {
+        "tr": "Pazaryeri Entegrasyonu",
+        "en": "Marketplace Integration",
+        "ar": "التكامل مع منصات البيع"
+      },
+      "description": {
+        "tr": "Gaziantep pazaryeri entegrasyonu: web mağazanız ile pazaryerleri arasında ürün, stok, fiyat ve sipariş eşlemesi, hata kaydı ve bakım. WhatsApp'tan yazın.",
+        "en": "Marketplace integration from Gaziantep: product, stock, price and order sync between your web store and marketplaces, with error logs and maintenance.",
+        "ar": "التكامل مع منصات البيع من غازي عنتاب: مزامنة المنتجات والمخزون والأسعار والطلبات بين متجرك والمنصات مع سجل أخطاء وصيانة. راسلنا عبر واتساب."
+      },
+      "path": "pazaryeri-entegrasyonu",
+      "icon": "home",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "7swun0",
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 5
     },
     {
       "name": {
@@ -91,7 +177,7 @@
       "id": "atv4542pic",
       "url": "",
       "path": "reklam-yonetimi",
-      "index": 3,
+      "index": 6,
       "desing": {
         "header": [],
         "body": [],
@@ -108,34 +194,6 @@
     },
     {
       "name": {
-        "tr": "Seo Hizmeti",
-        "en": "SEO Service",
-        "ar": "خدمة SEO"
-      },
-      "status": "play",
-      "category": "",
-      "id": "h9f506txbw",
-      "url": "",
-      "path": "seo-hizmeti",
-      "index": 4,
-      "icon": "home",
-      "desing": {
-        "header": [],
-        "body": [
-          "3vepg2"
-        ],
-        "footer": []
-      },
-      "pathnext": "",
-      "img": "xxeqs.webp",
-      "description": {
-        "tr": "Gaziantep SEO hizmeti: teknik SEO denetimi, anahtar kelime ve içerik planı, yapısal veri, yerel SEO, yapay zekâ aramalarına hazırlık ve düzenli raporlama.",
-        "en": "SEO service in Gaziantep: technical SEO audit, keyword and content plan, structured data, local SEO, AI-search readiness and regular reporting.",
-        "ar": "خدمة السيو في غازي عنتاب: تدقيق تقني وخطة كلمات مفتاحية ومحتوى وبيانات منظمة وسيو محلي وتهيئة للبحث بالذكاء الاصطناعي وتقارير منتظمة. راسلنا عبر واتساب."
-      }
-    },
-    {
-      "name": {
         "tr": "Sosyal Medya Yönetimi",
         "en": "Social Media Management",
         "ar": "إدارة وسائل التواصل الاجتماعي"
@@ -145,7 +203,7 @@
       "id": "w7pm6byfyq",
       "url": "",
       "path": "sosyal-media",
-      "index": 5,
+      "index": 7,
       "icon": "home",
       "desing": {
         "header": [],
@@ -171,7 +229,7 @@
       "id": "p6okllk1m0",
       "url": "",
       "path": "fotograf-cekimi",
-      "index": 6,
+      "index": 8,
       "icon": "home",
       "desing": {
         "header": [],

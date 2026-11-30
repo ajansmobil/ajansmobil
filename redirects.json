@@ -149,6 +149,48 @@
       "yeni": "hizmetlerimiz",
       "tarih": "2026-11-02T06:33:59.173257Z",
       "kategori": "acikhava-kaldirildi"
+    },
+    {
+      "eski": "kurumsal",
+      "yeni": "hakkimizda",
+      "tarih": "2026-11-30T03:00:11.121Z",
+      "kategori": "seo-hub"
+    },
+    {
+      "eski": "ozel-yazilim",
+      "yeni": "ozel-uygulama-gelistirme",
+      "tarih": "2026-11-30T03:00:11.128Z",
+      "kategori": "seo-hizmet"
+    },
+    {
+      "eski": "sosyal-medya",
+      "yeni": "sosyal-media",
+      "tarih": "2026-11-30T03:00:11.135Z",
+      "kategori": "seo-hizmet"
+    },
+    {
+      "eski": "seo",
+      "yeni": "seo-hizmeti",
+      "tarih": "2026-11-30T03:00:11.143Z",
+      "kategori": "seo-hizmet"
+    },
+    {
+      "eski": "aso",
+      "yeni": "mobil-uygulama-seo-aso",
+      "tarih": "2026-11-30T03:00:11.150Z",
+      "kategori": "seo-hizmet"
+    },
+    {
+      "eski": "kisisel-veriler",
+      "yeni": "kisisel-veriler-be2",
+      "tarih": "2026-11-30T03:00:11.156Z",
+      "kategori": "seo-yasal"
+    },
+    {
+      "eski": "yasal-uyari",
+      "yeni": "yasal-uyari-mh6",
+      "tarih": "2026-11-30T03:00:11.162Z",
+      "kategori": "seo-yasal"
     }
   ]
 }

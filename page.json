@@ -1,6 +1,57 @@
 {
   "data": [
     {
+      "name": {
+        "tr": "Dijital Hizmetlerimiz",
+        "en": "Our Digital Services",
+        "ar": "خدماتنا الرقمية"
+      },
+      "status": "play",
+      "category": "",
+      "id": "bb44xk9jzz",
+      "path": "hizmetlerimiz",
+      "description": {
+        "tr": "Gaziantep'te web tasarım, mobil uygulama, özel yazılım, SEO, ASO ve pazaryeri entegrasyonu: Ajans Mobil hizmetlerini tek sayfada inceleyin, WhatsApp'tan yazın.",
+        "en": "Web design, mobile apps, custom software, SEO, ASO and marketplace integration in Gaziantep: see all Ajans Mobil services on one page and message us.",
+        "ar": "تصميم مواقع وتطبيقات جوال وبرمجيات مخصصة وسيو وASO وتكامل المنصات في غازي عنتاب: اطّلع على خدمات أجانس موبيل في صفحة واحدة وراسلنا عبر واتساب."
+      },
+      "index": 0,
+      "desing": {
+        "header": [],
+        "body": [
+          "vnze3j",
+          "f86mdx"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "icon": "home"
+    },
+    {
+      "name": {
+        "tr": "Kurumsal",
+        "en": "Corporate",
+        "ar": "الشركات"
+      },
+      "status": "play",
+      "category": "",
+      "id": "ibxhue2gm4",
+      "path": "kurumsal",
+      "index": 1,
+      "desing": {
+        "header": [],
+        "body": [],
+        "footer": []
+      },
+      "description": {
+        "tr": "Ajans Mobil, Gaziantep merkezli dijital ajans: web tasarım, mobil uygulama, özel uygulama geliştirme, SEO ve dijital pazarlama. Kurumsal bilgiler.",
+        "en": "Ajans Mobil is a Gaziantep digital agency: web design, mobile apps, custom application development, SEO and digital marketing. Corporate information.",
+        "ar": "أجانس موبيل وكالة رقمية في غازي عنتاب: تصميم مواقع وتطبيقات جوال وتطبيقات مخصصة وSEO وتسويق رقمي. المهمة والرؤية والمعلومات المؤسسية."
+      },
+      "pathnext": "hakkimizda",
+      "icon": "home"
+    },
+    {
       "id": "2ovtzlpkin",
       "name": {
         "tr": "Blog",
@@ -23,61 +74,61 @@
         ],
         "footer": []
       },
-      "index": 0
+      "index": 2
     },
     {
+      "id": "wtncguoiku",
       "name": {
-        "tr": "Kurumsal",
-        "en": "Corporate",
-        "ar": "الشركات"
-      },
-      "status": "play",
-      "category": "",
-      "id": "ibxhue2gm4",
-      "path": "kurumsal",
-      "index": 1,
-      "desing": {
-        "header": [],
-        "body": [
-          "dajchd",
-          "vnze3j"
-        ],
-        "footer": []
+        "tr": "Temalar",
+        "en": "Themes",
+        "ar": "القوالب"
       },
       "description": {
-        "tr": "Ajans Mobil, Gaziantep merkezli dijital ajans: web tasarım, mobil uygulama, özel uygulama geliştirme, SEO ve dijital pazarlama. Kurumsal bilgiler.",
-        "en": "Ajans Mobil is a Gaziantep digital agency: web design, mobile apps, custom application development, SEO and digital marketing. Corporate information.",
-        "ar": "أجانس موبيل وكالة رقمية في غازي عنتاب: تصميم مواقع وتطبيقات جوال وتطبيقات مخصصة وSEO وتسويق رقمي. المهمة والرؤية والمعلومات المؤسسية."
+        "tr": "Hazır web sitesi temaları: ajans, restoran, klinik, emlak, hukuk, inşaat, sanayi ve e-ticaret. Webyapar canlı demosunu seçin, işinize uyarlayalım.",
+        "en": "Ready-made website themes: agency, restaurant, clinic, real estate, law, construction, industry and e-commerce. Pick a Webyapar demo and we adapt it.",
+        "ar": "قوالب مواقع جاهزة: وكالات ومطاعم وعيادات وعقارات ومحاماة ومقاولات وصناعة ومتاجر. اختر عرضًا حيًا من Webyapar ونكيّفه مع عملك في غازي عنتاب."
       },
-      "pathnext": "hakkimizda",
-      "icon": "home"
-    },
-    {
-      "name": {
-        "tr": "Dijital Hizmetlerimiz",
-        "en": "Our Digital Services",
-        "ar": "خدماتنا الرقمية"
-      },
-      "status": "play",
+      "path": "temalar",
+      "icon": "palette",
       "category": "",
-      "id": "bb44xk9jzz",
-      "path": "hizmetlerimiz",
-      "description": {
-        "tr": "Web tasarım, mobil uygulama geliştirme, sosyal medya yönetimi ve dijital pazarlama alanlarında profesyonel hizmetler sunuyoruz.",
-        "en": "We offer professional services in web design, mobile application development, social media management and digital marketing.",
-        "ar": "نقدم خدمات مهنية في تصميم الويب وتطوير تطبيقات الجوال والبرمجيات المخصصة وإدارة وسائل التواصل الاجتماعي والتسويق الرقمي في غازي عنتاب."
-      },
-      "index": 2,
+      "status": "play",
       "desing": {
         "header": [],
         "body": [
           "vnze3j",
-          "f86mdx"
+          "h60ubb",
+          "2dbd36"
         ],
         "footer": []
       },
-      "pathnext": "",
-      "icon": "home"
+      "index": 3
+    },
+    {
+      "id": "8rxlss9ncw",
+      "name": {
+        "tr": "Referanslar",
+        "en": "References",
+        "ar": "مراجعنا"
+      },
+      "description": {
+        "tr": "Ajans Mobil referansları: Reklam Atölyesi, Yunus Sevğane, Webyapar ve Arge Atölyesi. Tasarladığımız ve yayında tuttuğumuz siteleri canlı açıp inceleyin.",
+        "en": "Ajans Mobil references: Reklam Atölyesi, Yunus Sevğane, Webyapar and Arge Atölyesi. Open the sites we designed and keep online and see them live.",
+        "ar": "مراجع أجانس موبيل: Reklam Atölyesi وYunus Sevğane وWebyapar وArge Atölyesi. افتح المواقع التي صممناها ونبقيها منشورة وتفحّصها مباشرة على هاتفك."
+      },
+      "path": "referanslar",
+      "icon": "verified",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "vnze3j",
+          "7mz3yc",
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 4
     },
     {
       "name": {
@@ -89,7 +140,7 @@
       "category": "",
       "id": "b3tnz1e6ic",
       "path": "iletisim",
-      "index": 3,
+      "index": 5,
       "desing": {
         "header": [],
         "body": [

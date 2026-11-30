@@ -11,9 +11,9 @@
     "ar": "مدونة أجانس موبيل: مقالات إرشادية قصيرة وواضحة لشركات غازي عنتاب تسهّل قرارات تصميم المواقع وتطبيقات الجوال والبرمجيات المخصصة."
   },
   "keyword": {
-    "tr": "",
-    "en": "",
-    "ar": ""
+    "tr": "web tasarım rehberi, mobil uygulama rehberi, özel yazılım, gaziantep, ajans mobil blog",
+    "en": "web design guide, mobile app guide, custom software, gaziantep, ajans mobil blog",
+    "ar": "دليل تصميم المواقع، دليل تطبيقات الجوال، برمجيات مخصصة، غازي عنتاب، مدونة أجانس موبيل"
   },
   "path": "blog",
   "icon": "article",
@@ -26,7 +26,7 @@
     ],
     "footer": []
   },
-  "index": 0,
+  "index": 2,
   "url": "",
   "text": {
     "tr": "<h2>Ajans Mobil Blog — Web, Mobil ve Özel Yazılım Rehberleri</h2>\n<p><strong>Ajans Mobil blogu, Gaziantep'teki işletmelerin web sitesi, mobil uygulama ve özel yazılım kararlarını kolaylaştıran kısa rehberler yayınlar.</strong> Yazılar sade dille hazırlanır; her yazıda kararınızı kolaylaştıracak sorular ve ilgili hizmet sayfasına bağlantı bulunur.</p>\n<ul>\n<li><a href=\"/tr/kurumsal-web-sitesi-nasil-hazirlanir/\"><strong>Kurumsal Web Sitesi Nasıl Hazırlanır?</strong></a> — Kurumsal web sitesi nasıl hazırlanır? Gaziantep işletmeleri için hedef, sayfa yapısı, içerik, mobil uyum ve SEO adımlarını anlatan kısa kontrol listesi.</li>\n<li><a href=\"/tr/mobil-uygulama-mi-mobil-uyumlu-site-mi/\"><strong>Mobil Uygulama mı, Mobil Uyumlu Site mi?</strong></a> — Mobil uygulama mı, mobil uyumlu web sitesi mi gerekir? İşletmeniz için doğru seçimi yapmanıza yardım eden, Gaziantep'ten kısa karşılaştırma rehberi.</li>\n<li><a href=\"/tr/ozel-yazilim-mi-hazir-yazilim-mi/\"><strong>Özel Yazılım mı, Hazır Yazılım mı?</strong></a> — Özel yazılım mı, hazır yazılım mı? Karar vermeden önce sorulacak sorular ve her iki seçeneğin artı-eksileri; Gaziantep'ten sade bir rehber.</li>\n</ul>\n<p>Sorularınız için <a href=\"/tr/sss/\">sık sorulan sorulara</a> bakabilir ya da <a href=\"/tr/iletisim/\">bize yazabilirsiniz</a>.</p>\n",
@@ -34,10 +34,10 @@
     "ar": "<h2>مدونة أجانس موبيل — أدلة عن الويب والجوال والبرمجيات المخصصة</h2>\n<p><strong>تنشر مدونة أجانس موبيل أدلة قصيرة تسهّل على شركات غازي عنتاب قرارات الموقع الإلكتروني وتطبيق الجوال والبرمجيات المخصصة.</strong> المقالات بلغة مبسطة، وفي كل مقال أسئلة تساعدك على القرار ورابط لصفحة الخدمة المرتبطة.</p>\n<ul>\n<li><a href=\"/ar/kurumsal-web-sitesi-nasil-hazirlanir/\"><strong>كيف تُعدّ موقعًا مؤسسيًا؟</strong></a> — كيف يُعدّ الموقع المؤسسي؟ قائمة تحقق قصيرة لشركات غازي عنتاب تشمل الهدف وبنية الصفحات والمحتوى والتوافق مع الجوال وخطوات السيو.</li>\n<li><a href=\"/ar/mobil-uygulama-mi-mobil-uyumlu-site-mi/\"><strong>تطبيق جوال أم موقع متوافق مع الجوال؟</strong></a> — هل تحتاج تطبيق جوال أم موقعًا متوافقًا مع الجوال؟ دليل مقارنة قصير من غازي عنتاب يساعدك على الاختيار الصحيح لنشاطك التجاري.</li>\n<li><a href=\"/ar/ozel-yazilim-mi-hazir-yazilim-mi/\"><strong>برمجيات مخصصة أم جاهزة؟</strong></a> — برمجيات مخصصة أم جاهزة؟ الأسئلة التي تُطرح قبل القرار ومزايا وعيوب كل خيار في دليل مبسط وواضح من غازي عنتاب يساعدك على اتخاذ قرارك بثقة.</li>\n</ul>\n<p>لأسئلتك راجع <a href=\"/ar/sss/\">الأسئلة الشائعة</a> أو <a href=\"/ar/iletisim/\">راسلنا</a>.</p>\n"
   },
   "title": {
-    "tr": "Blog | Ajans Mobil Gaziantep Dijital Ajans",
-    "en": "Blog | Ajans Mobil Gaziantep Digital Agency",
-    "ar": "المدونة | أجانس موبيل غازي عنتاب"
+    "tr": "Blog: Web, Mobil ve Yazılım | Ajans Mobil Gaziantep",
+    "en": "Blog: Web, Mobile and Software | Ajans Mobil Gaziantep",
+    "ar": "المدونة: مواقع وتطبيقات وبرمجيات | أجانس موبيل غازي عنتاب"
   },
   "date": "2026-11-12T07:28:14.992Z",
-  "update": "2026-11-12T07:28:14.998Z"
+  "update": "2026-11-30T03:00:11.089Z"
 }
