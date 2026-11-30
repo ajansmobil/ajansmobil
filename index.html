@@ -1,53 +1,484 @@
-<!DOCTYPE html>
-<html lang="tr">
+<!doctype html>
+<html lang="tr" dir="ltr">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama · TR | EN | AR</title>
-  <meta name="description" content="Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın. Dil seçin / Choose language: TR, EN, AR." />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+  <title>Gaziantep Web Tasarım, Mobil Uygulama, Yazılım | Ajans Mobil</title>
+  <meta name="description" content="Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın." />
+  <meta name="keywords" content="gaziantep web tasarım, gaziantep mobil uygulama, gaziantep özel yazılım, gaziantep seo, mobil uygulama seo (aso), pazaryeri entegrasyonu, ajans mobil" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <link rel="canonical" href="https://ajansmobil.com/tr/" />
   <link rel="alternate" hreflang="tr" href="https://ajansmobil.com/tr/" />
   <link rel="alternate" hreflang="en" href="https://ajansmobil.com/en/" />
   <link rel="alternate" hreflang="ar" href="https://ajansmobil.com/ar/" />
   <link rel="alternate" hreflang="x-default" href="https://ajansmobil.com/tr/" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://ajansmobil.com/#organization","name":"Ajans Mobil","url":"https://ajansmobil.com/","logo":"https://ajansmobil.com/img/logo.svg","email":"info@ajansmobil.com","telephone":"0531 679 10 14","sameAs":["https://wa.me/905316791014"]}</script>
-  <script>
-(function() {
-  var available = ["tr","en","ar"];
-  var fallbackLang = "en";
-  var defaultLang = "tr";
-  var settingDefaultLang = "";
-  if (settingDefaultLang && available.indexOf(settingDefaultLang) !== -1) {
-    location.replace('/' + settingDefaultLang + '/' + (location.search || '') + (location.hash || ''));
-    return;
-  }
-  var browserLangs = [];
-  if (navigator.languages && navigator.languages.length) {
-    navigator.languages.forEach(function(l) {
-      var code = (l.split('-')[0] || '').toLowerCase();
-      if (code && browserLangs.indexOf(code) === -1) browserLangs.push(code);
-    });
-  }
-  if (!browserLangs.length && navigator.language) {
-    browserLangs.push((navigator.language.split('-')[0] || defaultLang).toLowerCase());
-  }
-  var chosen = null;
-  for (var i = 0; i < browserLangs.length; i++) {
-    if (available.indexOf(browserLangs[i]) !== -1) {
-      chosen = browserLangs[i];
-      break;
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Gaziantep Web Tasarım, Mobil Uygulama, Yazılım | Ajans Mobil" />
+  <meta property="og:description" content="Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın." />
+  <meta property="og:url" content="https://ajansmobil.com/tr/" />
+  <meta property="og:image" content="https://ajansmobil.com/img/hero-ajansmobil.webp" />
+  <meta property="og:image:alt" content="Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama" />
+  <meta property="og:site_name" content="Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ar_SA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Gaziantep Web Tasarım, Mobil Uygulama, Yazılım | Ajans Mobil" />
+  <meta name="twitter:description" content="Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın." />
+  <meta name="twitter:image" content="https://ajansmobil.com/img/hero-ajansmobil.webp" />
+
+  <meta name="theme-color" content="#1D71B8" />
+  <meta name="mx-api-base" content="https://webmaker.yunusevgane.workers.dev" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-ext-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/fonts/inter/inter-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/src/fonts/inter.css?v=f14c9fb1" />
+  <link rel="stylesheet" href="/src/rubik.css?v=d8bf8876" />
+  <link rel="stylesheet" href="/src/fonts/ibm-plex-sans-arabic.css?v=f0305d2e" />
+  <link rel="stylesheet" href="/src/fonts/noto-kufi-arabic.css?v=af58488b" />
+  <link rel="stylesheet" href="/src/css.css?v=295b0c28" />
+  <link rel="stylesheet" href="/src/mx-ds.css?v=33d83fcb" />
+  
+  <link rel="stylesheet" href="/src/mx-ui.css?v=dd853391" />
+  <link rel="stylesheet" href="/src/material-symbols-outlined.css?v=5f9c4d46" />
+  
+  <link rel="stylesheet" href="/src/cookie.css?v=29032bd5" />
+  <link rel="stylesheet" href="/src/swiper-bundle.min.css?v=c367016e" />
+  <link rel="shortcut icon" href="/img/icon.png?v=a32265b1" type="image/png" />
+  <link rel="apple-touch-icon" href="/img/icon.png" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ajansmobil.com/#website",
+      "url": "https://ajansmobil.com/",
+      "name": "Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama",
+      "description": "Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın.",
+      "inLanguage": "tr",
+      "publisher": {
+        "@id": "https://ajansmobil.com/#organization"
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://ajansmobil.com/#organization",
+      "name": "Ajans Mobil",
+      "url": "https://ajansmobil.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ajansmobil.com/img/logo.svg"
+      },
+      "image": "https://ajansmobil.com/img/logo.svg",
+      "description": "Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın.",
+      "telephone": "0531 679 10 14",
+      "email": "info@ajansmobil.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Gaziantep, Türkiye",
+        "addressLocality": "Gaziantep",
+        "addressRegion": "Gaziantep",
+        "addressCountry": "TR"
+      },
+      "areaServed": "Gaziantep",
+      "sameAs": [
+        "https://wa.me/905316791014"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "0531 679 10 14",
+        "email": "info@ajansmobil.com"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Hizmetlerimiz",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Tasarım",
+              "url": "https://ajansmobil.com/tr/web-tasarim/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobil Uygulama",
+              "url": "https://ajansmobil.com/tr/mobil-uygulama/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Özel Uygulama Geliştirme",
+              "url": "https://ajansmobil.com/tr/ozel-uygulama-gelistirme/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Seo Hizmeti",
+              "url": "https://ajansmobil.com/tr/seo-hizmeti/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobil Uygulama SEO (ASO)",
+              "url": "https://ajansmobil.com/tr/mobil-uygulama-seo-aso/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pazaryeri Entegrasyonu",
+              "url": "https://ajansmobil.com/tr/pazaryeri-entegrasyonu/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Reklam Yönetimi",
+              "url": "https://ajansmobil.com/tr/reklam-yonetimi/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sosyal Medya Yönetimi",
+              "url": "https://ajansmobil.com/tr/sosyal-media/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fotoğraf Çekimi",
+              "url": "https://ajansmobil.com/tr/fotograf-cekimi/"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ajansmobil.com/tr/#webpage",
+      "url": "https://ajansmobil.com/tr/",
+      "name": "Gaziantep Web Tasarım, Mobil Uygulama, Yazılım | Ajans Mobil",
+      "description": "Gaziantep web tasarım, mobil uygulama ve özel yazılım ajansı Ajans Mobil: üç dilli siteler, iOS ve Android uygulamalar, SEO. WhatsApp ile hemen yazın.",
+      "inLanguage": "tr",
+      "isPartOf": {
+        "@id": "https://ajansmobil.com/#website"
+      },
+      "about": {
+        "@id": "https://ajansmobil.com/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://ajansmobil.com/img/hero-ajansmobil.webp"
+      }
     }
-  }
-  if (chosen === null) {
-    chosen = fallbackLang;
-  }
-  var target = '/' + chosen + '/' + (location.search || '') + (location.hash || '');
-  location.replace(target);
-})();
-  </script>
+  ]
+}
+</script>
+  
+  <meta name="mx-cerez-simge" content="gizle" />
+<link rel="stylesheet" href="/tr/style.css?v=d97c5a5f">
 </head>
-<body>
-  <h1>Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama</h1>
-  <noscript><p>Dil seçin: <a href="/tr/">TR</a> | <a href="/en/">EN</a> | <a href="/ar/">AR</a></p></noscript>
-</body>
+
+<body><!--email_off-->
+  <a class="mx-skip-link" href="#content">İçeriğe atla</a>
+  <script>
+    (function () {
+      window.user = window.user || { id: null, email: null, name: null, isLoggedIn: false, loginMethod: null };
+      var emptySnapshot = { empty: true, forEach: function () {} };
+      var emptyDoc = { exists: false, data: function () { return null; } };
+      if (typeof window.dataAddWeb !== "function") window.dataAddWeb = function () { return Promise.resolve(); };
+      if (typeof window.dataDeleteWeb !== "function") window.dataDeleteWeb = function () { return Promise.resolve(); };
+      if (typeof window.dataUpdateWeb !== "function") window.dataUpdateWeb = function () { return Promise.resolve(); };
+      if (typeof window.dataGetWeb !== "function") window.dataGetWeb = function () { return Promise.resolve(emptyDoc); };
+      if (typeof window.dataListWeb !== "function") window.dataListWeb = function () { return Promise.resolve(emptySnapshot); };
+      if (typeof window.authStateListenerWeb !== "function") {
+        window.authStateListenerWeb = function (cb) {
+          if (typeof cb === "function") setTimeout(function () { cb(null); }, 0);
+        };
+      }
+    })();
+  </script>
+  <div id="header"><header class="h0000-ust-alt-cubuk h0000-ust-alt-cubuk--bassiz" >
+  <div class="h0000-ust-alt-cubuk-ic">
+    
+    <div class="h0000-ust-alt-cubuk-cubuk"><a class="h0000-ust-alt-cubuk-logo" href="/tr/" aria-label="Anasayfa - Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama"><img src="/img/logo.svg" alt="Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama" loading="eager" decoding="async" /></a><nav class="h0000-ust-alt-cubuk-nav" aria-label="Navigasyon"><ul class="h0000-ust-alt-cubuk-liste"><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/" aria-current="page">Anasayfa</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/hizmetlerimiz/">Dijital Hizmetlerimiz</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/hakkimizda/">Kurumsal</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/blog/">Blog</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/temalar/">Temalar</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/referanslar/">Referanslar</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/iletisim/">İletişim</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/web-tasarim/">Web</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/mobil-uygulama/">Mobil</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/ozel-uygulama-gelistirme/">Yazılım</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/seo-hizmeti/">SEO</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/mobil-uygulama-seo-aso/">ASO</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/pazaryeri-entegrasyonu/">Pazaryeri</a></li></ul></nav><div class="h0000-ust-alt-cubuk-uc"><div class="h0000-ust-alt-cubuk-dil"><nav class="wm-langbar" aria-label="Dil Seçici"><ul><li class="wm-lang-item wm-lang-active"><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">TR</a></li><li class="wm-lang-item"><a href="/en/" hreflang="en" lang="en">EN</a></li><li class="wm-lang-item"><a href="/ar/" hreflang="ar" lang="ar">AR</a></li></ul></nav></div><a class="h0000-ust-alt-cubuk-cta" href="https://wa.me/905316791014">WhatsApp<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></div><nav class="h0000-ust-alt-cubuk-tabnav" aria-label="Navigasyon"><ul class="h0000-ust-alt-cubuk-tablar"><li><a class="h0000-ust-alt-cubuk-tab" href="/tr/" aria-current="page"><span class="material-symbols-outlined" aria-hidden="true">home</span><span class="h0000-ust-alt-cubuk-tab-ad">Anasayfa</span></a></li><li><a class="h0000-ust-alt-cubuk-tab" href="/tr/hizmetlerimiz/"><span class="material-symbols-outlined" aria-hidden="true">article</span><span class="h0000-ust-alt-cubuk-tab-ad">Dijital Hizmetlerimiz</span></a></li><li><a class="h0000-ust-alt-cubuk-tab" href="/tr/hakkimizda/"><span class="material-symbols-outlined" aria-hidden="true">article</span><span class="h0000-ust-alt-cubuk-tab-ad">Kurumsal</span></a></li><li><a class="h0000-ust-alt-cubuk-tab" href="/tr/blog/"><span class="material-symbols-outlined" aria-hidden="true">article</span><span class="h0000-ust-alt-cubuk-tab-ad">Blog</span></a></li><li><button type="button" class="h0000-ust-alt-cubuk-ac h0000-ust-alt-cubuk-tab" aria-expanded="false" aria-controls="h0000-ust-alt-cubuk-f3hsb0-panel" aria-label="Menüyü Aç/Kapat" data-genis="769"><span class="material-symbols-outlined" aria-hidden="true">menu</span><span class="h0000-ust-alt-cubuk-tab-ad" aria-hidden="true">Menü</span></button></li></ul></nav><div class="h0000-ust-alt-cubuk-perde" hidden></div><div class="h0000-ust-alt-cubuk-panel" id="h0000-ust-alt-cubuk-f3hsb0-panel" role="dialog" aria-modal="true" aria-label="Menü" hidden><div class="h0000-ust-alt-cubuk-tutamak" aria-hidden="true"></div><div class="h0000-ust-alt-cubuk-ptepe"><span class="h0000-ust-alt-cubuk-pbaslik">Menü</span><button type="button" class="h0000-ust-alt-cubuk-kapat" aria-label="Menüyü Kapat"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div><nav aria-label="Navigasyon"><ul class="h0000-ust-alt-cubuk-pliste"><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/" aria-current="page">Anasayfa</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/hizmetlerimiz/">Dijital Hizmetlerimiz</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/hakkimizda/">Kurumsal</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/blog/">Blog</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/temalar/">Temalar</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/referanslar/">Referanslar</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/iletisim/">İletişim</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/web-tasarim/">Web</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/mobil-uygulama/">Mobil</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/ozel-uygulama-gelistirme/">Yazılım</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/seo-hizmeti/">SEO</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/mobil-uygulama-seo-aso/">ASO</a></li><li><a class="h0000-ust-alt-cubuk-oge" href="/tr/pazaryeri-entegrasyonu/">Pazaryeri</a></li></ul></nav><div class="h0000-ust-alt-cubuk-palt"><a class="h0000-ust-alt-cubuk-tel" href="tel:05316791014"><span class="material-symbols-outlined" aria-hidden="true">call</span><bdi dir="ltr">0531 679 10 14</bdi></a><a class="h0000-ust-alt-cubuk-posta" href="mailto:info@ajansmobil.com"><span class="material-symbols-outlined" aria-hidden="true">mail</span><bdi dir="ltr">info@ajansmobil.com</bdi></a><div class="h0000-ust-alt-cubuk-dil"><nav class="wm-langbar" aria-label="Dil Seçici"><ul><li class="wm-lang-item wm-lang-active"><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">TR</a></li><li class="wm-lang-item"><a href="/en/" hreflang="en" lang="en">EN</a></li><li class="wm-lang-item"><a href="/ar/" hreflang="ar" lang="ar">AR</a></li></ul></nav></div></div></div>
+  </div>
+</header>
+
+
+<script>
+  (() => {
+    const P = "h0000-ust-alt-cubuk";
+    const az = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    const cekmece = (s, P) => {
+          const ac = s.querySelector("." + P + "-ac");
+          const panel = ac ? document.getElementById(ac.getAttribute("aria-controls")) : null;
+          if (!ac || !panel) return;
+          s.classList.add(P + "--js");
+          const perde = s.querySelector("." + P + "-perde");
+          const modal = panel.getAttribute("aria-modal") === "true";
+          const kok = document.documentElement;
+          const kapa = (odak) => {
+            if (panel.hidden) return;
+            panel.hidden = true;
+            if (perde) perde.hidden = true;
+            ac.setAttribute("aria-expanded", "false");
+            s.classList.remove(P + "--acik");
+            if (modal) kok.style.overflow = "";
+            if (odak) ac.focus();
+          };
+          const aci = () => {
+            panel.hidden = false;
+            if (perde) perde.hidden = false;
+            ac.setAttribute("aria-expanded", "true");
+            s.classList.add(P + "--acik");
+            if (modal) kok.style.overflow = "hidden";
+            const ilk = panel.querySelector("a[href], button");
+            if (ilk) ilk.focus();
+          };
+          ac.addEventListener("click", () => (panel.hidden ? aci() : kapa(true)));
+          panel.addEventListener("click", (e) => {
+            if (e.target.closest("." + P + "-kapat")) kapa(true);
+            else if (e.target.closest("a[href]")) kapa(false);
+          });
+          if (perde) perde.addEventListener("click", () => kapa(true));
+          document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) kapa(true); });
+          if (modal) {
+            panel.addEventListener("keydown", (e) => {
+              if (e.key !== "Tab") return;
+              const o = [...panel.querySelectorAll("a[href], button:not([disabled])")].filter((x) => x.offsetParent !== null);
+              if (!o.length) return;
+              if (e.shiftKey && document.activeElement === o[0]) { e.preventDefault(); o[o.length - 1].focus(); }
+              else if (!e.shiftKey && document.activeElement === o[o.length - 1]) { e.preventDefault(); o[0].focus(); }
+            });
+          }
+          const g = Number(ac.dataset.genis);
+          if (g && window.matchMedia) window.matchMedia(`(min-width: ${g}px)`).addEventListener("change", (m) => { if (m.matches) kapa(false); });
+        };
+    document.querySelectorAll("." + P).forEach((s) => {
+      if (s.dataset.fbHazir) return;
+      s.dataset.fbHazir = "1";
+      cekmece(s, P, az);
+    });
+  })();
+</script>
+</div>
+  <div id="content"><section class="b0000-acilis-hizmet-secici" aria-labelledby="b0000-acilis-hizmet-secici-dykuk8-b">
+  <div class="b0000-acilis-hizmet-secici-ic">
+    
+    <div class="b0000-acilis-hizmet-secici-duzen"><div class="b0000-acilis-hizmet-secici-yazi b0000-acilis-hizmet-secici-gir"><p class="b0000-acilis-hizmet-secici-ust">Gaziantep · web · mobil · özel uygulama</p><h1 class="b0000-acilis-hizmet-secici-h1" id="b0000-acilis-hizmet-secici-dykuk8-b">Web siteniz, uygulamanız ve yazılımınız tek ekipten</h1><p class="b0000-acilis-hizmet-secici-metin">Ajans Mobil; kurumsal web sitelerini, iOS ve Android uygulamalarını ve işinize özel yönetim panellerini tasarlar, geliştirir ve yayında yanınızda durur.</p><div class="b0000-acilis-hizmet-secici-cta"><a class="b0000-acilis-hizmet-secici-dugme" href="/tr/iletisim/">Projenizi anlatın<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a><a class="b0000-acilis-hizmet-secici-dugme b0000-acilis-hizmet-secici-dugme--ikincil" href="/tr/hizmetlerimiz/">Hizmetleri inceleyin</a></div></div><div class="b0000-acilis-hizmet-secici-kart b0000-acilis-hizmet-secici-gir"><img class="b0000-acilis-hizmet-secici-bant" src="/img/hero-ajansmobil.webp" alt="Web sitesi, mobil uygulama ve kod ekranı çizimi" width="900" height="360" loading="eager" fetchpriority="high" decoding="async" /><ul class="b0000-acilis-hizmet-secici-satirlar" role="list"><li class="b0000-acilis-hizmet-secici-satir"><span class="b0000-acilis-hizmet-secici-sikon material-symbols-outlined" aria-hidden="true">web</span><span class="b0000-acilis-hizmet-secici-syazi"><a class="b0000-acilis-hizmet-secici-sbag" href="/tr/web-tasarim/">Web tasarım</a></span><span class="b0000-acilis-hizmet-secici-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></li><li class="b0000-acilis-hizmet-secici-satir"><span class="b0000-acilis-hizmet-secici-sikon material-symbols-outlined" aria-hidden="true">smartphone</span><span class="b0000-acilis-hizmet-secici-syazi"><a class="b0000-acilis-hizmet-secici-sbag" href="/tr/mobil-uygulama/">Mobil uygulama</a></span><span class="b0000-acilis-hizmet-secici-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></li><li class="b0000-acilis-hizmet-secici-satir"><span class="b0000-acilis-hizmet-secici-sikon material-symbols-outlined" aria-hidden="true">code</span><span class="b0000-acilis-hizmet-secici-syazi"><a class="b0000-acilis-hizmet-secici-sbag" href="/tr/ozel-uygulama-gelistirme/">Özel yazılım</a></span><span class="b0000-acilis-hizmet-secici-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></li><li class="b0000-acilis-hizmet-secici-satir"><span class="b0000-acilis-hizmet-secici-sikon material-symbols-outlined" aria-hidden="true">trending_up</span><span class="b0000-acilis-hizmet-secici-syazi"><a class="b0000-acilis-hizmet-secici-sbag" href="/tr/seo-hizmeti/">SEO</a></span><span class="b0000-acilis-hizmet-secici-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></li><li class="b0000-acilis-hizmet-secici-satir"><span class="b0000-acilis-hizmet-secici-sikon material-symbols-outlined" aria-hidden="true">search</span><span class="b0000-acilis-hizmet-secici-syazi"><a class="b0000-acilis-hizmet-secici-sbag" href="/tr/mobil-uygulama-seo-aso/">Mobil uygulama SEO (ASO)</a></span><span class="b0000-acilis-hizmet-secici-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></li><li class="b0000-acilis-hizmet-secici-satir"><span class="b0000-acilis-hizmet-secici-sikon material-symbols-outlined" aria-hidden="true">storefront</span><span class="b0000-acilis-hizmet-secici-syazi"><a class="b0000-acilis-hizmet-secici-sbag" href="/tr/pazaryeri-entegrasyonu/">Pazaryeri entegrasyonu</a></span><span class="b0000-acilis-hizmet-secici-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></li></ul></div></div>
+  </div>
+</section>
+
+
+<section class="b0001-hg3" style="--b0001-on-image: var(--mx-site-on-image, #ffffff); --b0001-scrim: linear-gradient(180deg, rgba(8,19,30,.20) 0%, rgba(8,19,30,.88) 78%);" aria-labelledby="hg3-y2k06q-t">
+  <div class="b0001-hg3__wrap">
+    <header class="b0001-hg3__head"><p class="b0001-hg3__eyebrow">Hizmetler</p><h2 class="b0001-hg3__h2" id="hg3-y2k06q-t">Altı alanda, baştan sona aynı ekip</h2><p class="b0001-hg3__desc">İhtiyacınızı seçin; kapsamı, süreci ve teslimatı sayfasında okuyun.</p></header>
+    <ul class="b0001-hg3__grid" aria-label="Hizmetler"><li class="b0001-hg3__tile b0001-hg3__tile--buyuk"><span class="b0001-hg3__ic" aria-hidden="true"><span class="material-symbols-outlined">web</span></span><h3 class="b0001-hg3__title"><a class="b0001-hg3__a" href="/tr/web-tasarim/">Web tasarım</a></h3><p class="b0001-hg3__text">Kurumsal site, tanıtım sitesi ve e-ticaret; telefonda sorunsuz açılır, arama motorlarına hazır kurulur.</p></li><li class="b0001-hg3__tile"><span class="b0001-hg3__ic" aria-hidden="true"><span class="material-symbols-outlined">smartphone</span></span><h3 class="b0001-hg3__title"><a class="b0001-hg3__a" href="/tr/mobil-uygulama/">Mobil uygulama</a></h3><p class="b0001-hg3__text">Flutter ile tek koddan iOS ve Android; mağaza yayını dahil.</p></li><li class="b0001-hg3__tile"><span class="b0001-hg3__ic" aria-hidden="true"><span class="material-symbols-outlined">code</span></span><h3 class="b0001-hg3__title"><a class="b0001-hg3__a" href="/tr/ozel-uygulama-gelistirme/">Özel yazılım</a></h3><p class="b0001-hg3__text">Hazır paketin yetmediği iş için panel ve entegrasyon.</p></li><li class="b0001-hg3__tile b0001-hg3__tile--genis"><span class="b0001-hg3__ic" aria-hidden="true"><span class="material-symbols-outlined">trending_up</span></span><h3 class="b0001-hg3__title"><a class="b0001-hg3__a" href="/tr/seo-hizmeti/">SEO</a></h3><p class="b0001-hg3__text">Teknik altyapı, içerik ve yerel görünürlük; ölçerek ilerleriz.</p></li><li class="b0001-hg3__tile b0001-hg3__tile--genis"><span class="b0001-hg3__ic" aria-hidden="true"><span class="material-symbols-outlined">search</span></span><h3 class="b0001-hg3__title"><a class="b0001-hg3__a" href="/tr/mobil-uygulama-seo-aso/">Mobil uygulama SEO (ASO)</a></h3><p class="b0001-hg3__text">App Store ve Google Play sayfanızın adı, görselleri ve metni aranır hâle gelir.</p></li><li class="b0001-hg3__tile b0001-hg3__tile--genis"><span class="b0001-hg3__ic" aria-hidden="true"><span class="material-symbols-outlined">storefront</span></span><h3 class="b0001-hg3__title"><a class="b0001-hg3__a" href="/tr/pazaryeri-entegrasyonu/">Pazaryeri entegrasyonu</a></h3><p class="b0001-hg3__text">Ürün, stok ve siparişi mağazanızla pazaryerleri arasında tek yerden yönetin.</p></li></ul>
+  </div>
+</section>
+
+
+<section class="b0002-kbn b0002-kbn--vurgulu" aria-labelledby="kbn-h60ubb-baslik">
+  <div class="b0002-kbn-ic">
+    <header class="b0002-kbn-bas">
+      <p class="b0002-kbn-ust">Temalar</p>
+      <h2 class="b0002-kbn-baslik" id="kbn-h60ubb-baslik">Sitenize hazır bir temayla başlayın</h2>
+      <p class="b0002-kbn-metin">Kendi tema sistemimiz Webyapar’daki canlı örnekler; sektörünüzü seçin.</p>
+    </header>
+    <div class="b0002-kbn-izgara"><a class="b0002-kbn-kart b0002-kbn-kart--vurgu" href="https://webyapar.com/tr/temalar/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">palette</span></div><h3 class="b0002-kbn-kart-baslik">Hazır web sitesi temaları</h3><p class="b0002-kbn-kart-metin">Webyapar kataloğunda temaları canlı gezin, beğendiğinizi işinize uyarlayalım.</p><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/sektorler/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">category</span></div><h3 class="b0002-kbn-kart-baslik">Sektörlere göre web sitesi</h3><p class="b0002-kbn-kart-metin">İşinize yakın örnekten başlayın.</p><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/ajans-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">campaign</span></div><h3 class="b0002-kbn-kart-baslik">Ajans</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/restoran-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">restaurant</span></div><h3 class="b0002-kbn-kart-baslik">Restoran</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/klinik-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">local_hospital</span></div><h3 class="b0002-kbn-kart-baslik">Klinik</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/emlak-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">home</span></div><h3 class="b0002-kbn-kart-baslik">Emlak</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/hukuk-burosu-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">gavel</span></div><h3 class="b0002-kbn-kart-baslik">Hukuk bürosu</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/insaat-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">construction</span></div><h3 class="b0002-kbn-kart-baslik">İnşaat</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart" href="https://webyapar.com/tr/sanayi-web-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">factory</span></div><h3 class="b0002-kbn-kart-baslik">Sanayi</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart b0002-kbn-kart--genis" href="https://webyapar.com/tr/moda-eticaret-sitesi/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">checkroom</span></div><h3 class="b0002-kbn-kart-baslik">Moda e-ticaret</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a><a class="b0002-kbn-kart b0002-kbn-kart--genis" href="https://webyapar.com/tr/e-ticaret-sitesi-kurulumu/"><div class="b0002-kbn-kart-ic"><div class="b0002-kbn-kart-ust"><span class="b0002-kbn-ikon material-symbols-outlined" aria-hidden="true">shopping_cart</span></div><h3 class="b0002-kbn-kart-baslik">E-ticaret kurulumu</h3><span class="b0002-kbn-ok material-symbols-outlined mx-flip" aria-hidden="true">arrow_outward</span></div></a></div>
+  </div>
+</section>
+
+
+<section class="b0003-referans-acilan-panel" aria-labelledby="b0003-referans-acilan-panel-7mz3yc-b">
+  <div class="b0003-referans-acilan-panel-ic">
+    <header class="b0003-referans-acilan-panel-bas"><p class="b0003-referans-acilan-panel-ust">Referanslar</p><h2 class="b0003-referans-acilan-panel-baslik" id="b0003-referans-acilan-panel-7mz3yc-b">Kendi sitelerimiz en açık kanıtımız</h2><p class="b0003-referans-acilan-panel-metin">Tasarladığımız ve yayında tuttuğumuz siteleri açıp inceleyin.</p></header>
+    <ul class="b0003-referans-acilan-panel-paneller" role="list" aria-label="Referanslar"><li class="b0003-referans-acilan-panel-pnl b0003-referans-acilan-panel-pnl--acik" data-ap><h3 class="b0003-referans-acilan-panel-pbas"><button type="button" class="b0003-referans-acilan-panel-tetik" id="b0003-referans-acilan-panel-7mz3yc-t0" aria-controls="b0003-referans-acilan-panel-7mz3yc-a0" aria-expanded="true"><span class="b0003-referans-acilan-panel-psira">01</span><span class="b0003-referans-acilan-panel-padi">Reklam Atölyesi</span></button></h3><div class="b0003-referans-acilan-panel-pic" id="b0003-referans-acilan-panel-7mz3yc-a0" role="region" aria-labelledby="b0003-referans-acilan-panel-7mz3yc-t0"><div class="b0003-referans-acilan-panel-pust"><span class="b0003-referans-acilan-panel-pamb" aria-hidden="true">RA</span><p class="b0003-referans-acilan-panel-pbilgi">Kurumsal web sitesi</p></div><p class="b0003-referans-acilan-panel-pmetin">Gaziantep’teki tabela ve reklam ajansımızın üç dilli kurumsal sitesi.</p><a class="b0003-referans-acilan-panel-pgit" href="https://reklamatolyesi.org" target="_blank" rel="noopener noreferrer">Devamı<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li><li class="b0003-referans-acilan-panel-pnl" data-ap><h3 class="b0003-referans-acilan-panel-pbas"><button type="button" class="b0003-referans-acilan-panel-tetik" id="b0003-referans-acilan-panel-7mz3yc-t1" aria-controls="b0003-referans-acilan-panel-7mz3yc-a1" aria-expanded="false"><span class="b0003-referans-acilan-panel-psira">02</span><span class="b0003-referans-acilan-panel-padi">Yunus Sevğane</span></button></h3><div class="b0003-referans-acilan-panel-pic" id="b0003-referans-acilan-panel-7mz3yc-a1" role="region" aria-labelledby="b0003-referans-acilan-panel-7mz3yc-t1"><div class="b0003-referans-acilan-panel-pust"><span class="b0003-referans-acilan-panel-pamb" aria-hidden="true">YS</span><p class="b0003-referans-acilan-panel-pbilgi">Kişisel web sitesi</p></div><p class="b0003-referans-acilan-panel-pmetin">Yapay zekâ proje liderliği üzerine beş dilli kişisel site.</p><a class="b0003-referans-acilan-panel-pgit" href="https://sevgane.com" target="_blank" rel="noopener noreferrer">Devamı<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li><li class="b0003-referans-acilan-panel-pnl" data-ap><h3 class="b0003-referans-acilan-panel-pbas"><button type="button" class="b0003-referans-acilan-panel-tetik" id="b0003-referans-acilan-panel-7mz3yc-t2" aria-controls="b0003-referans-acilan-panel-7mz3yc-a2" aria-expanded="false"><span class="b0003-referans-acilan-panel-psira">03</span><span class="b0003-referans-acilan-panel-padi">Webyapar</span></button></h3><div class="b0003-referans-acilan-panel-pic" id="b0003-referans-acilan-panel-7mz3yc-a2" role="region" aria-labelledby="b0003-referans-acilan-panel-7mz3yc-t2"><div class="b0003-referans-acilan-panel-pust"><span class="b0003-referans-acilan-panel-pamb" aria-hidden="true">WE</span><p class="b0003-referans-acilan-panel-pbilgi">Tema sistemi</p></div><p class="b0003-referans-acilan-panel-pmetin">Hazır web sitesi temalarını canlı örneklerle sunan kendi sistemimiz.</p><a class="b0003-referans-acilan-panel-pgit" href="https://webyapar.com" target="_blank" rel="noopener noreferrer">Devamı<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li><li class="b0003-referans-acilan-panel-pnl" data-ap><h3 class="b0003-referans-acilan-panel-pbas"><button type="button" class="b0003-referans-acilan-panel-tetik" id="b0003-referans-acilan-panel-7mz3yc-t3" aria-controls="b0003-referans-acilan-panel-7mz3yc-a3" aria-expanded="false"><span class="b0003-referans-acilan-panel-psira">04</span><span class="b0003-referans-acilan-panel-padi">Arge Atölyesi</span></button></h3><div class="b0003-referans-acilan-panel-pic" id="b0003-referans-acilan-panel-7mz3yc-a3" role="region" aria-labelledby="b0003-referans-acilan-panel-7mz3yc-t3"><div class="b0003-referans-acilan-panel-pust"><span class="b0003-referans-acilan-panel-pamb" aria-hidden="true">AA</span><p class="b0003-referans-acilan-panel-pbilgi">Kurumsal web sitesi</p></div><p class="b0003-referans-acilan-panel-pmetin">Yapay zekâ, görüntü işleme ve robotik alanındaki Ar-Ge markamızın kurumsal sitesi.</p><a class="b0003-referans-acilan-panel-pgit" href="https://argeatolyesi.com" target="_blank" rel="noopener noreferrer">Devamı<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li></ul>
+  </div>
+</section>
+
+
+<script>
+  (() => {
+    const P = "b0003-referans-acilan-panel";
+    const az = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    const acilanPanel = (s, P) => {
+        const p = [...s.querySelectorAll("[data-ap]")];
+        if (p.length < 2) return;
+        s.classList.add(P + "--ajs");
+        const ac = (el) => p.forEach((x) => {
+          const a = x === el;
+          x.classList.toggle(P + "-pnl--acik", a);
+          const b = x.querySelector("[aria-expanded]");
+          if (b) b.setAttribute("aria-expanded", String(a));
+        });
+        const mq = window.matchMedia ? window.matchMedia("(hover: hover) and (min-width: 769px)") : null;
+        p.forEach((x) => {
+          const b = x.querySelector("[aria-expanded]");
+          if (b) b.addEventListener("click", () => ac(x));
+          x.addEventListener("pointerenter", () => { if (mq && mq.matches) ac(x); });
+        });
+        ac(p.find((x) => x.classList.contains(P + "-pnl--acik")) || p[0]);
+      };
+    document.querySelectorAll("." + P).forEach((s) => {
+      if (s.dataset.fbHazir) return;
+      s.dataset.fbHazir = "1";
+      acilanPanel(s, P, az);
+    });
+  })();
+</script>
+<section class="b0004-ozellik-yapiskan-gorsel" aria-labelledby="b0004-ozellik-yapiskan-gorsel-ja94k1-b">
+  <div class="b0004-ozellik-yapiskan-gorsel-ic">
+    <header class="b0004-ozellik-yapiskan-gorsel-bas"><p class="b0004-ozellik-yapiskan-gorsel-ust">Neden Ajans Mobil?</p><h2 class="b0004-ozellik-yapiskan-gorsel-baslik" id="b0004-ozellik-yapiskan-gorsel-ja94k1-b">İşinizi anlayan, söz verdiğini yazılı veren ekip</h2><p class="b0004-ozellik-yapiskan-gorsel-metin">Çalışma biçimimiz üç basit ilkeye dayanır.</p></header>
+    <div class="b0004-ozellik-yapiskan-gorsel-duzen"><div class="b0004-ozellik-yapiskan-gorsel-sabit"><img class="b0004-ozellik-yapiskan-gorsel-ana" src="/img/ozellik-ekip.webp" alt="Tek ekip ve tek muhatap çizimi" width="900" height="1000" loading="lazy" decoding="async" /></div><ol class="b0004-ozellik-yapiskan-gorsel-liste"><li class="b0004-ozellik-yapiskan-gorsel-oge"><span class="b0004-ozellik-yapiskan-gorsel-no" aria-hidden="true">01</span><div class="b0004-ozellik-yapiskan-gorsel-yazi"><h3 class="b0004-ozellik-yapiskan-gorsel-kbaslik">Önce ihtiyaç, sonra teknoloji</h3><p class="b0004-ozellik-yapiskan-gorsel-kmetin">Önce işinizi dinler, ardından web, mobil ya da özel uygulama çözümünden hangisinin gerçekten gerektiğini birlikte belirleriz.</p><a class="b0004-ozellik-yapiskan-gorsel-git" href="/tr/iletisim/">İletişime geçin<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li><li class="b0004-ozellik-yapiskan-gorsel-oge"><span class="b0004-ozellik-yapiskan-gorsel-no" aria-hidden="true">02</span><div class="b0004-ozellik-yapiskan-gorsel-yazi"><h3 class="b0004-ozellik-yapiskan-gorsel-kbaslik">Tek ekip, tek muhatap</h3><p class="b0004-ozellik-yapiskan-gorsel-kmetin">Tasarım, yazılım ve yayın aynı ekipte; proje boyunca aynı kişilerle konuşursunuz.</p><a class="b0004-ozellik-yapiskan-gorsel-git" href="/tr/iletisim/">İletişime geçin<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li><li class="b0004-ozellik-yapiskan-gorsel-oge"><span class="b0004-ozellik-yapiskan-gorsel-no" aria-hidden="true">03</span><div class="b0004-ozellik-yapiskan-gorsel-yazi"><h3 class="b0004-ozellik-yapiskan-gorsel-kbaslik">Yazılı kapsam, açık teklif</h3><p class="b0004-ozellik-yapiskan-gorsel-kmetin">Kapsam ve teslimler yazılı teklifte yer alır; değişiklik gerekirse işe başlamadan önce onayınızı alırız.</p><a class="b0004-ozellik-yapiskan-gorsel-git" href="/tr/iletisim/">İletişime geçin<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a></div></li></ol></div>
+  </div>
+</section>
+
+
+<section class="b0005-surec-yatay-ray" aria-labelledby="b0005-surec-yatay-ray-ev1sz3-b">
+  <div class="b0005-surec-yatay-ray-ic">
+    <header class="b0005-surec-yatay-ray-bas"><p class="b0005-surec-yatay-ray-ust">Nasıl çalışıyoruz?</p><h2 class="b0005-surec-yatay-ray-baslik" id="b0005-surec-yatay-ray-ev1sz3-b">Dört adımda fikirden yayına</h2><p class="b0005-surec-yatay-ray-metin">İlk görüşmeden teslime kadar her aşamada ne olacağını önceden bilirsiniz.</p></header>
+    <ol class="b0005-surec-yatay-ray-ray"><li class="b0005-surec-yatay-ray-kart"><span class="b0005-surec-yatay-ray-dev" aria-hidden="true">01</span><div class="b0005-surec-yatay-ray-yazi"><p class="b0005-surec-yatay-ray-etiket">Adım 1</p><h3 class="b0005-surec-yatay-ray-kbaslik">Tanışma</h3><p class="b0005-surec-yatay-ray-kmetin">Kısa bir görüşmeyle hedefinizi, bütçenizi ve takviminizi netleştiririz.</p></div></li><li class="b0005-surec-yatay-ray-kart"><span class="b0005-surec-yatay-ray-dev" aria-hidden="true">02</span><div class="b0005-surec-yatay-ray-yazi"><p class="b0005-surec-yatay-ray-etiket">Adım 2</p><h3 class="b0005-surec-yatay-ray-kbaslik">Planlama</h3><p class="b0005-surec-yatay-ray-kmetin">Kapsamı yazılı teklife döker, onayınızla iş planını kilitleriz.</p></div></li><li class="b0005-surec-yatay-ray-kart"><span class="b0005-surec-yatay-ray-dev" aria-hidden="true">03</span><div class="b0005-surec-yatay-ray-yazi"><p class="b0005-surec-yatay-ray-etiket">Adım 3</p><h3 class="b0005-surec-yatay-ray-kbaslik">Geliştirme</h3><p class="b0005-surec-yatay-ray-kmetin">Tasarımı ve yazılımı aşama aşama geliştirir, çalışan sürümleri sizinle paylaşırız.</p></div></li><li class="b0005-surec-yatay-ray-kart"><span class="b0005-surec-yatay-ray-dev" aria-hidden="true">04</span><div class="b0005-surec-yatay-ray-yazi"><p class="b0005-surec-yatay-ray-etiket">Adım 4</p><h3 class="b0005-surec-yatay-ray-kbaslik">Yayın ve destek</h3><p class="b0005-surec-yatay-ray-kmetin">Kontrol listesiyle yayına alır, sonrasında bakım ve destekle yanınızda oluruz.</p></div></li></ol><div class="b0005-surec-yatay-ray-kontrol"><button type="button" class="b0005-surec-yatay-ray-okd" data-ray="geri" aria-label="Önceki"><span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_back</span></button><button type="button" class="b0005-surec-yatay-ray-okd" data-ray="ileri" aria-label="Sonraki"><span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></button></div>
+  </div>
+</section>
+
+
+<script>
+  (() => {
+    const P = "b0005-surec-yatay-ray";
+    const az = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    const ray = (s, P) => {
+        const ray = s.querySelector("." + P + "-ray");
+        if (!ray) return;
+        const dugme = [...s.querySelectorAll("[data-ray]")];
+        const durum = () => {
+          const max = ray.scrollWidth - ray.clientWidth - 2;
+          const x = Math.abs(ray.scrollLeft);
+          dugme.forEach((b) => { b.disabled = max <= 0 || (b.dataset.ray === "geri" ? x <= 2 : x >= max); });
+        };
+        dugme.forEach((b) => b.addEventListener("click", () => {
+          const ilk = ray.firstElementChild;
+          const adim = (ilk ? ilk.getBoundingClientRect().width : ray.clientWidth * 0.8) + 16;
+          const rtl = getComputedStyle(ray).direction === "rtl";
+          ray.scrollBy({ left: (b.dataset.ray === "ileri" ? 1 : -1) * (rtl ? -1 : 1) * adim, behavior: "smooth" });
+        }));
+        ray.addEventListener("scroll", durum, { passive: true });
+        durum();
+      };
+    document.querySelectorAll("." + P).forEach((s) => {
+      if (s.dataset.fbHazir) return;
+      s.dataset.fbHazir = "1";
+      ray(s, P, az);
+    });
+  })();
+</script>
+<section class="b0006-cagri-whatsapp" aria-labelledby="b0006-cagri-whatsapp-2dbd36-b">
+  <div class="b0006-cagri-whatsapp-ic">
+    
+    <div class="b0006-cagri-whatsapp-duzen"><div class="b0006-cagri-whatsapp-yazi"><p class="b0006-cagri-whatsapp-ust">Teklif</p><h2 class="b0006-cagri-whatsapp-baslik" id="b0006-cagri-whatsapp-2dbd36-b">Projenizi birlikte planlayalım</h2><p class="b0006-cagri-whatsapp-metin">Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.</p><div class="b0006-cagri-whatsapp-cta"><a class="b0006-cagri-whatsapp-dugme" href="/tr/iletisim/">İletişime geç<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a><a class="b0006-cagri-whatsapp-dugme b0006-cagri-whatsapp-dugme--ikincil" href="/tr/hizmetlerimiz/">Hizmetlerimiz</a></div></div><div class="b0006-cagri-whatsapp-pencere"><div class="b0006-cagri-whatsapp-cubuk"><svg class="b0006-cagri-whatsapp-wasvg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>Ajans Mobil</span></div><div class="b0006-cagri-whatsapp-akis"><p class="b0006-cagri-whatsapp-balon b0006-cagri-whatsapp-balon--no"><bdi dir="ltr">0531 679 10 14</bdi></p></div><a class="b0006-cagri-whatsapp-gonder" href="https://wa.me/905316791014?text=Merhaba%2C%20projem%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="b0006-cagri-whatsapp-wasvg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp ile yazın</span></a></div></div>
+  </div>
+</section>
+
+
+</div>
+  <div id="footer"><a
+  href="https://api.whatsapp.com/send/?phone=905316791014&text=&app_absent=0"
+  target="_blank"
+  class="whatsapp whatsapp-cerezkacin"
+>
+  <div class="whatsappicon">
+    <svg
+      _ngcontent-cty-c90=""
+      xmlns="http://www.w3.org/2000/svg"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      viewBox="0 0 32 32"
+      class="wa-messenger-svg-whatsapp wh-svg-icon"
+    >
+      <path
+        _ngcontent-cty-c90=""
+        d=" M19.11 17.205c-.372 0-1.088 1.39-1.518 1.39a.63.63 0 0 1-.315-.1c-.802-.402-1.504-.817-2.163-1.447-.545-.516-1.146-1.29-1.46-1.963a.426.426 0 0 1-.073-.215c0-.33.99-.945.99-1.49 0-.143-.73-2.09-.832-2.335-.143-.372-.214-.487-.6-.487-.187 0-.36-.043-.53-.043-.302 0-.53.115-.746.315-.688.645-1.032 1.318-1.06 2.264v.114c-.015.99.472 1.977 1.017 2.78 1.23 1.82 2.506 3.41 4.554 4.34.616.287 2.035.888 2.722.888.817 0 2.15-.515 2.478-1.318.13-.33.244-.73.244-1.088 0-.058 0-.144-.03-.215-.1-.172-2.434-1.39-2.678-1.39zm-2.908 7.593c-1.747 0-3.48-.53-4.942-1.49L7.793 24.41l1.132-3.337a8.955 8.955 0 0 1-1.72-5.272c0-4.955 4.04-8.995 8.997-8.995S25.2 10.845 25.2 15.8c0 4.958-4.04 8.998-8.998 8.998zm0-19.798c-5.96 0-10.8 4.842-10.8 10.8 0 1.964.53 3.898 1.546 5.574L5 27.176l5.974-1.92a10.807 10.807 0 0 0 16.03-9.455c0-5.958-4.842-10.8-10.802-10.8z"
+        fill-rule="evenodd"
+      ></path>
+    </svg>
+  </div>
+  WhatsApp
+</a>
+
+<footer class="f0001-bnt" role="contentinfo">
+  <div class="f0001-bnt-izgara">
+    <section class="f0001-bnt-karo f0001-bnt-marka">
+      <a class="f0001-bnt-logo" href="/tr/" aria-label="Anasayfa - Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama">
+        <img src="/img/logo.svg" alt="Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama" loading="lazy" decoding="async" />
+      </a>
+      <p class="f0001-bnt-hakkinda">Gaziantep merkezli web, mobil ve özel uygulama geliştirme ajansı.</p>
+      <a class="f0001-bnt-cta" href="/tr/iletisim/">Projenizi anlatın<span class="material-symbols-outlined mx-flip" aria-hidden="true">arrow_forward</span></a>
+    </section>
+    <nav class="f0001-bnt-karo f0001-bnt-sayfa" aria-label="Navigasyon">
+      <h2 class="f0001-bnt-baslik">Sayfalar</h2>
+      <ul class="f0001-bnt-liste f0001-bnt-liste--sayfa"><li><a class="f0001-bnt-link" href="/tr/" aria-current="page">Anasayfa</a></li><li><a class="f0001-bnt-link" href="/tr/hizmetlerimiz/">Dijital Hizmetlerimiz</a></li><li><a class="f0001-bnt-link" href="/tr/hakkimizda/">Kurumsal</a></li><li><a class="f0001-bnt-link" href="/tr/blog/">Blog</a></li><li><a class="f0001-bnt-link" href="/tr/temalar/">Temalar</a></li><li><a class="f0001-bnt-link" href="/tr/referanslar/">Referanslar</a></li><li><a class="f0001-bnt-link" href="/tr/iletisim/">İletişim</a></li></ul>
+    </nav>
+    <section class="f0001-bnt-karo f0001-bnt-iletisim"><h2 class="f0001-bnt-baslik">Bize Ulaşın</h2><ul class="f0001-bnt-liste"><li><span class="material-symbols-outlined" aria-hidden="true">call</span><a class="f0001-bnt-link" href="tel:05316791014"><bdi dir="ltr">0531 679 10 14</bdi></a></li><li><span class="material-symbols-outlined" aria-hidden="true">mail</span><a class="f0001-bnt-link" href="mailto:info@ajansmobil.com"><bdi dir="ltr">info@ajansmobil.com</bdi></a></li><li><span class="material-symbols-outlined" aria-hidden="true">location_on</span><span class="f0001-bnt-adres">Gaziantep, Türkiye</span></li></ul></section>
+    <section class="f0001-bnt-karo f0001-bnt-sosyal-karo"><h2 class="f0001-bnt-baslik">Bizi takip edin</h2><ul class="f0001-bnt-sosyal" aria-label="Bizi takip edin"><li class="f0001-bnt-sosyal-li"><a class="f0001-bnt-sosyal-a" href="https://wa.me/905316791014" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 32 32" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.11 17.205c-.372 0-1.088 1.39-1.518 1.39a.63.63 0 0 1-.315-.1c-.802-.402-1.504-.817-2.163-1.447-.545-.516-1.146-1.29-1.46-1.963a.426.426 0 0 1-.073-.215c0-.33.99-.945.99-1.49 0-.143-.73-2.09-.832-2.335-.143-.372-.214-.487-.6-.487-.187 0-.36-.043-.53-.043-.302 0-.53.115-.746.315-.688.645-1.032 1.318-1.06 2.264v.114c-.015.99.472 1.977 1.017 2.78 1.23 1.82 2.506 3.41 4.554 4.34.616.287 2.035.888 2.722.888.817 0 2.15-.515 2.478-1.318.13-.33.244-.73.244-1.088 0-.058 0-.144-.03-.215-.1-.172-2.434-1.39-2.678-1.39zm-2.908 7.593c-1.747 0-3.48-.53-4.942-1.49L7.793 24.41l1.132-3.337a8.955 8.955 0 0 1-1.72-5.272c0-4.955 4.04-8.995 8.997-8.995S25.2 10.845 25.2 15.8c0 4.958-4.04 8.998-8.998 8.998zm0-19.798c-5.96 0-10.8 4.842-10.8 10.8 0 1.964.53 3.898 1.546 5.574L5 27.176l5.974-1.92a10.807 10.807 0 0 0 16.03-9.455c0-5.958-4.842-10.8-10.802-10.8z"/></svg></a></li></ul></section>
+    <div class="f0001-bnt-karo f0001-bnt-telif">
+      <p>&copy; 2026 Ajans Mobil Gaziantep | Web Tasarım ve Mobil Uygulama</p>
+      <p class="f0001-bnt-hak">Tüm hakları saklıdır</p>
+    </div>
+    <div class="f0001-bnt-karo f0001-bnt-dil"><nav class="wm-langbar" aria-label="Dil Seçici"><ul><li class="wm-lang-item wm-lang-active"><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">TR</a></li><li class="wm-lang-item"><a href="/en/" hreflang="en" lang="en">EN</a></li><li class="wm-lang-item"><a href="/ar/" hreflang="ar" lang="ar">AR</a></li></ul></nav></div>
+    <a class="f0001-bnt-karo f0001-bnt-yukari" href="#" aria-label="Başa dön">
+      <span class="material-symbols-outlined" aria-hidden="true">arrow_upward</span>
+    </a>
+  </div>
+</footer>
+
+
+
+<script>
+  (() => {
+    const kok = document.querySelector(".f0001-bnt");
+    if (!kok || kok.dataset.bntHazir) return;
+    kok.dataset.bntHazir = "1";
+    kok.querySelector(".f0001-bnt-yukari")?.addEventListener("click", (e) => {
+      e.preventDefault();
+      const azHareket = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: azHareket ? "auto" : "smooth" });
+      document.querySelector("header a[href], a[href]")?.focus({ preventScroll: true });
+    });
+  })();
+</script>
+<nav class="wm-yasal" aria-label="Kurumsal ve Yasal" style="box-sizing:border-box;width:100%;max-width:100%;padding:12px 16px;background:var(--mx-site-bg, #F3F6FA);color:var(--mx-site-text, #111111);display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;justify-content:center;text-align:center;overflow-wrap:anywhere"><strong style="color:var(--mx-site-text, #111111)">Kurumsal ve Yasal</strong><a href="/tr/misyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Misyon</a><a href="/tr/vizyon/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Vizyon</a><a href="/tr/kalite-politikamiz/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kalite Politikamız</a><a href="/tr/gizlilik-politikasi/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Gizlilik Politikası</a><a href="/tr/kisisel-veriler-be2/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kişisel Veriler</a><a href="/tr/kullanici-haklari/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Kullanıcı Hakları</a><a href="/tr/yasal-uyari-mh6/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Yasal Uyarı</a><a href="/tr/cerez-politikasi/" style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Çerez Politikası</a><a href="#" role="button" class="wm-cerez-tercih" data-mx-cerez-tercih style="color:var(--mx-site-text, #111111);padding:6px 0;text-decoration:underline;min-width:0">Çerez Tercihleri</a></nav></div>
+
+  <meta name="google-site-verification" content="9UY_kGQb1IGXMFMd4tQHzXABrXhZG-SiJ_lXYjWE69M" />
+
+  <script defer src="/src/swiper-bundle.min.js"></script>
+  <script defer src="/src/mx-ui.js?v=6dd431c7"></script>
+  <script defer src="/src/mx-store.js?v=f12466fe"></script>
+  <script defer type="text/javascript" src="/src/js.js?v=38e17ad0"></script>
+  <script defer src="/src/cookie.js?v=75b7e756"></script>
+
+<!--/email_off--></body>
+
 </html>
