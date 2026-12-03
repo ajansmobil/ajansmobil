@@ -371,63 +371,62 @@ WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
-## Web Tasarım
-https://ajansmobil.com/tr/web-tasarim/
+## Gaziantep Web Tasarım
+https://ajansmobil.com/tr/gaziantep-web-tasarim/
 
 Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret.
 
 Gaziantep Web Tasarım
-Gaziantep Web Tasarım — Kurumsal Site, Tanıtım Sitesi ve E-Ticaret
-Ajans Mobil, Gaziantep merkezli bir dijital ajanstır; web tasarım, mobil uygulama ve özel yazılım geliştirme hizmeti verir. Web tasarım hizmetimiz; işletmenizin hizmetlerini ve ürünlerini anlatan, telefonda sorunsuz açılan ve arama motorlarının anlayabileceği bir web sitesinin planlanıp tasarlanmasını ve yayına alınmasını kapsar.
-Web tasarım nedir?
-Web tasarım, bir web sitesinin görünümünü, sayfa yapısını, içerik akışını ve teknik altyapısını birlikte planlayıp hayata geçirme işidir. İyi bir site yalnızca güzel görünmez; ziyaretçinin aradığını hızlı bulmasını, işletmeye güven duymasını ve sizinle kolayca iletişime geçmesini sağlar.
-Kapsam: hangi tür web siteleri hazırlıyoruz?
-Kurumsal web sitesi: firmanızı, hizmetlerinizi ve iletişim bilgilerinizi anlatan çok sayfalı site.
-Tanıtım sitesi: tek bir ürün, hizmet veya kampanya için sade ve hızlı sayfalar.
-E-ticaret sitesi: ürün listeleme, sepet ve sipariş akışı olan online mağaza.
-Çok dilli site: Türkçe, İngilizce ve Arapça yayın; Arapçada sağdan sola doğru yerleşim.
-Sitenizi arama motorlarına hazır kuruyoruz
-Her sayfaya özgün başlık ve açıklama yazar, tek ana başlık (H1) düzenini korur, site haritası ve dil bağlantılarını (hreflang) hazırlar, işletme bilgilerini yapısal veriyle (JSON-LD) arama motorlarına tanıtırız. Görselleri hafif biçimde yayınlar, siteyi mobil cihazlarda test ederiz. Sıralama garantisi vermeyiz; ölçülebilir teknik zemini kurar ve neyin değiştiğini açıkça raporlarız.
-Süreç: çalışma adımlarımız
-Tanışma: hedefinizi, müşterinizi ve mevcut dijital varlıklarınızı dinleriz.
-Planlama: sayfa yapısını ve kapsamı yazılı teklife döker, onayınızla planı kilitleriz.
-Tasarım ve geliştirme: markanıza uygun arayüzü hazırlar, içerikleri yerleştiririz.
-Test ve yayın: mobil/masaüstü kontrolü yapar, siteyi yayına alırız.
-Bakım: içerik güncelleme ve iyileştirme için yanınızda kalırız.
-Gaziantep'teki işletmeler için
-Gaziantep'te üretim, ticaret veya hizmet alanında çalışıyorsanız, müşterileriniz sizi önce telefonda arar. «Gaziantep web tasarım» gibi yerel aramalarda anlaşılır olmak için hizmet sayfalarınızı, adres ve telefon bilgilerinizi tutarlı biçimde yazarız; WhatsApp ile tek dokunuşla ulaşılabilir bir site kurarız.
-Teslimatlar
-Onayladığınız sayfa yapısına göre hazırlanmış, yayında çalışan web sitesi
-Telefon, tablet ve masaüstü için uyarlanmış sayfa düzenleri
-Sayfa başına başlık, açıklama, site haritası ve yapısal veri
-Yönlendirme ve alan adı ayarlarının yazılı özeti
-İçeriği nasıl güncelleyeceğinizi anlatan kısa kullanım notu
-Başlarken sizden beklediklerimiz
-Logo, renk ve varsa marka kuralları
-Hizmet ya da ürün listeniz ve kısa açıklamaları
-Kullanabileceğimiz fotoğraflar
-Alan adı bilgisi (yoksa seçimde yardımcı oluruz)
-Hazır temayla başlamak isterseniz
-Kendi tema sistemimiz Webyapar'da hazır web sitesi temalarını ve sektör örneklerini canlı inceleyebilirsiniz. Seçtiğiniz temayı logo, renk ve metninize göre uyarlarız; ayrıntı temalar sayfasında. Yayındaki kendi sitelerimiz için referanslar sayfasına bakın.
-Web sitesi fiyatını ne belirler?
-İki sitenin fiyatı görünüşten çok kapsamdan ayrılır. Teklifi şu kalemlere göre yazarız; siz de aldığınız teklifleri bu listeyle karşılaştırabilirsiniz.
-Sayfa ve içerik: kaç sayfa var, metinleri kim yazıyor, fotoğraf hazır mı?
-Dil sayısı: her dil ayrı metin, ayrı kontrol ve Arapçada ayrı yerleşim demektir.
-Tasarım yolu: hazır temayı uyarlamak, sıfırdan özel tasarımdan daha kısa sürer.
-İşlev: sepet, üyelik, randevu, ödeme ya da muhasebe bağlantısı geliştirme ister.
-Taşıma: eski sitedeki içerik ve adreslerin korunması, yönlendirmelerin yazılması.
-Yıllık giderler: alan adı, barındırma ve bakım ayrı satırda yazılmalı.
-Web tasarım firması seçerken ne sorulmalı?
-Alan adı ve barındırma kimin adına kayıtlı olacak?
-İçeriği kendim güncelleyebilir miyim, gösterir misiniz?
-Site telefonda kaç saniyede açılıyor, yayındaki bir örnekte ölçebilir miyiz?
-Bakım bittiğinde site çalışmaya devam eder mi?
-Yedek kimde, ne sıklıkla alınıyor?
-Reklam ve marka tarafını da aynı ekipten almak isterseniz Gaziantep reklam ajansı sayfasına, hangi işle başlayacağınızdan emin değilseniz dijital ajans rehberine bakın.
-İlgili hizmetler
-SEO hizmeti · Pazaryeri entegrasyonu · Özel yazılım
-Projenizi konuşalım
-Ne istediğinizi kısaca yazmanız yeterli: iletişim sayfamızdan , WhatsApp veya telefonla 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden bize ulaşabilirsiniz. Size yazılı ve anlaşılır bir yol haritasıyla dönüş yaparız.
+Ajans Mobil, Gaziantep web tasarım alanında çalışan, Gaziantep merkezli bir dijital ajanstır. İşletmenizi, ürünlerinizi ve hizmetlerinizi anlatan; telefonda hızlı açılan, arama motorlarının kolayca anlayabildiği ve ziyaretçiyi size yazmaya yönlendiren web siteleri hazırlıyoruz. Aynı ekip mobil uygulama, özel yazılım, reklam ve sosyal medya işlerini de yürüttüğü için siteniz tek başına kalmaz; reklamın, sosyal medya hesabının ve WhatsApp hattının buluştuğu merkez olur.
+Bu sayfada Gaziantep'teki işletmeler için hangi tür siteleri hazırladığımızı, bir web sitesi projesinin hangi adımlarla ilerlediğini, teslimde nelerin elinize geçtiğini ve en sık sorulan soruların yanıtlarını bulacaksınız.
+Web tasarım nedir, iyi bir site neyi değiştirir?
+Web tasarım; bir sitenin görünümünü, sayfa yapısını, içerik akışını ve teknik altyapısını birlikte planlayıp yayına alma işidir. İyi bir site yalnızca güzel görünmez. Ziyaretçi aradığını üç saniye içinde bulur, işletmenin gerçek ve güvenilir olduğunu anlar ve tek dokunuşla arar, yazar ya da teklif ister. Kötü bir site ise reklama harcanan bütçeyi boşa çıkarır: tıklayan kişi yavaş açılan, telefonda kayan ya da iletişim bilgisi bulunmayan bir sayfayla karşılaşınca geri döner.
+Gaziantep'te üretim, ticaret ve hizmet sektörlerinde çalışan firmaların büyük kısmı müşterisine artık önce internette görünür. Bir toptancı, bir makine üreticisi ya da bir klinik için sitenin ilk işi, "bu firma var mı, ne yapıyor, nasıl ulaşırım" sorularını beklemeden yanıtlamaktır.
+Hangi tür web sitelerini hazırlıyoruz?
+Kurumsal web sitesi: Firmanızı, hizmetlerinizi, referanslarınızı ve iletişim bilgilerinizi anlatan çok sayfalı site. Ayrıntılı kapsam için Gaziantep kurumsal web sitesi sayfamıza bakabilirsiniz.
+Tanıtım sitesi: Tek bir ürün, hizmet ya da kampanya için sade ve hızlı açılış sayfaları. Reklam yayınından önce en çok ihtiyaç duyulan sayfa türüdür.
+E-ticaret sitesi: Ürün listeleme, sepet, ödeme ve sipariş takibi olan online mağaza. Pazaryeri entegrasyonu dahil ayrıntılar Gaziantep e-ticaret sitesi sayfasında.
+Çok dilli site: Türkçe, İngilizce ve Arapça yayın. Arapçada sağdan sola yerleşim, her dil için ayrı adres ve dil bağlantıları kurulur. Orta Doğu ve Avrupa'ya ihracat yapan Gaziantep firmaları için doğrudan satış aracıdır.
+Siteyi arama motorlarına hazır kuruyoruz
+Her sayfaya özgün başlık ve açıklama yazar, sayfada tek ana başlık düzenini korur, site haritasını ve dil bağlantılarını (hreflang) hazırlar, işletme bilgilerinizi yapısal veriyle (JSON-LD) arama motorlarına tanıtırız. Görselleri hafif biçimde yayınlar, gereksiz kodları sayfaya yüklemez ve siteyi mobil cihazlarda test ederiz. Sıralama garantisi vermeyiz; ölçülebilir teknik zemini kurar, neyin değiştiğini açıkça raporlarız. Yayından sonra düzenli içerik ve yerel arama çalışması isterseniz Gaziantep SEO hizmetimizle devam edebiliriz.
+Çalışma adımlarımız
+Tanışma: Hedefinizi, müşterinizi ve mevcut dijital varlıklarınızı (eski site, sosyal medya, katalog) dinleriz. İlk görüşme WhatsApp'tan ya da yüz yüze yapılabilir.
+Planlama: Sayfa yapısını, dil sayısını ve kapsamı yazılı teklife dökeriz. Onayınızla plan kilitlenir; sonradan çıkan istekler ayrı yazılır, sürprizle karşılaşmazsınız.
+Tasarım: Logo, renk ve yazı tipinize uygun arayüzü hazırlarız. Marka kimliğiniz henüz yoksa Gaziantep logo tasarım çalışmasıyla başlamanızı öneririz.
+Geliştirme ve içerik: Metinler ve görseller yerleştirilir, formlar ve WhatsApp bağlantısı kurulur, yönetim paneli hazırlanır.
+Test ve yayın: Telefon, tablet ve masaüstünde kontrol, hız ölçümü ve bağlantı denetimi yapılır; site yayına alınır ve arama motorlarına bildirilir.
+Bakım: İçerik güncelleme, güvenlik ve iyileştirme için yanınızda kalırız.
+Teslimde elinize geçenler
+Telefon, tablet ve masaüstüne uyumlu, yayında çalışan web sitesi
+Firmanız adına kayıtlı alan adı ve kurulmuş barındırma
+Basit güncellemeleri yapabileceğiniz yönetim paneli
+Site haritası, yapısal veri ve arama motoru kaydı
+İletişim formu, telefon ve WhatsApp bağlantıları
+Yayın sonrası bakım planı
+Gaziantep'teki işletmeler için neden yerel bir ajans?
+Gaziantep'in iş dünyası kendine özgüdür: organize sanayi bölgelerindeki üreticiler, Şahinbey ve Şehitkamil'deki mağazalar, gıda ve tekstil ihracatçıları, sağlık ve eğitim kurumları farklı müşterilere, farklı dillerde ulaşmak zorundadır. Yerel bir ajansla çalışmak; yüz yüze görüşebilmek, aynı saat diliminde hızlı yanıt almak ve bölgenin müşteri alışkanlıklarını bilen bir ekiple ilerlemek demektir. Nizip, İslahiye, Oğuzeli ve diğer ilçelerdeki işletmelerle de uzaktan, aynı düzenle çalışıyoruz.
+Web sitesi tek başına yetmez: diğer hizmetlerle birlikte
+Siteniz yayına girdikten sonra ziyaretçi getirmek ayrı bir iştir. Reklam, sosyal medya ve arama görünürlüğünü aynı ekipten almak isterseniz Gaziantep reklam ajansı sayfamızı inceleyin. Sitenizin bir de telefona indirilen sürümü gerekiyorsa Gaziantep mobil uygulama hizmetimiz sitenizle aynı panelden beslenen uygulamalar geliştirir. Tüm hizmetlerimizi Dijital Hizmetlerimiz sayfasında, ajansımızı ise anasayfada görebilirsiniz.
+Projenizi konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede ihtiyacınızı dinler, size uygun site türünü ve yol haritasını birlikte belirleriz.
+Fiyat kartı
+Kurumsal web sitesi: 25.000 TL'den başlayan
+Alan adı + barındırma: yıllık 120 USD
+Diğer kalemler yazılı teklifte ayrı ayrı gösterilir.
+Daha fazla soru
+Gaziantep'te web sitesi kaç günde hazır olur?
+Süre sayfa sayısına, dil sayısına ve içeriklerin hazır olup olmamasına bağlıdır. Kapsam yazılı teklifte netleşir ve takvim de o teklifte birlikte belirlenir; metin ve görseller zamanında geldiğinde takvim kaymaz.
+Web sitesi fiyatı neye göre değişir?
+Sayfa sayısı, dil sayısı, e-ticaret ya da üyelik gibi özel bölümler ve içerik üretiminin kimde olduğu fiyatı belirler. Kurumsal site ile alan adı ve barındırma ücretleri sayfadaki fiyat kartında yazılıdır; diğer kalemler teklifte ayrı ayrı gösterilir.
+Sitem telefonda düzgün görünecek mi?
+Evet. Siteler önce telefona göre tasarlanır, sonra tablet ve masaüstüne genişletilir. Yayından önce farklı ekran boyutlarında kontrol edilir.
+Sitemi Google'da üst sıraya çıkarıyor musunuz?
+Sıralama garantisi vermeyiz; kimse dürüstçe veremez. Sayfa başlıkları, açıklamalar, site haritası, yapısal veri ve hız gibi teknik zemini baştan doğru kurarız. Düzenli SEO çalışması isterseniz Gaziantep SEO hizmetimizle devam ederiz.
+Türkçe dışında İngilizce ve Arapça site yapıyor musunuz?
+Evet. Türkçe, İngilizce ve Arapça yayın yapıyoruz; Arapçada sayfa sağdan sola doğru yerleşir ve her dilin ayrı adresi ile hreflang bağlantısı olur. İhracat yapan Gaziantep firmaları için bu önemli bir avantajdır.
+Site yayına girdikten sonra içeriği kendim güncelleyebilir miyim?
+Basit metin ve görsel değişikliklerini yönetim panelinden yapabilirsiniz. Dilerseniz güncellemeleri bakım kapsamında biz yaparız; WhatsApp'tan yazmanız yeterlidir.
+Alan adı ve barındırma kimin adına olur?
+Alan adı firmanızın adına kaydedilir. Barındırma ve yıllık yenileme takibini biz yaparız; ücreti fiyat kartında yazılıdır.
 Sitenize hazır bir temayla başlayın
 Kendi tema sistemimiz Webyapar’daki canlı örnekler; sektörünüzü seçin.
 Hazır web sitesi temaları
@@ -489,115 +488,110 @@ WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
-## Reklam Ajansı
-https://ajansmobil.com/tr/reklam-ajansi/
+## Gaziantep Reklam Ajansı
+https://ajansmobil.com/tr/gaziantep-reklam-ajansi/
 
-Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, fotoğraf ve dijital reklam tek ekipten.
+Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, açık hava ve dijital reklam tek ekipten.
 
 Gaziantep Reklam Ajansı
-Markanızın sözü, görseli ve yayını aynı masada
-Ajans Mobil, Gaziantep'te markaların reklam dilini kuran, reklam metnini ve görselini hazırlayan, bunları sosyal medya ve dijital kanallarda yayına taşıyan bir reklam ajansıdır. Aynı ekip web sitesi ve yazılım da geliştirdiği için reklamı gören kişinin geldiği sayfa, formu ve WhatsApp düğmesi de planın içindedir.
+Ajans Mobil, Gaziantep reklam ajansı olarak markaların reklam dilini kuran, reklam metnini ve görselini hazırlayan, bunları sosyal medya, dijital kanallar ve açık hava alanlarında yayına taşıyan bir ekiptir. Aynı ekip web sitesi ve yazılım da geliştirdiği için reklamı gören kişinin geldiği sayfa, form ve WhatsApp düğmesi de planın içindedir. Böylece reklam bir yerde, satış başka bir yerde kopmaz.
+Bu sayfada bir reklam ajansının gerçekte ne iş yaptığını, hangi işleri üstlendiğimizi, bir kampanyanın hangi adımlarla ilerlediğini ve Gaziantep'teki işletmelerin en çok sorduğu soruların yanıtlarını bulacaksınız.
 Reklam ajansı ne yapar?
-Reklam ajansı, satmak istediğiniz ürünün kime, hangi cümleyle ve hangi kanalda anlatılacağına karar verir; sonra o cümleyi görsele, videoya, gönderiye ve sayfaya dönüştürür. İş yalnız afiş çizmek değildir. Önce tek bir hedef seçilir: telefon mu çalsın, teklif formu mu dolsun, mağazaya mı gelinsin? Metin, görsel ve bütçe o hedefe göre şekillenir.
-Kapsam: hangi işleri üstleniyoruz?
-Marka dili ve görsel düzen: logo kullanımı, renk, yazı tipi ve hitap biçimi. Her gönderinin aynı markadan çıktığı anlaşılır.
-Reklam metni ve kreatif: kampanya fikri, başlık, açıklama, görsel ve kısa video tasarımı.
-Sosyal medya: aylık içerik planı, gönderi ve hikâye üretimi, hesap yönetimi. Ayrıntısı sosyal medya yönetimi sayfasında.
-Dijital reklam: Google Ads ve Instagram/Facebook reklamlarının kurulumu, izlenmesi ve raporu. Ayrıntısı dijital reklam yönetimi sayfasında.
-Fotoğraf: ürün, mekân ve ekip için tanıtım çekimi .
-Reklamın indiği sayfa: kampanyaya özel açılış sayfası ya da kurumsal web sitesi .
-Reklam ajansı mı, reklam yönetimi mi?
-İkisi sık karışır. Reklam yönetimi, açılmış bir reklam hesabının kurulumu, bütçe takibi ve raporudur. Reklam ajansı işi daha erken başlar: ne söyleneceği, hangi görselin kullanılacağı ve markanın nasıl görüneceği burada belirlenir. Elinizde hazır marka dili ve görsel varsa yalnız reklam yönetimi yeterli olabilir; yoksa reklam bütçesi harcamadan önce bu hazırlığı öneririz.
-Süreç: işe nasıl başlıyoruz?
-Kısa görüşme: ürününüzü, müşterinizi ve bugüne kadar denediklerinizi dinleriz.
-Yazılı özet: hedef, kitle, ana mesaj ve kanallar tek sayfada toplanır; onayınız olmadan üretime geçilmez.
-İlk kreatifler: metin ve görsel taslakları gönderilir, düzeltmeler birlikte yapılır.
-Yayın: sayfalar, hesaplar ve gönderiler hazırlanır. Ücretli reklam yalnız sizin onayladığınız bütçeyle ve sizin hesabınızda açılır.
-Ölçüm: gelen arama, mesaj ve form izlenir; işe yaramayan içerik değiştirilir.
-Teslimatlar
-Hedef, kitle ve ana mesajı içeren yazılı özet
-Kanal boyutlarına uyarlanmış görseller ve açık dosyaların kapsamda belirtilen biçimi
-Reklam metinleri: başlık, açıklama ve çağrı cümleleri
-Aylık içerik takvimi (sosyal medya kapsamdaysa)
-Ne yayınlandı, ne ölçüldü, sırada ne var: düzenli rapor
-Gaziantep'teki işletmeler için ne değişir?
-Gaziantep'te aynı firma hem şehir içindeki müşteriye hem yurt dışındaki alıcıya satış yapabilir. Bu iki kitleye aynı cümleyle ulaşılmaz. İç pazara Türkçe ve WhatsApp odaklı, ihracat için İngilizce ve Arapça ürün anlatımı odaklı ayrı metinler hazırlarız. Arapça işlerde sağdan sola yerleşim tasarımın başından hesaba katılır; metin sonradan yapıştırılmaz.
-Reklam ajansı seçerken sorulacak beş soru
-Reklam hesabı ve sosyal medya hesapları kimin adına açılıyor, ayrılırsanız size kalıyor mu?
-Reklam bütçesi ile ajans ücreti ayrı kalemler olarak mı yazılıyor?
-Görsellerin kullanım hakkı ve açık dosyaları teslim ediliyor mu?
-Rapor neyi gösteriyor: yalnız beğeniyi mi, gelen arama ve mesajı da mı?
-Reklamın gideceği sayfayı kim hazırlıyor, kim hızlı tutuyor?
-Bu soruların yanıtını teklif aşamasında yazılı isteyin; bizden de isteyin. Yayındaki işlerimizi referanslar sayfasında görebilirsiniz.
-Başlarken sizden beklediklerimiz
-Logo ve varsa marka kuralları
-Öne çıkarmak istediğiniz ürün ya da hizmet
-Kullanılabilir fotoğraflar
-Müşterinizin en çok sorduğu üç soru
-İlgili hizmetler
-Dijital reklam yönetimi · Sosyal medya yönetimi · Fotoğraf çekimi · Web tasarım · SEO · Gaziantep dijital ajans
-Projenizi konuşalım
-İletişim sayfamızdan , WhatsApp veya telefonla 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden yazın; kapsamı yazılı olarak gönderelim.
+Reklam ajansı, satmak istediğiniz ürünün kime, hangi cümleyle ve hangi kanalda anlatılacağına karar verir; sonra o cümleyi görsele, videoya, gönderiye, afişe ve sayfaya dönüştürür. İş yalnızca afiş çizmek değildir. Önce tek bir hedef seçilir: telefon mu çalsın, teklif formu mu dolsun, mağazaya mı gelinsin? Metin, görsel, kanal ve bütçe o hedefe göre şekillenir.
+Gaziantep'te reklam veren firmaların en sık yaşadığı sorun, her kanalda farklı bir markaymış gibi görünmektir: Instagram'daki görsel bir dil konuşur, tabeladaki başka, web sitesi bambaşka. Ajansın ilk işi bu dağınıklığı toplamak ve her yerde aynı markanın konuştuğu bir düzen kurmaktır.
+Hangi işleri üstleniyoruz?
+Marka dili ve görsel düzen: Logo kullanımı, renkler, yazı tipleri ve hitap biçimi. Kimliğiniz yoksa ya da eskidiyse Gaziantep logo tasarım çalışmasıyla başlarız.
+Reklam metni ve kreatif: Kampanya fikri, başlık, açıklama, görsel ve kısa video tasarımı. Her kreatif tek bir hedefe hizmet eder.
+Sosyal medya: Aylık içerik planı, gönderi ve hikâye üretimi, hesap yönetimi ve yorumların takibi. Ayrıntılar Gaziantep sosyal medya ajansı sayfasında.
+Açık hava reklamı: Billboard, raket, araç giydirme, mağaza cephesi ve fuar standı için tasarım ve yerleşim planı. Ayrıntılar Gaziantep açık hava reklam sayfasında.
+Dijital reklam: Google ve Instagram/Facebook reklamlarının kurulumu, izlenmesi ve raporu. Hazır kreatifleriniz varsa yalnız dijital reklam yönetimi hizmetimizi de alabilirsiniz.
+Reklamın indiği sayfa: Kampanyaya özel açılış sayfası ya da kurumsal site. Bu iş için Gaziantep web tasarım ekibimiz devreye girer.
+Bir kampanya nasıl ilerler?
+Kısa görüşme: Ürününüzü, müşterinizi ve bugüne kadar denediklerinizi dinleriz. Neyin işe yaradığını, neyin yaramadığını bilmek ilk kampanyada zaman kazandırır.
+Yazılı özet: Hedef, kitle, ana mesaj ve kanallar tek sayfada toplanır. Onayınız olmadan üretime geçilmez.
+İlk kreatifler: Metin ve görsel taslakları hazırlanır; iki ya da üç farklı yaklaşım sunulur, seçtiğiniz yön üzerinde ilerlenir.
+Yayın: Seçilen kanallarda yayın başlar; dijital reklamda bütçe günlük olarak izlenir, açık havada yerleşim ve üretim takip edilir.
+Ölçüm ve rapor: Hedefe ulaşan kişi sayısı ve maliyeti raporlanır. Çalışmayan kreatif durdurulur, çalışan büyütülür.
+Ölçmediğimiz reklamı önermeyiz
+Beğeni ve görüntülenme sayıları güzel görünür ama tek başına satış getirmez. Bu yüzden her kampanyada arama, WhatsApp mesajı, form ya da mağaza ziyareti gibi somut bir ölçü seçer, raporu bu ölçüye göre hazırlarız. Sıralama ya da satış garantisi vermeyiz; neyin ne kadar işe yaradığını açıkça gösteririz. Reklamın ardından arama motorlarında da kalıcı görünmek istiyorsanız Gaziantep SEO çalışması reklam bütçesine olan bağımlılığı zamanla azaltır.
+Gaziantep pazarını tanıyan bir ekip
+Gaziantep; gıda, tekstil, halı, ambalaj ve makine üretiminden perakende ve sağlık hizmetlerine kadar çok farklı sektörlerin yan yana yaşadığı bir şehir. Bir baklava üreticisinin müşterisiyle bir makine ihracatçısının müşterisi aynı dilden anlamaz. Şehrin müşteri alışkanlıklarını, yerel kampanya dönemlerini ve ihracatta Arapça içeriğin önemini bilerek çalışıyoruz. Şahinbey ve Şehitkamil'deki işletmelerle yüz yüze, Nizip, İslahiye ve diğer ilçelerle uzaktan aynı düzende ilerliyoruz.
+Neden tek ekip?
+Reklam, sosyal medya, web sitesi ve yazılımı ayrı firmalardan almak; her sorunda kimin sorumlu olduğunu aramak demektir. Ajans Mobil'de reklam kreatifi hazırlayan ekip, reklamın indiği sayfayı da kurar ve sonucu da raporlar. Tüm hizmetlerimizi Dijital Hizmetlerimiz sayfasında, ajansımızı anasayfada inceleyebilirsiniz.
+Kampanyanızı konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede hedefinizi netleştirir, size uygun kanalları birlikte seçeriz.
 Sık sorulan sorular
-Reklam vermeden de sizinle çalışabilir miyiz?
-Evet. Marka dili, görsel üretimi, sosyal medya ve web sitesi ücretli reklam olmadan da yürütülür. Ücretli reklam ayrı bir karardır ve bütçesini siz belirlersiniz.
-Reklam hesapları kimin adına açılıyor?
-Hesaplar sizin adınıza açılır ya da mevcut hesabınıza yetki verilir. İş bittiğinde hesap ve geçmişi sizde kalır.
-Sonuç garantisi veriyor musunuz?
-Hayır. Sıralama, satış ya da takipçi sayısı garantisi vermeyiz; neyin yayınlandığını ve neyin ölçüldüğünü düzenli olarak raporlarız.
-Yalnız tasarım hizmeti alabilir miyim?
-Evet. Tek bir kampanyanın görselleri ya da sosyal medya şablonları gibi sınırlı kapsamlı işler de alırız.
+Reklam ajansı ile reklam yönetimi arasındaki fark nedir?
+Reklam yönetimi, açılmış bir reklam hesabının kurulumu, bütçe takibi ve raporudur. Reklam ajansı işi daha erken başlar; ne söyleneceği, hangi görselin kullanılacağı ve markanın nasıl görüneceği burada belirlenir. Marka diliniz ve görselleriniz hazırsa yalnız dijital reklam yönetimi yeterli olabilir.
+Gaziantep'te reklam ajansıyla çalışmak için ne kadar bütçe gerekir?
+Ajans hizmet bedeli ile reklam platformlarına ödenen yayın bütçesi ayrı kalemlerdir. Önce hedefinizi ve kanalları belirler, kapsamı yazılı teklife dökeriz; yayın bütçesini siz belirlersiniz ve doğrudan platforma ödenir.
+Sonuçları nasıl ölçüyorsunuz?
+Her kampanyanın başında tek bir hedef seçeriz: arama, WhatsApp mesajı, form ya da mağaza ziyareti. Raporlarda bu hedefe kaç kişinin ulaştığını ve maliyetini gösteririz; beğeni sayısı tek başına başarı ölçüsü sayılmaz.
+Açık hava reklamı da yapıyor musunuz?
+Evet. Billboard, raket, araç giydirme ve mağaza cephesi gibi açık hava işlerinde tasarım ve yerleşim planlamasını yapıyoruz. Ayrıntılar Gaziantep açık hava reklam sayfamızda.
+Sadece sosyal medya hesabımı yönetmenizi isteyebilir miyim?
+Evet. Aylık içerik planı, gönderi ve hikâye üretimi ile hesap yönetimini ayrı bir hizmet olarak veriyoruz; Gaziantep sosyal medya ajansı sayfamızda kapsamı bulabilirsiniz.
+Logomuz yok ya da eskidi, reklamdan önce ne yapmalıyız?
+Reklam bütçesi harcamadan önce logo, renk ve yazı tipi düzenini oturtmanızı öneririz; tutarlı bir kimlik her reklamın daha kolay hatırlanmasını sağlar. Bu iş için logo tasarım hizmetimizle başlayabiliriz.
+Gaziantep dışındaki firmalarla çalışıyor musunuz?
+Evet. Gaziantep merkezliyiz; ilçelerdeki ve başka şehirlerdeki firmalarla görüntülü görüşme ve WhatsApp üzerinden aynı düzenle çalışıyoruz. Türkçe, İngilizce ve Arapça içerik hazırlayabiliyoruz.
 Projenizi birlikte planlayalım
 Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
 WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
-## Mobil Uygulama
-https://ajansmobil.com/tr/mobil-uygulama/
+## Gaziantep Mobil Uygulama
+https://ajansmobil.com/tr/gaziantep-mobil-uygulama/
 
-Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web/panel entegrasyonu, mağaza yayın desteği ve bakım.
+Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web ve panel entegrasyonu, mağaza yayını ve bakım.
 
 Gaziantep Mobil Uygulama Geliştirme
-Gaziantep Mobil Uygulama Geliştirme — iOS ve Android
-Ajans Mobil, Gaziantep'te iOS ve Android için mobil uygulama geliştiren bir dijital ajanstır. Tek kod tabanıyla iki platforma çıkabilen Flutter ile çalışarak geliştirme ve bakım sürecini sade tutuyoruz.
-Mobil uygulama nedir?
-Mobil uygulama, telefona veya tablete mağazadan indirilen ve cihazın özelliklerinden (bildirim, kamera, konum) yararlanabilen yazılımdır. Müşterilerinizle düzenli temas kurmak, sipariş veya randevu almak ya da ekibinizin sahada iş takibi yapması için kullanılır.
-Kapsam: hangi uygulamaları geliştiriyoruz?
-İşletme ve müşteri uygulamaları (katalog, sipariş, randevu, üyelik)
-Sahada çalışan ekipler için iş takip ve kayıt uygulamaları
-Web sitesi veya yönetim paneliyle birlikte çalışan uygulamalar
-Bildirim, kullanıcı girişi ve ödeme gibi gerekli özellikler
+Ajans Mobil, Gaziantep mobil uygulama geliştirme alanında iOS ve Android için uygulama üreten, Gaziantep merkezli bir dijital ajanstır. Tek kod tabanıyla iki platforma çıkabilen Flutter ile çalışıyor, geliştirme ve bakım sürecini sade tutuyoruz. Aynı ekip web sitesi, yönetim paneli ve özel yazılım da geliştirdiği için uygulamanız işletmenizin diğer sistemlerinden kopuk kalmaz.
+Bu sayfada hangi tür uygulamaları geliştirdiğimizi, neden Flutter kullandığımızı, bir uygulama projesinin adımlarını, teslimde elinize geçenleri ve Gaziantep'teki işletmelerin en sık sorduğu soruların yanıtlarını bulacaksınız.
+Mobil uygulama nedir, kimin işine yarar?
+Mobil uygulama, telefona ya da tablete mağazadan indirilen ve cihazın özelliklerinden (bildirim, kamera, konum, çevrimdışı çalışma) yararlanabilen yazılımdır. Müşterilerinizle düzenli temas kurmak, sipariş ya da randevu almak, sadakat programı yürütmek veya sahada çalışan ekibinizin işini kayıt altına almak için kullanılır.
+Her işletmenin uygulamaya ihtiyacı yoktur. Yalnız tanıtım ve iletişim amaçlıysanız mobil uyumlu bir Gaziantep web tasarım projesi çoğu zaman daha hızlı ve ekonomik bir başlangıçtır. Müşteriniz sizi haftada birkaç kez kullanıyorsa, bildirimle geri çağırmanız gerekiyorsa ya da ekibiniz sahada veri topluyorsa uygulama gerçek fark yaratır.
+Hangi uygulamaları geliştiriyoruz?
+İşletme ve müşteri uygulamaları: Katalog, sipariş, randevu, üyelik ve sadakat uygulamaları. Online satış yapıyorsanız Gaziantep e-ticaret sitesi ile aynı ürün ve stok verisini paylaşan uygulamalar kurarız.
+Saha ve iş takip uygulamaları: Servis, montaj, satış ve dağıtım ekipleri için iş emri, fotoğraflı kayıt, konum ve imza alma.
+Panel bağlantılı uygulamalar: Web sitesi, yönetim paneli ya da muhasebe yazılımıyla birlikte çalışan, verisini tek merkezden alan uygulamalar.
+Temel özellikler: Bildirim, kullanıcı girişi, ödeme, çok dil (Türkçe, İngilizce, Arapça) ve çevrimdışı kullanım gibi ihtiyaca göre seçilen özellikler.
+Hazır kalıplara sığmayan, işletmenize özel süreçleri yazılıma dökmek istiyorsanız Gaziantep yazılım firması sayfamızda özel yazılım yaklaşımımızı anlattık.
 Neden Flutter?
-Flutter ile aynı proje hem iOS hem Android için derlenir. Bu, iki ayrı uygulama yazmaya göre geliştirme ve güncelleme işini sadeleştirir; arayüz iki platformda tutarlı kalır. Uygulamanın web sitesi veya yönetim paneliyle birlikte çalışması gerekiyorsa bunu baştan planlarız.
-Süreç: çalışma adımlarımız
-İhtiyaç netleştirme: uygulamanın amacı, kullanıcıları ve temel özellikleri belirlenir.
-Ekran akışı ve tasarım: kullanıcı yolculuğu çizilir, arayüz hazırlanır.
-Geliştirme: kısa aşamalarla ilerler, her aşamada sizden geri bildirim alırız.
-Test: gerçek cihazlarda denenir, hatalar giderilir.
-Mağaza yayını ve bakım: yayın sürecinde destek veririz; sonrasında hata düzeltme, güncelleme ve yeni özellik geliştirme sürer.
-Teslimatlar
-Ekran akışı ve onaylı arayüz tasarımı
-iOS ve Android için derlenmiş uygulama
+Flutter ile aynı proje hem iOS hem Android için derlenir. İki ayrı uygulama yazmaya göre geliştirme ve güncelleme işi sadeleşir, hatalar bir yerde düzeltilir, yeni özellikler iki platforma aynı gün çıkar. Arayüz iki platformda tutarlı kalır; kullanıcılarınız hangi telefonu kullanırsa kullansın aynı deneyimi yaşar. Gerektiğinde aynı koddan web sürümü de üretilebilir.
+Çalışma adımlarımız
+İhtiyaç netleştirme: Uygulamanın çözeceği iş, kullanıcı grupları ve olmazsa olmaz özellikler belirlenir. İlk sürümde neyin olacağı, neyin sonraya kalacağı yazılı hale gelir.
+Ekran akışı ve tasarım: Kullanıcının uygulamada izleyeceği yol çizilir, arayüz markanıza uygun hazırlanır ve onayınıza sunulur.
+Geliştirme: Kısa aşamalarla ilerleriz; her aşamanın sonunda telefonunuza deneme sürümü gönderir, geri bildiriminizi alırız.
+Test: Farklı marka ve boyutta gerçek cihazlarda denenir, hatalar giderilir.
+Mağaza yayını: App Store ve Google Play için mağaza metinleri, ekran görüntüleri ve inceleme süreci yürütülür.
+Bakım: Hata düzeltme, işletim sistemi güncellemelerine uyum ve yeni özellik geliştirme sürer.
+Teslimde elinize geçenler
+Onaylı ekran akışı ve arayüz tasarımı
+iOS ve Android için derlenmiş, mağazada yayında uygulama
 Mağaza sayfası metinleri ve ekran görüntüleri
 Kaynak kod ve kurulum notları (kapsamda belirtildiği biçimde)
 Yayın sonrası bakım ve güncelleme planı
 Başlarken sizden beklediklerimiz
-Uygulamanın çözeceği iş ve kullanıcı grupları
-Logo ve marka renkleri
-Varsa web sitesi, panel ya da muhasebe bağlantı bilgileri
-Geliştirici hesapları için firma bilgileri (hesaplar sizin adınıza açılır)
-Gaziantep'teki işletmeler için
-Gaziantep'te saha ekibi, bayi ağı ya da perakende müşterisi olan işletmeler için sipariş, randevu ve iş takibi gibi akışları telefona taşırız. Görüşmeler telefon, WhatsApp veya e-posta üzerinden yürütülebilir.
-Uygulamadan önce cevaplanacak üç soru
-Kullanıcı uygulamayı ayda kaç kez açacak? Nadir kullanılacaksa mobil uyumlu site yeterli olabilir.
-Bildirim, kamera, konum ya da internetsiz çalışma gerekiyor mu?
-Veriyi kim girecek, kim yönetecek? Yönetim paneli çoğu zaman uygulamanın yarısıdır.
-Kararsızsanız uygulama mı, mobil uyumlu site mi yazısına ya da Gaziantep dijital ajans rehberine bakın.
-İlgili hizmetler
-Mobil uygulama SEO (ASO) · Özel yazılım · Web tasarım
-Projenizi konuşalım
-Ne istediğinizi kısaca yazmanız yeterli: iletişim sayfamızdan , WhatsApp veya telefonla 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden bize ulaşabilirsiniz. Size yazılı ve anlaşılır bir yol haritasıyla dönüş yaparız.
+Uygulamanın çözeceği işi ve kullanıcılarını anlatmanız, logo ve marka renkleriniz, varsa web sitesi, panel ya da muhasebe bağlantı bilgileri ve geliştirici hesapları için firma bilgileriniz yeterlidir. Geliştirici hesapları firmanız adına açılır; uygulama her zaman sizin hesabınızda kalır.
+Gaziantep'teki işletmeler için yerel geliştirme ekibi
+Gaziantep'te gıda, tekstil, makine ve perakende sektörlerindeki firmalar sahada ve bayi ağında hızla dijitalleşiyor. Yerel bir ekiple çalışmak; ihtiyaç toplantısını yüz yüze yapabilmek, deneme sürümlerini birlikte incelemek ve yayından sonra aynı ekibe ulaşabilmek demektir. Uygulamanızı duyurmak için reklam ve sosyal medya desteği gerekiyorsa Gaziantep reklam ajansı ekibimizle aynı çatı altında ilerleriz; mağaza görünürlüğü için mobil uygulama SEO (ASO) hizmetimiz de vardır. Tüm hizmetlerimiz Dijital Hizmetlerimiz sayfasında, ajansımız anasayfada .
+Uygulama fikrinizi konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede uygulamanın gerçekten gerekli olup olmadığını da dürüstçe birlikte değerlendiririz.
+Daha fazla soru
+Mobil uygulama hem iOS hem Android'de çalışır mı?
+Evet. Flutter ile tek kod tabanından iki platform için derleme yapıyoruz. Arayüz iki platformda tutarlı kalır; güncellemeler de aynı anda yayınlanır.
+Gaziantep'te bir mobil uygulama ne kadar sürede hazırlanır?
+Süre ekran sayısına, kullanıcı girişi, ödeme ya da bildirim gibi özelliklere ve panel bağlantısına göre değişir. İhtiyaç netleştirme aşamasından sonra yazılı teklifte aşama aşama takvim veririz.
+Uygulama fiyatı neye göre belirlenir?
+Ekran ve özellik sayısı, panel ve web sitesi entegrasyonu, mağaza yayın desteği ve bakım kapsamı fiyatı belirler. Kapsam yazılı teklifte kalem kalem gösterilir.
+App Store ve Google Play yayınını siz mi yapıyorsunuz?
+Yayın sürecinde destek veriyoruz: mağaza sayfası metinleri, ekran görüntüleri ve inceleme süreci. Geliştirici hesapları firmanız adına açılır; böylece uygulama sizin hesabınızda kalır.
+Uygulamam mevcut web sitemle ya da panelimle çalışabilir mi?
+Evet. Uygulamanın web sitesi, yönetim paneli ya da muhasebe yazılımıyla birlikte çalışmasını baştan planlarız; ürün, sipariş ve kullanıcı bilgileri tek yerden yönetilir.
+Yayından sonra bakım ve güncelleme yapıyor musunuz?
+Evet. Hata düzeltme, işletim sistemi güncellemelerine uyum ve yeni özellik geliştirme için bakım planı sunuyoruz.
+Mobil uygulama mı yoksa mobil uyumlu web sitesi mi gerekli?
+Müşterilerinizle düzenli temas, bildirim, üyelik ya da sahada iş takibi gerekiyorsa uygulama anlamlıdır. Yalnız tanıtım ve iletişim için mobil uyumlu bir web sitesi çoğu zaman yeterlidir; ilk görüşmede birlikte karar veririz.
 Sıkça Sorulan Sorular
 Merak ettiğiniz soruların kısa cevapları.
 Bize sorun
@@ -688,49 +682,53 @@ WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
-## Seo Hizmeti
-https://ajansmobil.com/tr/seo-hizmeti/
+## Gaziantep SEO
+https://ajansmobil.com/tr/gaziantep-seo/
 
-Gaziantep SEO hizmeti: teknik SEO denetimi, anahtar kelime ve içerik planı, yapısal veri, yerel SEO, yapay zekâ aramalarına hazırlık ve düzenli raporlama.
+Gaziantep SEO hizmeti: teknik denetim, anahtar kelime planı, yerel arama ve Google Haritalar, içerik ve aylık ölçüm raporu.
 
-Gaziantep SEO Ajansı ve SEO Hizmeti
-Gaziantep SEO Hizmeti — Arama Motorlarında Bulunabilirlik
-Ajans Mobil, Gaziantep'te web sitelerinin Google gibi arama motorlarında bulunabilirliğini artırmak için teknik ve içerik çalışması yapan bir dijital ajanstır. Sonuç garantisi vermeyiz; ölçülebilir iyileştirmeler yapar ve nelerin değiştiğini açıkça raporlarız.
-SEO nedir?
-SEO (arama motoru optimizasyonu), sitenizin ilgili aramalarda bulunabilmesi için yapılan teknik düzenleme ve içerik çalışmalarının tamamıdır. Amaç, doğru kişilerin doğru sayfaya ulaşmasıdır; yalnızca sıra değil, telefon ve WhatsApp ile gelen talep de ölçülür.
-Kapsam: neleri yapıyoruz?
-Teknik SEO denetimi: sayfa başlıkları, açıklamalar, başlık yapısı, site hızı, mobil uyum, site haritası ve iç bağlantılar.
-Anahtar kelime ve içerik planı: müşterilerinizin gerçekten aradığı ifadelerin ve rakiplerde bulunup sizde eksik kalan konuların çıkarılması.
-Yapısal veri: işletme, hizmet ve sık sorulan sorular için arama motorlarının ve yapay zekâ asistanlarının anlayacağı JSON-LD işaretlemesi.
-Yerel SEO: Gaziantep aramaları için tutarlı adres/telefon bilgisi ve Google işletme profili önerileri.
-Raporlama: Search Console verisiyle sıra ve görünürlük değişimlerinin düzenli takibi.
-Yapay zekâ aramalarına hazırlık (GEO)
-Kullanıcılar artık sorularını yapay zekâ asistanlarına da soruyor. Net varlık tanımı, soru-cevap blokları ve llms.txt dosyası gibi düzenlemelerle sitenizin bu cevaplarda anılma ihtimalini artırmaya çalışırız.
-Süreç: çalışma adımlarımız
-Ölçüm: mevcut sitenin, rakiplerin ve arama sıralamasının ölçülmesi.
-Öncelik listesi: etkisi yüksek, uygulaması kolay işlerin sıralanması.
-Uygulama: teknik düzeltmeler ve içerik üretimi.
-Takip: düzenli ölçüm; etkisi görülmeyen iş yeniden değerlendirilir.
-SEO sürekli bir iştir; düzenli bakım ve içerik üretimiyle birlikte anlam kazanır.
-Teslimatlar
-Başlangıç ölçümü: teknik durum, sayfa ve arama görünürlüğü
-Önceliklendirilmiş iş listesi
-Uygulanan değişikliklerin sayfa sayfa kaydı
-Yeni ya da güncellenmiş içerik metinleri
-Düzenli rapor: ne değişti, ne ölçüldü, sırada ne var
-Başlarken sizden beklediklerimiz
-Search Console ve site yönetimine erişim
-Öne çıkarmak istediğiniz hizmet ve bölgeler
-Müşterilerinizin telefonda en çok sorduğu sorular
-Daha önce yapılan SEO çalışmaları varsa bilgisi
-Gaziantep'teki işletmeler için
-Gaziantep'te hizmet veren bir işletme için «hizmet + Gaziantep» aramaları, ilçe adları ve yol tarifi soruları önemlidir. Hizmet sayfalarını, iletişim bilgilerini ve işletme profilini aynı ada, adrese ve telefona göre düzenleriz.
-İlk ayda neye bakılır?
-Önce Google'ın hangi sayfalarınızı dizine aldığına, hangi aramalarda göründüğünüze ve bu aramaların doğru sayfaya gidip gitmediğine bakarız. Aynı arama için birden çok sayfa yarışıyorsa konular ayrılır. Yeni yazı üretmek çoğu zaman üçüncü adımdır. Marka adının dış kaynaklarda tutarlı geçmesi de görünürlüğü etkiler; bu taraf reklam ajansı çalışmasıyla birlikte yürür. Nereden başlanacağı belirsizse Gaziantep dijital ajans rehberi durum durum ilk adımı gösterir.
-İlgili hizmetler
-Web tasarım · Mobil uygulama SEO (ASO) · Pazaryeri entegrasyonu
-Projenizi konuşalım
-Ne istediğinizi kısaca yazmanız yeterli: iletişim sayfamızdan , WhatsApp veya telefonla 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden bize ulaşabilirsiniz. Size yazılı ve anlaşılır bir yol haritasıyla dönüş yaparız.
+Gaziantep SEO
+Ajans Mobil, Gaziantep SEO hizmetiyle işletmelerin Google aramalarında ve Google Haritalar'da bulunmasını sağlayan, gelen ziyaretçiyi de aramaya, WhatsApp mesajına ya da teklif formuna dönüştürmeyi hedefleyen bir ekiptir. Web sitesini de biz kurduğumuz için teknik düzeltmeleri başka bir firmaya iş yazmadan, doğrudan kodun içinde yaparız. Sonuçları her ay aynı ölçülerle raporlar, neyin işe yarayıp neyin yaramadığını açıkça gösteririz.
+Bu sayfada SEO'nun gerçekte ne olduğunu, Gaziantep'teki bir işletme için hangi adımlarla ilerlediğini, yerel aramada görünmenin neden ayrı bir iş olduğunu ve en çok sorulan soruların yanıtlarını bulacaksınız.
+SEO nedir, neden reklamdan farklıdır?
+SEO (arama motoru optimizasyonu), sitenizin arama sonuçlarında reklam ödemeden görünmesi için yapılan teknik, içerik ve itibar çalışmalarının bütünüdür. Reklam, bütçe bittiği anda durur; SEO ile kazanılan görünürlük ise birikir. Doğru kurulmuş bir hizmet sayfası, aylar sonra da her gün yeni bir müşteri adayını size getirmeye devam eder.
+Bu birikimin bir bedeli vardır: SEO sabır ister. Teknik düzeltmelerin etkisi birkaç haftada görülür, rekabetli sözcüklerde kalıcı yükseliş ise aylar sürer. Bu yüzden kısa vadede talep isteyen işletmelere SEO'yu reklamla birlikte planlamayı öneririz; reklam ilk ayları taşır, SEO zamanla reklama bağımlılığı azaltır.
+Gaziantep'te arama nasıl yapılıyor?
+Gaziantep'te bir hizmet arayan kişi çoğu zaman şehrin adını ya da «yakınımdaki» ifadesini aramaya ekler: «Gaziantep web tasarım», «Şehitkamil diş kliniği», «yakınımdaki matbaa» gibi. Google bu aramalarda önce harita sonuçlarını, ardından yerel işletmelerin sitelerini gösterir. Yani Gaziantep'te görünmek için iki şey birlikte gerekir: konuyu iyi anlatan bir sayfa ve güvenilir bir Google İşletme Profili.
+Şehrin ihracat ağırlıklı yapısı da işin bir parçasıdır. Gıda, tekstil, halı, ambalaj ve makine üreten pek çok firmanın müşterisi yurt dışında, özellikle Arapça konuşulan pazarlardadır. Bu firmalar için yalnız Türkçe arama yeterli değildir; İngilizce ve Arapça sayfaların da kendi dillerinde aranabilir olması gerekir.
+Gaziantep SEO çalışması hangi adımlarla ilerler?
+Teknik denetim: Sitenin taranabilirliği, dizine eklenen ve eklenmeyen sayfalar, yönlendirme hataları, kırık bağlantılar, sayfa hızı ve mobil uyum ölçülür. Bulgular önem sırasına göre listelenir.
+Anahtar kelime planı: Müşterilerinizin gerçekten kullandığı aramalar çıkarılır ve her aramaya tek bir hedef sayfa atanır. Aynı sözcük için iki sayfanın birbiriyle yarışması önlenir.
+Sayfa düzeni: Her hedef sayfanın başlığı, açıklaması, tek ana başlığı ve alt başlıkları sözcüğe göre yeniden yazılır. Sıkça sorulan sorular ve yapılandırılmış veri (Service, FAQPage, LocalBusiness) eklenir.
+Yerel görünürlük: Google İşletme Profili düzenlenir; adres, telefon ve çalışma saatlerinin sitede, profilde ve rehberlerde aynı yazılması sağlanır. Müşterilerden yorum isteme düzeni kurulur.
+İçerik: Müşterilerin sorduğu sorulara yanıt veren rehber yazıları ve hizmet sayfaları hazırlanır. Yapay doldurma metin yazılmaz; her içerik bir aramaya yanıt verir.
+Ölçüm ve rapor: Google Search Console ve analiz araçlarıyla hedef sözcüklerdeki konum, gösterim ve tıklama her ay raporlanır. Çalışmayan sayfa yeniden ele alınır.
+Teknik SEO: görünmeyen ama en önemli kısım
+Pek çok sitenin sorunu içerik değil, altyapıdır: Google'ın sayfaları tarayamaması, aynı sayfanın birkaç adreste görünmesi, yavaş açılan görseller ya da yanlış dil etiketleri. Bu hatalar düzeltilmeden yazılan her içerik boşa gider. Biz önce bu temel katmanı sağlamlaştırırız: site haritası, kanonik adresler, dil etiketleri (hreflang), kalıcı yönlendirmeler, sıkıştırılmış görseller ve mobilde hızlı açılış.
+Web sitenizi baştan kurmak gerekiyorsa SEO'ya hazır altyapıyla Gaziantep web tasarım ekibimiz devreye girer. Kurumsal bir tanıtım sitesi arıyorsanız Gaziantep kurumsal web sitesi sayfamıza da göz atabilirsiniz.
+Yerel SEO ve Google İşletme Profili
+Gaziantep'te bir mağazanız, kliniğiniz ya da ofisiniz varsa müşterilerinizin önemli bir bölümü sizi Google Haritalar'dan bulur. Haritada üst sıralarda görünmek için işletme profilinin eksiksiz olması, doğru kategorinin seçilmesi, düzenli fotoğraf ve gönderi paylaşılması ve gerçek müşteri yorumlarının toplanması gerekir. Yorumlara kibar ve hızlı yanıt vermek de hem sıralamaya hem de yeni müşterinin güvenine katkı sağlar.
+Şahinbey, Şehitkamil ve Oğuzeli gibi merkez ilçelerde hizmet veren işletmeler için ilçe adını doğal biçimde içeren içerikler hazırlarız. Nizip, İslahiye, Nurdağı ve diğer ilçelerde hizmet veren firmalar için de bölgeye özel sayfalar planlanabilir.
+Sosyal medya ve reklamla birlikte çalışan SEO
+Arama motorları, markanızın başka yerlerde de konuşulmasını bir güven işareti olarak görür. Düzenli yönetilen sosyal medya hesapları, marka adınızla yapılan aramaları artırır ve SEO çalışmasını destekler. Bu iş için Gaziantep sosyal medya ajansı hizmetimizden yararlanabilirsiniz. Kampanya döneminde hızlı talep isterseniz Gaziantep reklam ajansı ekibimiz reklam tarafını üstlenir; reklamdan gelen ziyaretçinin indiği sayfa da SEO'ya uygun hazırlanır.
+Neyi söz veriyoruz, neyi vermiyoruz?
+İlk sıra garantisi vermeyiz, çünkü sıralamayı Google belirler ve bunu garanti eden her teklif gerçeği söylemiyordur. Söz verdiğimiz şey yapılacak işin kendisidir: hangi sayfaların düzeltileceği, hangi sözcüklerin izleneceği ve raporun hangi ölçülerle hazırlanacağı baştan yazılı olarak belirlenir. Her ay o ölçülerle nerede olduğunuzu görürsünüz.
+Tüm hizmetlerimizi Dijital Hizmetlerimiz sayfasında, ajansımızı anasayfada inceleyebilirsiniz. Sitenizin ön değerlendirmesi için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz; ilk görüşmede sitenizin bugün hangi aramalarda göründüğünü birlikte inceleriz.
+Daha fazla soru
+SEO çalışmasının sonucu ne zaman görülür?
+Teknik hataların düzeltilmesi birkaç hafta içinde tarama ve dizine eklemeye yansır. Rekabetli sözcüklerde kalıcı yükseliş genellikle birkaç ay sürer; süre sitenin geçmişine, sektördeki rekabete ve içeriğin düzenli eklenmesine bağlıdır. Her ay aynı ölçülerle ilerlemeyi raporlarız.
+İlk sıraya çıkmayı garanti ediyor musunuz?
+Hayır. Arama motorlarının sıralamasını kimse garanti edemez; garanti veren teklife şüpheyle bakmanızı öneririz. Biz yapılacak işi, ölçülecek sözcükleri ve raporun nasıl hazırlanacağını yazılı olarak taahhüt ederiz.
+Yerel SEO ile normal SEO arasındaki fark nedir?
+Yerel SEO, «Gaziantep» ya da «yakınımdaki» gibi konum içeren aramalarda ve Google Haritalar'da görünmeye odaklanır. Google İşletme Profili, adres ve telefon bilgisinin her yerde aynı olması, yorumlar ve ilçe bazlı içerik bu çalışmanın parçasıdır.
+Sitemizi siz yapmadınız, yine de SEO yapabilir misiniz?
+Evet. Önce mevcut sitenin teknik denetimini yaparız. Altyapı izin veriyorsa düzeltmeleri doğrudan uygularız; izin vermiyorsa hangi değişikliklerin gerektiğini yazılı olarak çıkarır, gerekiyorsa sitenin yenilenmesini ayrıca teklif ederiz.
+SEO için reklam bütçesi gerekir mi?
+Hayır. SEO, reklam platformlarına ödeme yapmadan organik aramada görünmeyi hedefler. Kısa vadede hızlı talep isteyen işletmelere reklamı SEO ile birlikte önerebiliriz ama ikisi ayrı kalemlerdir.
+Raporda neleri göreceğiz?
+Hedef sözcüklerdeki ortalama konum, gösterim ve tıklama sayıları, sitenin hız ve teknik sağlık ölçüleri, Google İşletme Profili'nden gelen arama ve yol tarifi istekleri ile o ay yapılan işlerin listesi.
+Arapça ve İngilizce aramalarda da çalışıyor musunuz?
+Evet. İhracat yapan Gaziantep firmaları için Türkçe, İngilizce ve Arapça sayfaları ayrı ayrı planlar, dil etiketlerini doğru kurarak her dilin kendi aramasında görünmesini hedefleriz.
 Sıkça Sorulan Sorular
 Merak ettiğiniz soruların kısa cevapları.
 Bize sorun
@@ -912,50 +910,58 @@ Kampanyaları yayından sonra izler, sonuçlara göre ayarlar ve performansı d�
 
 ---
 
-## Sosyal Medya Yönetimi
-https://ajansmobil.com/tr/sosyal-media/
+## Gaziantep Sosyal Medya Ajansı
+https://ajansmobil.com/tr/gaziantep-sosyal-medya-ajansi/
 
-Gaziantep sosyal medya yönetimi: içerik takvimi, gönderi ve hikâye tasarımı, hesap yönetimi ve aylık raporlama.
+Gaziantep sosyal medya ajansı: aylık içerik planı, gönderi, hikâye ve kısa video üretimi, hesap yönetimi ve aylık rapor.
 
-Gaziantep Sosyal Medya Yönetimi
-Sosyal Medya Yönetimi
-Markanızın Instagram, Facebook, LinkedIn ve TikTok gibi hesaplarında içerik planlama, tasarım ve yayın işlerini üstleniriz. Amaç, doğru kitleyle düzenli ve tutarlı bir iletişim kurmaktır.
-Aylık içerik takvimi hazırlar, gönderi ve hikâye tasarımlarını markanın görsel diliyle üretir, yorum ve mesajlarda size destek oluruz. Gerektiğinde fotoğraf çekimi ve reklam yönetimiyle birlikte ilerleriz.
-Sonuçları düzenli raporlar, hangi içeriğin işe yaradığını birlikte değerlendiririz.
-Kapsam
-İçerik takvimi ve strateji
-Gönderi, hikâye ve kısa video tasarımı
-Hesap yönetimi ve topluluk iletişimi
-Reklam ve fotoğraf çekimi ile birlikte çalışma
-Aylık performans raporu
-Projenizi anlatmak için iletişim sayfamızdan , telefon veya WhatsApp ile 0531 679 10 14 numarasından, ya da info@ajansmobil.com adresinden bize ulaşabilirsiniz.
-Sosyal medya yönetimi nedir?
-Sosyal medya yönetimi; markanızın hesaplarında düzenli içerik planlamak, gönderi ve hikâye görselleri hazırlamak, hesapları yönetmek ve sonuçları aylık raporlamaktır.
-Nasıl ilerliyoruz?
-Marka, hedef kitle ve platformlar belirlenir.
-Aylık içerik takvimi hazırlanır.
-Görseller ve metinler üretilip yayınlanır.
-Etkileşim izlenir ve aylık raporlanır.
-Sosyal medya, web sitenizle birlikte çalıştığında daha güçlüdür; ziyaretçiyi web sitenize ve iletişim sayfanıza yönlendiririz.
-Hangi hesap hangi iş için?
-Instagram: ürünü görünen, mağaza ve perakende ağırlıklı işletmeler.
-LinkedIn: toptan satış, ihracat ve kurumsal alıcıya çalışan üreticiler.
-TikTok ve kısa video: üretim aşaması, önce-sonra ve kullanım anlatımı.
-Facebook: yerel topluluk, etkinlik duyurusu ve mevcut müşteriyle temas.
-Her hesabı açmak zorunda değilsiniz. Düzenli yürütülen bir hesap, yarım bırakılmış dört hesaptan iyidir.
-Bir aylık içerik nasıl dağılır?
-Takvimi üç başlığa böleriz: ürün ya da hizmeti anlatan içerik, müşterinin sorusunu yanıtlayan içerik ve işin mutfağını gösteren içerik. Satış gönderisi her gün paylaşılmaz; önce merak edilen yanıtlanır. Bayram, fuar ve sezon gibi tarihler ay başında takvime girer, son gün aceleyle tasarım yapılmaz.
-Yorum ve mesajlar
-Fiyat, stok ve randevu soruları için ortak yanıt metni hazırlanır. Şikâyet niteliğindeki mesajlar yanıtlanmadan size iletilir. Takipçi satın alma ya da otomatik beğeni kullanmayız. Görsel dil baştan kurulacaksa reklam ajansı sayfasındaki marka adımıyla başlarız.
-İlgili hizmetler
-Dijital reklam yönetimi · Ürün ve tanıtım fotoğrafı · Web tasarım · Reklam ajansı
+Gaziantep Sosyal Medya Ajansı
+Ajans Mobil, Gaziantep sosyal medya ajansı olarak işletmelerin Instagram, Facebook ve diğer platformlardaki hesaplarını aylık bir plana bağlayan, gönderi, hikâye ve kısa video içeriklerini üreten ve hesap yönetimini üstlenen bir ekiptir. Amacımız beğeni toplamak değil; sosyal medyadan gelen ilginin aramaya, WhatsApp mesajına ya da mağaza ziyaretine dönüşmesidir. Web sitesi ve reklam işini de aynı ekip yürüttüğü için hesaptan gelen kişinin indiği sayfa da planın içindedir.
+Bu sayfada sosyal medya yönetiminin neleri kapsadığını, bir ayın nasıl planlandığını, Gaziantep'teki işletmelerin hangi hatalara düştüğünü ve en çok sorulan soruların yanıtlarını bulacaksınız.
+Sosyal medya ajansı ne yapar?
+Sosyal medya ajansı, markanızın hangi platformda, hangi dille ve hangi sıklıkta konuşacağına karar verir; sonra bu kararı gönderiye, hikâyeye, kısa videoya ve reklama dönüştürür. İş yalnızca güzel görsel hazırlamak değildir. Her ayın bir hedefi olur: yeni ürünü tanıtmak, randevu almak, mağazaya trafik çekmek ya da marka bilinirliğini artırmak. İçerik takvimi bu hedefe göre kurulur.
+Gaziantep'teki işletmelerin en sık yaşadığı sorun düzensizliktir: bir ay her gün paylaşım yapılır, sonraki iki ay hesap sessiz kalır. Ya da her gönderi farklı bir renk, yazı tipi ve dille hazırlanır, hesap bir markaya değil bir derlemeye benzer. Ajansın ilk işi bu dağınıklığı toplamak ve hesabın her ay aynı markanın sesiyle konuşmasını sağlamaktır.
+Sosyal medya yönetimi neleri kapsar?
+Hesap denetimi: Profil bilgisi, biyografi, bağlantı, öne çıkan hikâyeler ve geçmiş paylaşımların performansı incelenir. Hangi içeriğin işe yaradığı, hangisinin yaramadığı çıkarılır.
+Aylık içerik planı: Gönderi ve hikâye konuları, paylaşım günleri, kampanya ve özel gün içerikleri takvime yerleştirilir ve onayınıza sunulur.
+Tasarım ve metin: Gönderi görselleri, kaydırmalı gönderiler, hikâye tasarımları ve açıklama metinleri markanızın renk ve yazı düzenine göre hazırlanır.
+Kısa video: Reels ve kısa video içerikleri için kurgu, altyazı ve kapak tasarımı yapılır.
+Hesap yönetimi: Onaylanan içerikler planlanan saatlerde yayına alınır; yorumlar takip edilir, sık sorulan sorular için yanıt şablonları hazırlanır.
+Aylık rapor: Erişim, etkileşim, profil ziyareti, bağlantı tıklaması ve mesaj sayıları raporlanır; bir sonraki ayın planı bu verilere göre güncellenir.
+Logonuz yoksa ya da eskidiyse, sosyal medyaya başlamadan önce Gaziantep logo tasarım çalışmasıyla kimliğinizi oturtmanızı öneririz. Tutarlı bir kimlik, her gönderinin daha kolay tanınmasını sağlar.
+Bir ay nasıl ilerler?
+Ay başı planı: Hedef, öne çıkacak ürün ya da hizmet ve kampanyalar belirlenir. İçerik takvimi hazırlanır ve size gönderilir.
+Üretim: Onayladığınız takvime göre görseller, metinler ve kısa videolar hazırlanır. Taslaklar paylaşımdan önce onayınıza sunulur.
+Yayın ve takip: İçerikler planlanan saatlerde paylaşılır; yorumlar ve mesaj trafiği izlenir.
+Reklam desteği: İsterseniz öne çıkan içerikler Gaziantep'teki ya da hedeflediğiniz bölgedeki kitleye reklamla ulaştırılır. Reklam bütçesi ayrıdır ve doğrudan platforma ödenir.
+Ay sonu raporu: Sonuçlar raporlanır, iyi çalışan içerik türü büyütülür, çalışmayan bırakılır.
+Gaziantep'e göre içerik
+Gaziantep'te müşterinin dikkatini çeken içerik, başka bir şehirdekinden farklıdır. Yerel lezzet kültürü, bayram ve ramazan dönemleri, okul açılışı, düğün sezonu ve şehirdeki fuarlar içerik takviminde önceden yer alır. Baklava, kahve, giyim ya da sağlık sektöründeki bir işletmeyle makine ya da ambalaj üreten bir firmanın sosyal medyası da aynı dili konuşmaz; birinde sıcak ve günlük bir ton, diğerinde güven veren ve bilgilendiren bir ton gerekir.
+İhracat yapan firmalar için Türkçe içeriğin yanında İngilizce ve Arapça paylaşımlar da hazırlayabiliyoruz. Şahinbey ve Şehitkamil'deki işletmelerle yüz yüze, Nizip, İslahiye ve diğer ilçelerle uzaktan aynı düzende çalışıyoruz.
+Sosyal medya, reklam ve SEO birlikte
+Sosyal medya tek başına bir vitrin; vitrine bakan kişinin nereye gideceği de planlanmalıdır. Profilinizdeki bağlantı, hızlı açılan ve WhatsApp düğmesi olan bir sayfaya gitmelidir. Bu sayfayı Gaziantep web tasarım ekibimiz hazırlar. Daha geniş bir kampanya, açık hava ve dijital reklamla birlikte planlanacaksa Gaziantep reklam ajansı sayfamızda kapsamı bulabilirsiniz.
+Düzenli yönetilen bir hesap, markanızın adıyla yapılan aramaları da artırır. Bu aramalarda sitenizin ve Google İşletme Profilinizin üst sıralarda görünmesi için Gaziantep SEO çalışması sosyal medyayı tamamlar.
+Ölçmediğimiz başarıyı satmayız
+Takipçi sayısı ve beğeni güzel görünür ama tek başına satış getirmez. Takipçi satın almayız, sahte etkileşim kullanmayız. Her ay için somut bir ölçü seçer, raporu bu ölçüye göre hazırlarız: mesaj sayısı, profil ziyareti, bağlantı tıklaması ya da kampanya döneminde gelen sipariş. Neyin işe yaradığını açıkça gösterir, planı buna göre değiştiririz.
+Tüm hizmetlerimizi Dijital Hizmetlerimiz sayfasında, ajansımızı anasayfada inceleyebilirsiniz. Hesaplarınızı konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede mevcut hesabınızı birlikte inceler, size uygun aylık planın kapsamını çıkarırız.
 Sık sorulan sorular
-Hangi sosyal medya hesaplarını yönetiyorsunuz?
-Instagram, Facebook, LinkedIn ve TikTok gibi hesaplarda içerik planlama, tasarım ve yayın işlerini üstleniriz.
-İçerikler nasıl planlanıyor?
-Marka, hedef kitle ve platformlar belirlendikten sonra aylık içerik takvimi hazırlanır; gönderi ve hikâye görselleri markanın görsel diliyle üretilir.
-Sonuçları nasıl takip ediyorsunuz?
-Etkileşimi izler, sonuçları aylık raporlar ve hangi içeriğin işe yaradığını sizinle birlikte değerlendiririz.
+Sosyal medya yönetimi hangi platformları kapsar?
+Çoğu Gaziantep işletmesi için Instagram ve Facebook ana kanallardır; işinize göre TikTok, LinkedIn ve YouTube da plana eklenebilir. Her platformu açmak yerine müşterinizin gerçekten bulunduğu kanalları seçmeyi öneririz.
+Ayda kaç gönderi paylaşılır?
+Gönderi sayısı sektörünüze ve hedefinize göre aylık planda belirlenir. Sık ama özensiz paylaşım yerine, düzenli ve markanıza yakışan içeriği öneririz. Sayılar yazılı teklifte netleşir.
+İçerikleri onaylamadan paylaşıyor musunuz?
+Hayır. Aylık plan ve taslaklar paylaşımdan önce size gönderilir; onayınızdan sonra yayına alınır. Kampanya ve özel gün içeriklerini de takvimde önceden görürsünüz.
+Fotoğraf ve video çekimi de yapıyor musunuz?
+İçerik için gereken grafik tasarım, kısa video kurgusu ve metin üretimini biz yaparız. Ürün ya da mekân çekimi gerekiyorsa kapsam ve takvim teklif aşamasında ayrıca konuşulur.
+Reklam bütçesi sosyal medya ücretine dahil mi?
+Hayır. Ajans hizmet bedeli ile Instagram ve Facebook gibi platformlara ödenen reklam bütçesi ayrı kalemlerdir. Reklam bütçesini siz belirlersiniz ve doğrudan platforma ödenir.
+Takipçi satın alıyor musunuz?
+Hayır. Satın alınan takipçi etkileşim getirmez, hesabın erişimini düşürür ve markaya zarar verir. Büyümeyi gerçek kişilere ulaşan içerik ve hedefli reklamla sağlarız.
+Mesajlara ve yorumlara kim yanıt veriyor?
+Yorumların takibi ve sık sorulan sorulara verilecek yanıtların hazırlanması hizmetin parçasıdır. Fiyat, sipariş ve randevu gibi işletmenize özel konular için yanıt düzenini sizinle birlikte kurarız.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
 
 ---
 
@@ -1048,6 +1054,289 @@ Mevcut sitemi değiştirmeden çalışabilir misiniz?
 Çoğu zaman evet. Önce mevcut siteyi ölçeriz; düzeltme yetiyorsa yeniden yapmayı önermeyiz.
 Teklif için ne göndermeliyim?
 Site adresiniz, sattığınız ürün ya da hizmet, hedeflediğiniz müşteri ve varsa tarih sınırınız yeterlidir.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
+
+---
+
+## Gaziantep Yazılım Firması
+https://ajansmobil.com/tr/gaziantep-yazilim-firmasi/
+
+Gaziantep yazılım firması Ajans Mobil: web, mobil uygulama, özel yazılım, panel ve entegrasyon işleri tek ekipte.
+
+Gaziantep Yazılım Firması
+Ajans Mobil, Gaziantep yazılım firması arayan işletmeler için web sitesi, mobil uygulama, yönetim paneli ve firmaya özel yazılımı tek ekipte geliştiren, Gaziantep merkezli bir yazılım ve dijital ajanstır. Bir işletmenin dijital ihtiyacı nadiren tek parçadır: müşterinin gördüğü web sitesi, sahadaki ekibin kullandığı telefon uygulaması, ofisteki yönetim paneli ve muhasebe ya da pazaryeri gibi dış sistemler birbirine bağlı çalışmak zorundadır. Bu parçaları farklı firmalara yaptırmak, her birinin ayrı dil konuşmasına ve sorunların arada kalmasına yol açar. Biz bu parçaları aynı plan içinde, aynı ekiple kurarız.
+Bu sayfada hangi yazılım işlerini yaptığımızı, bir yazılım projesinin hangi adımlarla ilerlediğini, doğru yazılım firmasını seçerken nelere bakmanız gerektiğini ve en sık sorulan soruların yanıtlarını bulacaksınız.
+Yazılım firması seçerken nelere bakmalısınız?
+Yazılım, satın alınıp rafa konan bir ürün değildir; yıllarca kullanılan, büyüyen ve bakım isteyen bir yapıdır. Bu yüzden bir yazılım firmasıyla çalışmaya başlamadan önce şu soruların yanıtını net olarak almanızı öneririz:
+Kapsam yazılı mı? Hangi ekranların, hangi kullanıcı rollerinin ve hangi entegrasyonların yapılacağı madde madde yazılmalıdır. Yazılı olmayan kapsam, projenin ortasında anlaşmazlık demektir.
+Veriler ve kod kimin? Verileriniz her durumda firmanıza ait olmalıdır. Kaynak kodun teslimi ve kullanım hakları sözleşmede açıkça yer almalıdır.
+Yayından sonra kim bakacak? Sunucu, güvenlik güncellemesi ve hata düzeltme için kime, nasıl ulaşacağınızı baştan bilmelisiniz.
+Ekip ne kadar ulaşılabilir? Aynı şehirde, aynı saat diliminde ve WhatsApp'tan doğrudan ulaşılabilen bir ekip, sorunları günler yerine saatler içinde çözer.
+Bu soruların hepsini ilk görüşmede kendimiz gündeme getiririz; yanıtları teklifte yazılı olarak bulursunuz.
+Hangi yazılım işlerini yapıyoruz?
+Web siteleri ve e-ticaret
+Firmanızı anlatan kurumsal siteler, kampanya ve tanıtım sayfaları ile sepet, ödeme ve sipariş takibi olan online mağazalar geliştiriyoruz. Ayrıntılar için Gaziantep web tasarım , Gaziantep kurumsal web sitesi ve Gaziantep e-ticaret sitesi sayfalarımıza bakabilirsiniz.
+Mobil uygulamalar
+Flutter ile tek kod tabanından iOS ve Android uygulamaları geliştiriyor, mağaza yayınını ve sonraki güncellemeleri üstleniyoruz. Uygulama, web sitenizle aynı panelden beslenebilir. Ayrıntılar Gaziantep mobil uygulama sayfasında.
+Firmaya özel yazılım ve yönetim panelleri
+Sipariş, stok, servis, randevu, saha ekibi ya da bayi takibi gibi firmanıza özgü iş akışlarını dijitale taşıyan panel ve uygulamalar yazıyoruz. Excel tablolarıyla, kâğıt formlarla ya da birbirinden kopuk programlarla yürüyen işleri tek bir sisteme toplamak, hem hatayı hem de zaman kaybını azaltır. Bu hizmetin ayrıntılarını özel uygulama geliştirme sayfamızda bulabilirsiniz.
+Entegrasyonlar
+Pazaryerleri, kargo firmaları, ödeme altyapıları, muhasebe ve e-fatura sistemleri gibi dış servislerle bağlantı kurarak verinin elle taşınmasını ortadan kaldırıyoruz. Pazaryeri tarafındaki çalışmalarımız için pazaryeri entegrasyonu sayfasına göz atabilirsiniz.
+Bir yazılım projesi nasıl ilerler?
+Analiz: İşinizi, kullanıcılarınızı ve bugün işin nasıl yürüdüğünü dinleriz. Hangi adımın dijitale taşınacağını, hangisinin olduğu gibi kalacağını birlikte belirleriz.
+Kapsam ve teklif: Ekranları, kullanıcı rollerini ve entegrasyonları yazılı teklife döker, takvimi netleştiririz. Onayınızla kapsam kilitlenir; sonradan çıkan istekler ayrıca yazılır.
+Arayüz tasarımı: Kullanıcının göreceği ekranları önce tasarım olarak hazırlar, onayınızı alırız. Kodlamaya geçmeden önce akışın doğru olduğundan emin oluruz.
+Geliştirme: İşi parçalara böler, her parçayı test ortamında size gösteririz. Böylece proje bitmeden kullanmaya ve geri bildirim vermeye başlarsınız.
+Test ve yayın: Farklı cihazlarda, gerçek verilere yakın senaryolarla test eder; yazılımı yayına alır, kullanıcılarınıza kısa bir kullanım eğitimi veririz.
+Bakım ve geliştirme: Yayından sonra hata düzeltme, güvenlik güncellemesi ve yeni özellikler için yanınızda kalırız.
+Neden Gaziantep'te yerel bir yazılım ekibi?
+Gaziantep; organize sanayi bölgelerindeki üreticileri, gıda ve tekstil ihracatçıları, toptancıları, sağlık ve eğitim kurumlarıyla kendine özgü bir iş dünyasına sahiptir. Bu işletmelerin yazılım ihtiyacı da kendine özgüdür: çok dilli kataloglar, bayi ve ihracat süreçleri, üretim ve sevkiyat takibi. Yerel bir yazılım firmasıyla çalışmak; ihtiyacınızı yüz yüze anlatabilmek, sorun çıktığında aynı gün ulaşabilmek ve bölgenin iş alışkanlıklarını bilen bir ekiple ilerlemek demektir. Şahinbey, Şehitkamil, Nizip, İslahiye ve Oğuzeli'ndeki işletmelerle aynı düzenle çalışıyoruz; Gaziantep dışındaki firmalarla ise görüntülü toplantı ve düzenli ilerleme paylaşımıyla ilerliyoruz.
+Yazılımın görünür olması da işin parçası
+İyi bir yazılım, kullanılmadığında değer üretmez. Web siteniz ve uygulamanız için arama motoru görünürlüğünü Gaziantep SEO hizmetimizle, uygulama mağazası görünürlüğünü mobil uygulama ASO çalışmasıyla destekleyebiliriz. Reklam, sosyal medya ve marka tarafında da aynı ekip yanınızdadır; tüm hizmetlerimizi Dijital Hizmetlerimiz sayfasında, ajansımızı anasayfada görebilirsiniz.
+Projenizi konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede ihtiyacınızı dinler, hazır bir çözüm yeterliyse bunu açıkça söyler, özel yazılım gerekiyorsa size uygun yol haritasını birlikte çıkarırız.
+Sık sorulan sorular
+Ajans Mobil hangi tür yazılım işlerini yapıyor?
+Kurumsal web siteleri, e-ticaret siteleri, iOS ve Android mobil uygulamalar, yönetim panelleri, firmaya özel iş takip yazılımları ve pazaryeri, muhasebe ya da kargo gibi dış sistemlerle entegrasyonlar geliştiriyoruz. Hepsi aynı ekipte yürüdüğü için web, mobil ve panel birbiriyle uyumlu çalışır.
+Hazır paket mi, özel yazılım mı daha doğru?
+İhtiyacınız hazır bir paketle karşılanıyorsa özel yazılım yazdırmak gereksiz masraftır; bunu ilk görüşmede açıkça söyleriz. Firmanıza özgü bir iş akışı, birden fazla sistemi bağlama ihtiyacı ya da paketlerin karşılamadığı bir kural varsa özel yazılım uzun vadede daha ekonomik olur.
+Yazılım projesinin fiyatı ve süresi nasıl belirlenir?
+Ekran sayısı, kullanıcı rolleri, entegre edilecek sistemler ve verilerin taşınması gibi kalemler süreyi ve fiyatı belirler. Analiz görüşmesinden sonra kapsamı madde madde yazılı teklife döker, takvimi de o teklifte birlikte netleştiririz.
+Kaynak kod ve veriler kime ait olur?
+Size özel geliştirilen yazılımda verileriniz her durumda firmanıza aittir. Kaynak kodun teslimi ve kullanım hakları sözleşmede yazılı olarak belirlenir; sonradan sürpriz yaşamamanız için bu konuyu başta konuşuruz.
+Yayından sonra bakım ve destek veriyor musunuz?
+Evet. Hata düzeltme, güvenlik güncellemesi, sunucu takibi ve yeni özellik geliştirme için bakım planı sunuyoruz. Acil durumlarda WhatsApp hattımızdan doğrudan ulaşabilirsiniz.
+Mevcut yazılımımızı geliştirebilir misiniz?
+Önce mevcut sistemi inceleriz: kod yapısı, kullanılan teknolojiler ve veritabanı. Sağlıklı bir zemin varsa üzerine geliştiririz; sürdürülemez durumdaysa verileri koruyarak kademeli yenileme planı öneririz.
+Gaziantep dışındaki firmalarla çalışıyor musunuz?
+Evet. Toplantılar görüntülü yapılabilir, ilerleme düzenli olarak paylaşılır. Gaziantep'teki firmalarla ise dilerseniz yüz yüze çalışırız.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
+
+---
+
+## Gaziantep E-Ticaret Sitesi
+https://ajansmobil.com/tr/gaziantep-e-ticaret-sitesi/
+
+Gaziantep e-ticaret sitesi: ürün kataloğu, sepet, sanal POS, kargo ve pazaryeri entegrasyonu, mobil uyumlu online mağaza kurulumu.
+
+Gaziantep E-Ticaret Sitesi Kurulumu
+Ajans Mobil, Gaziantep e-ticaret sitesi kurmak isteyen üretici, toptancı ve mağazalar için ürün kataloğundan ödemeye, kargodan pazaryeri entegrasyonuna kadar online mağazayı satışa hazır biçimde kuran, Gaziantep merkezli bir dijital ajanstır. E-ticaret sitesi bir vitrin değil, her gün sipariş alan, stok düşen, kargo çıkaran ve müşteriyle konuşan bir iş sistemidir. Bu yüzden yalnızca görünüşe değil; ödeme akışının sorunsuz çalışmasına, stokların doğru tutulmasına ve sitenin telefonda hızlı açılmasına aynı özeni gösteririz.
+Bu sayfada bir e-ticaret sitesinde neler bulunması gerektiğini, kurulumun hangi adımlarla ilerlediğini, pazaryeri ile kendi siteniz arasındaki farkı ve en sık sorulan soruların yanıtlarını bulacaksınız.
+Satış yapan bir e-ticaret sitesinde neler olmalı?
+Düzenli ürün kataloğu: Kategoriler, filtreler, varyantlar (beden, renk, gramaj), açık ürün açıklamaları ve iyi ürün fotoğrafları. Ziyaretçi aradığı ürünü iki üç dokunuşta bulmalıdır.
+Güvenli ödeme: Sanal POS ya da ödeme kuruluşu entegrasyonu, taksit seçenekleri, havale ve kapıda ödeme gibi yöntemler. Ödeme adımı ne kadar kısa olursa, sepette bırakılan sipariş o kadar azalır.
+Kargo ve sipariş takibi: Kargo firmasıyla bağlantı, otomatik takip numarası ve müşteriye giden bilgilendirme mesajları.
+Yasal metinler: Mesafeli satış sözleşmesi, ön bilgilendirme formu, iade ve değişim koşulları, KVKK aydınlatma metni ve çerez bildirimi.
+Yönetim paneli: Ürün, stok, fiyat, kampanya ve siparişlerin tek yerden yönetimi, satış raporları.
+Mobil öncelik: Ziyaretçilerin çoğu telefondan gelir; site önce telefona göre tasarlanır, sonra tablete ve masaüstüne genişletilir.
+Pazaryeri mi, kendi siteniz mi?
+Pazaryerleri hızlı başlangıç ve hazır trafik sağlar; ama müşteri pazaryerinin müşterisidir. Komisyon ödersiniz, fiyatınız rakiplerle yan yana durur ve müşteriyle doğrudan ilişki kurmanız sınırlıdır. Kendi e-ticaret sitenizde ise marka, müşteri listesi ve kampanya kararı sizindir; tekrar eden müşteriyi kendi kanalınızda tutarsınız.
+Gaziantep'teki pek çok firma için en sağlıklı yol ikisini birlikte yürütmektir: ürünler kendi sitenizde ve pazaryerlerinde aynı anda satılır, stok ve siparişler tek panelde toplanır. Bu bağlantıyı nasıl kurduğumuzu pazaryeri entegrasyonu sayfamızda anlattık.
+Kurulum adımlarımız
+İhtiyaç görüşmesi: Ürün sayınızı, satış kanallarınızı, kargo ve ödeme tercihlerinizi, hedef müşterinizi konuşuruz.
+Kapsam ve teklif: Sayfa yapısını, entegrasyonları, dil ve para birimi sayısını yazılı teklife döker, takvimi netleştiririz.
+Tasarım: Marka kimliğinize uygun mağaza arayüzünü hazırlarız. Logonuz ya da kurumsal kimliğiniz henüz yoksa Gaziantep logo tasarım çalışmasıyla başlamanızı öneririz.
+Kurulum ve entegrasyon: Ödeme, kargo, pazaryeri ve gerekiyorsa muhasebe bağlantıları kurulur; ürünler aktarılır, yasal metinler yerleştirilir.
+Test: Gerçek bir siparişi baştan sona deneriz: sepete ekleme, ödeme, sipariş bildirimi, kargo kaydı ve iade akışı.
+Yayın ve eğitim: Site yayına alınır, arama motorlarına bildirilir; panel kullanımını size uygulamalı gösteririz.
+Bakım: Güvenlik güncellemeleri, yeni kampanyalar ve iyileştirmeler için yanınızda kalırız.
+Gaziantep ürünlerini dünyaya açmak
+Gaziantep; baklava, fıstık, baharat, kuru gıda, tekstil, halı ve ayakkabı gibi ürünleriyle hem yurt içinde hem yurt dışında aranan bir üretim şehridir. Bu ürünleri internetten satarken dikkat edilmesi gereken konular da kendine özgüdür: gıdada paketleme ve kargo süresi, tekstilde beden ve varyant yapısı, toptan satışta bayi fiyatları. E-ticaret sitesini kurarken bu ayrıntıları sektörünüze göre planlarız.
+Yurt dışına satış hedefliyorsanız Türkçe, İngilizce ve Arapça dil seçenekleri, farklı para birimleri ve ülkeye göre kargo kuralları kurulabilir. Arapça sayfalar sağdan sola yerleşir ve her dilin ayrı adresi ile dil bağlantıları olur; bu, Orta Doğu pazarına satış yapan Gaziantep firmaları için doğrudan bir avantajdır.
+Site kurulduktan sonra: ziyaretçi getirmek
+Bir e-ticaret sitesi yayına girdiği gün satış yapmaya başlamaz; ziyaretçi getirmek ayrı bir çalışmadır. Ürün ve kategori sayfalarının aramada bulunması için Gaziantep SEO , ürünlerinizi düzenli içerikle tanıtmak için Gaziantep sosyal medya ajansı hizmetlerimizden yararlanabilirsiniz. Mağazanızın telefona indirilen bir uygulaması gerekiyorsa Gaziantep mobil uygulama hizmetimiz aynı panelden beslenen uygulamalar geliştirir. Satıştan çok tanıtım odaklı bir site arıyorsanız Gaziantep kurumsal web sitesi ve Gaziantep web tasarım sayfalarımıza bakabilirsiniz.
+Online mağazanızı konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede ürünlerinizi ve satış kanallarınızı dinler, size uygun kurulum planını birlikte çıkarırız. Tüm hizmetlerimiz Dijital Hizmetlerimiz sayfasında, ajansımız anasayfada .
+Sık sorulan sorular
+E-ticaret sitesi kurmak için neler gerekir?
+Şirket bilgileriniz, bir sanal POS ya da ödeme kuruluşu anlaşması, kargo anlaşması, ürün fotoğrafları ve açıklamaları ile mesafeli satış sözleşmesi, iade koşulları ve KVKK metinleri gerekir. Hangi belgenin kimden alınacağını kurulum başında bir liste halinde paylaşırız.
+Pazaryeri varken ayrı bir e-ticaret sitesine neden ihtiyaç var?
+Pazaryerinde müşteri pazaryerinin müşterisidir; komisyon ödersiniz, fiyatınız rakiplerle yan yana durur ve müşteri bilgisine sınırlı erişirsiniz. Kendi sitenizde marka sizin, müşteri listesi sizin ve kampanyaları kendiniz belirlersiniz. En sağlıklısı ikisini birlikte, stokları bağlı yürütmektir.
+Pazaryeri ve stok entegrasyonu yapıyor musunuz?
+Evet. Sitenizdeki ürün, fiyat ve stok bilgilerinin pazaryerleriyle eşlenmesini ve siparişlerin tek panelde toplanmasını sağlıyoruz. Ayrıntılar pazaryeri entegrasyonu sayfamızdadır.
+E-ticaret sitesinin fiyatı neye göre değişir?
+Ürün sayısı, varyant yapısı, dil ve para birimi sayısı, entegre edilecek pazaryeri, kargo ve muhasebe sistemleri ile özel tasarım ihtiyacı fiyatı belirler. Kapsamı konuştuktan sonra kalemleri ayrı ayrı gösteren yazılı teklif hazırlarız.
+Yurt dışına satış yapabilir miyim?
+Evet. Türkçe, İngilizce ve Arapça dil seçenekleri, farklı para birimleri ve ülkeye göre kargo kuralları kurulabilir. Arapça sayfalar sağdan sola yerleşir ve her dilin ayrı adresi olur.
+Siteyi kurduktan sonra ürünleri kendim ekleyebilir miyim?
+Evet. Ürün, fiyat, stok, kampanya ve sipariş işlemlerini yönetim panelinden yaparsınız. Teslimde panel kullanımını uygulamalı olarak gösteririz; toplu ürün yüklemesi gerekiyorsa ilk aktarımı biz yaparız.
+Sitenin Google'da bulunması için ne yapıyorsunuz?
+Ürün ve kategori sayfalarına özgün başlık ve açıklama, ürün yapısal verisi, site haritası ve hızlı açılan sayfalar kurarız. Sıralama garantisi vermeyiz; düzenli çalışma isterseniz Gaziantep SEO hizmetimizle devam ederiz.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
+
+---
+
+## Gaziantep Kurumsal Web Sitesi
+https://ajansmobil.com/tr/gaziantep-kurumsal-web-sitesi/
+
+Gaziantep kurumsal web sitesi: firma tanıtımı, hizmetler, referanslar ve iletişim.
+
+Gaziantep Kurumsal Web Sitesi
+Ajans Mobil, Gaziantep kurumsal web sitesi ihtiyacı olan firmalar için işletmeyi, hizmetleri, referansları ve iletişim bilgilerini doğru anlatan; telefonda hızlı açılan ve arama motorlarına hazır kurulan siteler hazırlayan, Gaziantep merkezli bir dijital ajanstır. Kurumsal web sitesi, firmanızın internetteki resmi adresidir. Yeni bir müşteri, bir tedarikçi ya da yurt dışından bir alıcı sizinle çalışmadan önce ilk olarak sitenize bakar. O birkaç saniyede firmanın gerçek, düzenli ve güvenilir olduğunu görmesi gerekir.
+Bu sayfada iyi bir kurumsal sitede nelerin bulunması gerektiğini, fiyatın nasıl belirlendiğini, projenin hangi adımlarla ilerlediğini ve en sık sorulan soruların yanıtlarını bulacaksınız. Kurumsal site hazırlığının ayrıntılı rehberini merak ediyorsanız kurumsal web sitesi nasıl hazırlanır yazımızı da okuyabilirsiniz.
+Kurumsal web sitesi ne işe yarar?
+Kurumsal site satış yapmak için değil, güven kurmak için vardır. Bir firmanın ne yaptığını, ne zamandır yaptığını, kimlerle çalıştığını ve nasıl ulaşılacağını tek bir yerde, düzenli biçimde anlatır. Fuarda verilen kartvizitin, ihaleye sunulan dosyanın, sosyal medyada paylaşılan gönderinin ve reklamın sonunda gelinen yer kurumsal sitedir. Site yoksa ya da eski, yavaş ve telefonda bozuk görünüyorsa, bu güveni kurmak zorlaşır.
+İyi bir kurumsal sitede neler olur?
+Net bir anasayfa: Firmanın ne yaptığını ilk ekranda anlatan bir başlık, öne çıkan hizmetler ve görünür iletişim düğmeleri.
+Hakkımızda: Firmanın hikâyesi, ekibi, üretim ya da hizmet altyapısı ve varsa belgeleri.
+Hizmetler ya da ürünler: Her hizmet ya da ürün grubu için ayrı, açıklayıcı sayfalar. Ayrı sayfalar hem ziyaretçiye hem arama motorlarına ne yaptığınızı daha iyi anlatır.
+Referanslar: Çalıştığınız firmalar, tamamlanan projeler ve müşteri görüşleri.
+İletişim: Adres, harita, telefon, WhatsApp bağlantısı ve iletişim formu.
+Yasal metinler: KVKK aydınlatma metni ve çerez bildirimi.
+Çok dilli yapı: İhracat yapan firmalar için Türkçe, İngilizce ve Arapça sürümler.
+Fiyatlandırma
+Kurumsal web sitesi 25.000 TL'den başlar ; alan adı ve barındırma yıllık 120 USD 'dir. Fiyatı belirleyen başlıca kalemler sayfa sayısı, dil sayısı, metin ve fotoğraf üretiminin kimde olduğu ve katalog, kariyer ya da bayi girişi gibi özel bölümlerdir. Kapsamı konuştuktan sonra her kalemi ayrı gösteren yazılı teklif hazırlarız; teklif dışında sürpriz bir ücretle karşılaşmazsınız. Alan adı firmanız adına kaydedilir.
+Proje adımlarımız
+Tanışma: Firmanızı, müşterinizi ve sitede öne çıkarmak istediklerinizi dinleriz. Eski bir siteniz varsa hangi sayfalarının ziyaret aldığını ölçeriz.
+Sayfa planı: Hangi sayfaların olacağını ve her sayfada ne anlatılacağını yazılı plana döker, teklifle birlikte onayınıza sunarız.
+Kimlik ve tasarım: Logonuz, renkleriniz ve yazı tipinizle uyumlu arayüzü hazırlarız. Kurumsal kimliğiniz henüz yoksa ya da yenilenmesi gerekiyorsa Gaziantep logo tasarım çalışmasıyla başlarız.
+İçerik: Metinleri sizinle birlikte hazırlar, arama motorlarına uygun başlık ve açıklamaları yazarız. Gerekirse ekibimizle ürün ve mekân fotoğrafı çekeriz.
+Test ve yayın: Site telefonda, tablette ve masaüstünde denetlenir, hız ölçülür, eski adresler yeni adreslere yönlendirilir ve site yayına alınır.
+Bakım: İçerik güncelleme, güvenlik ve iyileştirme için yanınızda kalırız.
+Gaziantep firmaları için kurumsal site
+Gaziantep'te organize sanayi bölgelerindeki üreticilerden Şahinbey ve Şehitkamil'deki hizmet işletmelerine, gıda ve tekstil ihracatçılarından sağlık ve eğitim kurumlarına kadar çok farklı firma türü vardır. Her birinin sitesinde öne çıkması gereken şey farklıdır: üretici için kapasite ve belgeler, ihracatçı için yabancı dil ve katalog, hizmet işletmesi için hızlı iletişim. Kurumsal siteyi sektörünüze ve müşterinize göre planlarız. Yerel bir ekip olarak yüz yüze görüşebilir, Nizip, İslahiye ve Oğuzeli gibi ilçelerdeki işletmelerle de aynı düzenle çalışabiliriz.
+Kurumsal siteden sonra
+Siteniz yayına girdikten sonra aramada bulunmak için Gaziantep SEO hizmetimizle devam edebilirsiniz. Online satış da yapmak isterseniz Gaziantep e-ticaret sitesi , firmanıza özel panel ve yazılım ihtiyaçlarınız için Gaziantep yazılım firması sayfalarımıza bakabilirsiniz. Tanıtım sitesi ve diğer site türleri Gaziantep web tasarım sayfasında, tüm hizmetlerimiz Dijital Hizmetlerimiz sayfasında, ajansımız ise anasayfada .
+Kurumsal sitenizi konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede firmanızı dinler, size uygun sayfa planını ve teklifi birlikte çıkarırız.
+Fiyat kartı
+Kurumsal web sitesi: 25.000 TL'den başlayan
+Alan adı + barındırma: yıllık 120 USD
+Diğer kalemler yazılı teklifte ayrı ayrı gösterilir.
+Sık sorulan sorular
+Kurumsal web sitesi fiyatı ne kadar?
+Kurumsal web sitesi 25.000 TL'den başlar; alan adı ve barındırma yıllık 120 USD'dir. Sayfa sayısı, dil sayısı, içerik üretimi ve özel bölümler fiyatı değiştirir; kalemleri ayrı ayrı gösteren yazılı teklif hazırlarız.
+Kurumsal sitede hangi sayfalar olmalı?
+En az anasayfa, hakkımızda, hizmetler ya da ürünler, referanslar ve iletişim sayfası olmalıdır. Sektörünüze göre katalog, sertifikalar, kariyer, haberler ve sık sorulan sorular bölümleri eklenebilir.
+Metinleri ve fotoğrafları kim hazırlıyor?
+Firma bilgilerinizi siz verirsiniz; dilerseniz metinleri arama motoruna uygun biçimde biz yazar, fotoğraf çekimini de ekibimizle yaparız. İçeriğin kimde olduğu teklifte ayrıca yazılır.
+Site kaç günde yayına girer?
+Süre sayfa ve dil sayısına, içeriklerin hazır olup olmamasına bağlıdır. Takvim yazılı teklifte belirlenir; metin ve görseller zamanında geldiğinde takvim kaymaz.
+İngilizce ve Arapça sürüm yapılabilir mi?
+Evet. Türkçe, İngilizce ve Arapça yayın yapıyoruz. Arapça sayfalar sağdan sola yerleşir; her dilin ayrı adresi ve arama motorları için dil bağlantısı olur.
+Siteyi sonradan kendim güncelleyebilir miyim?
+Evet. Metin, görsel, haber ve referans gibi içerikleri yönetim panelinden güncelleyebilirsiniz. Dilerseniz güncellemeleri bakım kapsamında biz yaparız.
+Eski sitemiz var, yenilerken Google'daki yerimizi kaybeder miyiz?
+Eski adreslerden yeni adreslere kalıcı yönlendirme kurarak ve iyi çalışan sayfaların içeriğini koruyarak bu riski en aza indiririz. Yenilemeden önce eski sitenin hangi sayfalarının ziyaret aldığını ölçeriz.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
+
+---
+
+## Gaziantep Açık Hava Reklam
+https://ajansmobil.com/tr/gaziantep-acik-hava-reklam/
+
+Gaziantep açık hava reklam: billboard, raket, araç giydirme, cephe ve tabela tasarımı, yerleşim planı ve baskıya hazır dosya.
+
+Gaziantep Açık Hava Reklam
+Ajans Mobil, Gaziantep açık hava reklam çalışmalarında billboard, raket, megalight, araç giydirme, mağaza cephesi, tabela ve fuar standı için kampanya fikrini, tasarımı ve yerleşim planını hazırlayan bir ekiptir. Açık hava reklamını tek başına bir afiş olarak değil, sosyal medya, web sitesi ve dijital reklamla aynı dili konuşan bir kampanyanın parçası olarak ele alırız. Böylece yolda afişi gören kişi telefonunu açtığında aynı markayla, aynı mesajla karşılaşır.
+Bu sayfada açık hava reklamının hangi biçimlerde yapıldığını, iyi bir açık hava tasarımının kurallarını, bir kampanyanın Gaziantep'te nasıl planlandığını ve en çok sorulan soruların yanıtlarını bulacaksınız.
+Açık hava reklamı neden hâlâ önemli?
+Dijital reklam ekranda kaydırılıp geçilebilir; şehrin ana caddesindeki bir billboard ise her gün aynı yoldan geçen binlerce kişinin gözünün önündedir. Açık hava reklamı engellenemez, atlanamaz ve markanın şehirde var olduğunu gösterir. Özellikle yeni açılan bir mağaza, bir kampanya dönemi ya da yerel pazarda bilinirlik isteyen bir marka için hâlâ en güçlü araçlardan biridir.
+Açık havanın zayıf yanı ölçümdür: tıklama yoktur, kimin baktığı bilinmez. Bu yüzden biz her açık hava işinde ölçüyü baştan kurarız. Afişe özel kısa bir adres, karekod, kampanya kodu ya da WhatsApp'a yazılacak ayrı bir cümle sayesinde afişten gelen talep ayırt edilir.
+Hangi açık hava işlerini yapıyoruz?
+Billboard ve megalight: Ana arterlerde ve kavşaklarda uzaktan okunacak büyük ölçekli afiş tasarımı.
+Raket ve durak panoları: Yaya trafiğinin yoğun olduğu cadde ve duraklarda göz hizasındaki panolar için tasarım.
+Araç giydirme: Şirket araçları, servis ve dağıtım araçları için marka görünümü; aracın ölçüsüne ve kapı, cam gibi kesimlerine göre hazırlanmış dosya.
+Mağaza cephesi ve tabela: Işıklı ve ışıksız tabela, cephe giydirme, vitrin folyosu ve kapı yönlendirmeleri.
+Branda ve inşaat perdesi: Şantiye, açılış ve etkinlik alanları için geniş yüzey baskıları.
+Fuar standı: Gaziantep'teki ve başka şehirlerdeki fuarlar için stant yüzeyleri, roll-up ve tanıtım panoları.
+Her iş için baskıya hazır dosyayı ölçüye, malzemeye ve üretim yöntemine göre teslim ederiz. Logonuz açık havada okunmuyorsa ya da farklı yüzeylerde tutarsız görünüyorsa önce Gaziantep logo tasarım çalışmasıyla kimliği düzenlemenizi öneririz.
+İyi bir açık hava tasarımının kuralları
+Yoldan geçen sürücü bir billboarda ancak birkaç saniye bakabilir. Bu kısa sürede okunmayan afiş, ne kadar güzel olursa olsun boşa gider. Bu yüzden açık hava tasarımında şu kurallara uyarız:
+Tek mesaj: Afiş tek bir şey söyler. Ürün listesi, uzun açıklama ve birden fazla kampanya aynı yüzeye sığmaz.
+Büyük ve okunaklı yazı: Yazı, afişin bakılacağı mesafeye göre boyutlanır; ince ve süslü yazı tipleri kullanılmaz.
+Güçlü karşıtlık: Arka plan ile yazı arasında güçlü renk farkı olur; afiş gündüz güneşte ve gece ışıkta ayrı ayrı denenir.
+Tanınan marka: Logo ve marka renkleri ilk bakışta fark edilecek yerde ve büyüklükte durur.
+Tek iletişim yolu: Telefon, kısa adres ya da karekoddan yalnız biri seçilir; hepsini birden yazmak hiçbirini okunur bırakmaz.
+Gaziantep'te kampanya nasıl planlanır?
+Gaziantep'te açık hava reklamı planlarken önce hedef kitlenin şehirde nerede olduğu düşünülür. Şehir merkezindeki ana caddeler, alışveriş merkezlerinin çevresi, organize sanayi bölgesine giden yollar ve üniversite çevresi farklı kitlelere ulaşır. Bir perakende markası için yaya trafiğinin yoğun olduğu caddeler, bir sanayi firması için OSB yolu üzerindeki büyük yüzeyler daha anlamlı olabilir.
+Kampanya dönemi de önemlidir. Bayram öncesi, okul açılışı, düğün sezonu ve şehirdeki fuar dönemleri hem dikkat hem de reklam alanı talebi açısından yoğun zamanlardır. Bu dönemler için tasarım ve alan planlamasını birkaç hafta önceden başlatmayı öneririz.
+Billboard ve raket alanları belediye ya da alan işleten firmalar üzerinden kiralanır; kira bedeli ajans hizmet bedelinden ayrıdır. Tabela ve cephe uygulamalarında ise ilçe belediyesinin kurallarını önceden öğrenmek gerekir. Şahinbey, Şehitkamil ve diğer ilçelerdeki işletmelerle bu planlamayı birlikte yaparız.
+Açık hava, sosyal medya ve web birlikte
+Açık hava reklamının en güçlü olduğu an, aynı mesajın kişiyi telefonunda da karşılamasıdır. Bu yüzden afiş görselini sosyal medya gönderilerine ve hikâyelere uyarlarız; kampanya süresince Gaziantep sosyal medya ajansı ekibimiz aynı dili hesaplarınızda sürdürür. Afişteki karekod ya da kısa adres, hızlı açılan ve WhatsApp düğmesi olan bir kampanya sayfasına gider; bu sayfayı Gaziantep web tasarım ekibimiz hazırlar.
+Kampanyanın tamamını, yani fikir, metin, görsel, açık hava, sosyal medya ve dijital reklamı tek bir planda yürütmek isterseniz Gaziantep reklam ajansı sayfamızda kapsamı bulabilirsiniz.
+Neden Ajans Mobil?
+Açık hava tasarımını, sosyal medyayı ve web sitesini ayrı firmalardan almak, aynı kampanyanın üç farklı dille konuşması demektir. Ajans Mobil'de afişi tasarlayan ekip, kampanya sayfasını da kurar ve afişten gelen talebi de raporlar. Satış garantisi vermeyiz; neyin ne kadar işe yaradığını açıkça gösteririz.
+Tüm hizmetlerimizi Dijital Hizmetlerimiz sayfasında, ajansımızı anasayfada inceleyebilirsiniz. Açık hava kampanyanızı konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede hedefinizi, bölgeyi ve dönemi birlikte netleştiririz.
+Sık sorulan sorular
+Açık hava reklamında hangi işleri üstleniyorsunuz?
+Kampanya fikri, billboard, raket, megalight, araç giydirme, mağaza cephesi, tabela, branda, fuar standı ve yönlendirme tabelaları için tasarım ve yerleşim planlamasını yapıyoruz. Baskıya hazır dosyaları ölçülere ve üretim yöntemine göre teslim ediyoruz.
+Billboard ya da raket yer kiralamasını siz mi yapıyorsunuz?
+Reklam alanları belediye ya da alan işleten firmalar tarafından kiralanır. Hangi bölge ve dönemin hedefinize uygun olduğunu birlikte planlar, alan sahibiyle yapılacak görüşmeye hazırlık yapar ve tasarımı alanın ölçüsüne göre hazırlarız. Kira bedeli ajans hizmet bedelinden ayrıdır.
+Tabela ve araç giydirme için izin gerekir mi?
+Cephe tabelası ve bazı reklam uygulamaları belediye izinlerine tabidir; kurallar ilçeye ve uygulamanın türüne göre değişir. Tasarımı yapmadan önce ölçü ve izin koşullarını öğrenmenizi, gerekirse belediyeden teyit almanızı öneririz.
+Açık hava reklamının etkisini nasıl ölçüyorsunuz?
+Açık havada tıklama yoktur; bu yüzden ölçüyü baştan kurarız. Afişe özel kısa adres, karekod, kampanya kodu ya da ayrı bir WhatsApp mesaj cümlesi kullanarak afişten gelen talebi ayırt ederiz. Kampanya dönemindeki arama ve mesaj artışını da raporlarız.
+Bir billboard tasarımında ne kadar yazı olmalı?
+Az. Yoldan geçen kişi afişe birkaç saniye bakar; tek bir mesaj, okunaklı bir marka ve tek bir iletişim bilgisi yeterlidir. Uzun ürün listeleri ve küçük yazılar açık havada okunmaz.
+Açık hava reklamını sosyal medya ve web ile birlikte planlayabilir miyiz?
+Evet, önerdiğimiz de budur. Aynı kampanya görseli afişte, sosyal medyada ve kampanya sayfasında aynı dille kullanılır; afişi gören kişi telefonunda aynı mesajla karşılaştığında kampanyayı daha kolay hatırlar.
+Gaziantep dışında açık hava çalışması yapıyor musunuz?
+Evet. Tasarım ve baskı dosyası hazırlığı uzaktan yürütülebilir; başka şehirlerdeki alanlar için de ölçülere ve üretim yöntemine uygun dosyaları hazırlıyoruz.
+Projenizi birlikte planlayalım
+Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
+WhatsApp ile yazın İletişime geç 0531 679 10 14
+
+---
+
+## Gaziantep Logo Tasarım
+https://ajansmobil.com/tr/gaziantep-logo-tasarim/
+
+Gaziantep logo tasarım: özgün logo, renk ve yazı sistemi, kartvizit, antetli kâğıt ve sosyal medya şablonları ile kurumsal kimlik.
+
+Gaziantep Logo Tasarım ve Kurumsal Kimlik
+Ajans Mobil, Gaziantep logo tasarım ve kurumsal kimlik çalışmalarında firmanızı doğru anlatan, her ekranda ve her baskıda okunaklı kalan özgün logolar tasarlayan, Gaziantep merkezli bir reklam ve dijital ajanstır. Logo, müşterinin firmanızla ilk karşılaştığı işarettir: tabelada, ambalajda, kartvizitte, web sitesinde, sosyal medya profilinde ve telefon uygulamasının simgesinde aynı işaret görünür. İyi bir logo bu yerlerin hepsinde tanınır ve akılda kalır; kötü bir logo ise küçüldüğünde okunmaz, baskıda bozulur ve firmanın ciddiyetine gölge düşürür.
+Bu sayfada iyi bir logonun özelliklerini, logo ve kurumsal kimlik çalışmasının adımlarını, teslimde elinize geçecek dosyaları ve en sık sorulan soruların yanıtlarını bulacaksınız.
+İyi bir logo nasıl olur?
+Sade: Az çizgi, az renk, tek bir fikir. Sade logolar hızlı algılanır ve uzun yıllar eskimez.
+Ölçeklenebilir: Bir telefon simgesinde 32 piksel genişlikte de, bir billboardda metrelerce genişlikte de okunur.
+Tek renkte çalışır: Damga, kabartma, nakış ya da faks gibi tek renkli kullanımlarda da tanınır.
+Özgün: Hazır şablon ya da başka bir markaya benzeyen biçimler kullanılmaz; bu hem tanınırlık hem de marka tescili için önemlidir.
+Firmaya uygun: Bir gıda üreticisinin, bir yazılım firmasının ve bir klinik logosunun anlatması gereken duygu farklıdır. Logo sektörünüzün ve müşterinizin diliyle konuşur.
+Logo mu, kurumsal kimlik mi?
+Logo tek başına bir işarettir; kurumsal kimlik ise bu işaretin nasıl kullanılacağını belirleyen sistemin bütünüdür. Renk paleti, yazı tipleri, logonun çevresinde bırakılacak boşluk, yasak kullanımlar ve bu kurallarla hazırlanmış basılı ve dijital malzemeler kurumsal kimliğin parçasıdır. Kimlik sistemi olmayan firmalarda her yeni broşür, her sosyal medya gönderisi ve her tabela farklı görünür; müşteri aynı markayla karşılaştığını anlamaz. Bu yüzden logo çalışmasını çoğu zaman temel kurumsal kimlik ögeleriyle birlikte öneririz:
+Kartvizit, antetli kâğıt, zarf ve e-posta imzası
+Sosyal medya profil görseli, kapak görseli ve gönderi şablonları
+Sunum ve teklif dosyası şablonu
+Tabela, araç giydirme ve ambalaj için uyarlamalar
+Çalışma adımlarımız
+Tanışma ve araştırma: Firmanızı, hedef müşterinizi, rakiplerinizi ve logonun en çok nerede kullanılacağını konuşuruz.
+Yön önerileri: Farklı yaklaşımlarla logo önerileri hazırlar, her birinin neyi anlattığını açıklarız.
+Geliştirme: Seçtiğiniz yönü birlikte geliştirir; renk, yazı tipi ve oranları netleştiririz. Logoyu gerçek kullanım alanlarında, örneğin tabelada, kartvizitte ve telefon ekranında deneriz.
+Kimlik sistemi: Onaylanan logodan renk paleti, yazı tipi kuralları ve temel uygulamaları türetiriz.
+Teslim: Tüm dosyaları ve kullanım kılavuzunu teslim eder, matbaa ya da tabelacıyla çalışırken ihtiyaç duyacağınız teknik bilgileri paylaşırız.
+Teslimde elinize geçenler
+Vektör dosyalar: SVG, PDF ve AI ya da EPS
+Web ve sosyal medya için PNG ve WebP dosyaları
+Renkli, tek renk ve koyu zemin sürümleri
+Yatay, dikey ve yalnız simge yerleşimleri
+Renk kodları (CMYK, RGB, HEX) ve yazı tipleri
+Kısa kullanım kılavuzu
+Gaziantep markaları için logo
+Gaziantep, köklü üretim gelenekleri olan bir şehirdir; baklavacıdan bakırcıya, tekstil üreticisinden ihracat firmasına kadar pek çok marka hem yerel hem uluslararası müşteriye seslenir. Bu markaların logosu ambalajda, fuar standında ve yabancı dilde hazırlanmış bir katalogda da aynı güveni vermelidir. Yurt dışına satış yapan firmalar için logonun Latin ve Arap harfli metinlerle birlikte nasıl kullanılacağını da planlarız. Yerel bir ajans olarak taslakları yüz yüze değerlendirebilir, baskı ve tabela uygulamalarında yerel üreticilerle çalışırken yanınızda olabiliriz.
+Logodan sonra
+Yeni logonuz hazır olduğunda onu müşterinin karşısına çıkaracak kanallar gelir. Web siteniz için Gaziantep web tasarım ve Gaziantep kurumsal web sitesi , sosyal medya hesaplarınız için Gaziantep sosyal medya ajansı , tabela, billboard ve araç giydirme için Gaziantep açık hava reklam sayfalarımıza bakabilirsiniz. Marka dili, kampanya ve reklamın tamamını tek ekipten almak isterseniz Gaziantep reklam ajansı hizmetimizi inceleyin. Tüm hizmetlerimiz Dijital Hizmetlerimiz sayfasında, ajansımız anasayfada .
+Logo ve kurumsal kimlik çalışmanızı konuşmak için 0531 679 10 14 numarasından arayabilir ya da WhatsApp'tan yazabilirsiniz. İlk görüşmede firmanızı dinler, size uygun kapsamı ve teklifi birlikte belirleriz.
+Sık sorulan sorular
+Logo tasarım süreci nasıl ilerliyor?
+Önce firmanızı, müşterinizi ve rakiplerinizi dinleriz. Ardından farklı yönlerde logo önerileri hazırlar, seçtiğiniz yönü birlikte geliştiririz. Onaylanan logo renk, yazı tipi ve kullanım kurallarıyla birlikte teslim edilir.
+Kaç logo önerisi ve kaç revizyon hakkım var?
+Öneri ve revizyon sayısı teklifte yazılı olarak belirlenir. Amacımız çok sayıda rastgele öneri değil, firmanızı doğru anlatan birkaç güçlü yön sunmaktır.
+Teslimde hangi dosyaları alırım?
+Vektör dosyalar (SVG, PDF, AI ya da EPS), web için PNG ve WebP, renkli, tek renk ve ters (koyu zemin) sürümler, yatay ve dikey yerleşimler ile renk kodları ve yazı tiplerini anlatan kısa bir kullanım kılavuzu teslim edilir.
+Logonun telif hakkı kime ait olur?
+Onaylanan ve bedeli ödenen logonun kullanım hakları firmanıza devredilir; bu sözleşmede yazılı olarak yer alır. Logoyu marka olarak tescil ettirmek isterseniz başvuruyu marka vekili aracılığıyla yapmanızı öneririz.
+Logo tasarım fiyatı neye göre değişir?
+Yalnız logo mu yoksa kartvizit, antetli kâğıt, sosyal medya şablonları ve ambalaj gibi kurumsal kimlik ögelerinin de mi isteneceği fiyatı belirler. Kapsamı konuştuktan sonra kalemleri ayrı gösteren yazılı teklif hazırlarız.
+Mevcut logomuzu yenileyebilir misiniz?
+Evet. Bilinen bir logoyu tamamen değiştirmek yerine çoğu zaman sadeleştirmek ve dijital ekranlara uyarlamak daha doğrudur. Önce mevcut logonun güçlü yanlarını belirler, tanınırlığı kaybetmeden yeniliriz.
+Hazır logo şablonu kullanıyor musunuz?
+Hayır. Hazır şablon logolar başka firmalarda da kullanılabilir ve marka tescilinde sorun çıkarabilir. Her logoyu firmanıza özgü olarak sıfırdan tasarlarız.
 Projenizi birlikte planlayalım
 Web sitesi, mobil uygulama ya da yazılım ihtiyacınızı yazın; kapsamı konuşalım.
 WhatsApp ile yazın İletişime geç 0531 679 10 14

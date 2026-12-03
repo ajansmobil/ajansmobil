@@ -1,0 +1,919 @@
+{
+  "$aciklama": "ajansmobil teknik/yerel SEO işaretleri — webmaker motorunun ürettiği yapısal verinin kaynak kopyası. Doğruluk kaynağı setting.json (motor bunu okur); bu dosya teknik-seo-uret-2026-12-03.js ile yeniden üretilir, elle düzenlenmez.",
+  "uretim": {
+    "tarih": "2026-12-03T14:22:05.259Z",
+    "betik": "seo/kanit/teknik-seo-uret-2026-12-03.js",
+    "motor": "mcp/webmaker/services/webmaker (htmlUtils.generateStructuredData · robots.buildRobotsTxt · seoHead.buildHreflangLinks)"
+  },
+  "alanAdi": "ajansmobil.com",
+  "diller": [
+    "tr",
+    "en",
+    "ar"
+  ],
+  "birincilDil": "tr",
+  "sehir": {
+    "ar": "غازي عنتاب",
+    "en": "Gaziantep",
+    "tr": "Gaziantep"
+  },
+  "yerelIsletme": {
+    "@type": "LocalBusiness",
+    "not": "LocalBusiness, schema.org Organization alt türüdür; @id …/#organization ile her sayfada aynı varlık. Motor ProfessionalService alt türünü henüz yazmıyor (setting.schemaType yok) — bkz. seo/rapor-teknik-2026-12-03.md.",
+    "ad": "Ajans Mobil",
+    "telefon": "0531 679 10 14",
+    "adres": {
+      "@type": "PostalAddress",
+      "streetAddress": "Gaziantep, Türkiye",
+      "addressLocality": "Gaziantep",
+      "addressRegion": "Gaziantep",
+      "addressCountry": "TR"
+    },
+    "areaServed": "Gaziantep",
+    "sameAs": [
+      "https://wa.me/905316791014"
+    ],
+    "openingHours": null,
+    "bekleyen": [
+      {
+        "alan": "setting.openingHours",
+        "neden": "çalışma saatleri depoda yok; uydurulmadı — kullanıcıdan",
+        "bicim": "[{ \"days\": [\"Mo\",\"Tu\",\"We\",\"Th\",\"Fr\",\"Sa\"], \"opens\": \"09:00\", \"closes\": \"19:00\" }]"
+      },
+      {
+        "alan": "setting.geo",
+        "neden": "konum (GBP iğnesi) depoda yok",
+        "bicim": "{ \"lat\": 37.07, \"lng\": 37.35 }"
+      },
+      {
+        "alan": "setting.address + setting.postalCode",
+        "neden": "açık adres/posta kodu yok (am-11, 26 Kas raporu); NAP için GBP ile birebir aynı yazılmalı",
+        "bicim": "\"Mahalle, Sokak No, 27xxx Şehitkamil/Gaziantep\""
+      },
+      {
+        "alan": "setting.social",
+        "neden": "Ajans Mobil adına doğrulanmış sosyal hesap yok (yalnız WhatsApp); GBP profil adresi de sameAs'a girmeli",
+        "bicim": "{ \"instagram\": \"https://…\", \"linkedin\": \"https://…\" }"
+      }
+    ]
+  },
+  "canonical": {
+    "anaSayfa": {
+      "tr": "https://ajansmobil.com/tr/",
+      "en": "https://ajansmobil.com/en/",
+      "ar": "https://ajansmobil.com/ar/"
+    },
+    "ornekHizmet": "https://ajansmobil.com/tr/gaziantep-web-tasarim/"
+  },
+  "hreflang": {
+    "anaSayfa": [
+      {
+        "hreflang": "tr",
+        "href": "https://ajansmobil.com/tr/"
+      },
+      {
+        "hreflang": "en",
+        "href": "https://ajansmobil.com/en/"
+      },
+      {
+        "hreflang": "ar",
+        "href": "https://ajansmobil.com/ar/"
+      },
+      {
+        "hreflang": "x-default",
+        "href": "https://ajansmobil.com/tr/"
+      }
+    ],
+    "ornekHizmet": [
+      {
+        "hreflang": "tr",
+        "href": "https://ajansmobil.com/tr/gaziantep-web-tasarim/"
+      },
+      {
+        "hreflang": "en",
+        "href": "https://ajansmobil.com/en/gaziantep-web-tasarim/"
+      },
+      {
+        "hreflang": "ar",
+        "href": "https://ajansmobil.com/ar/gaziantep-web-tasarim/"
+      },
+      {
+        "hreflang": "x-default",
+        "href": "https://ajansmobil.com/tr/gaziantep-web-tasarim/"
+      }
+    ]
+  },
+  "sitemap": "https://ajansmobil.com/sitemap.xml",
+  "robots": "https://ajansmobil.com/robots.txt",
+  "gaziantepSayfalari": [
+    {
+      "slug": "gaziantep-web-tasarim",
+      "url": "https://ajansmobil.com/tr/gaziantep-web-tasarim/",
+      "pageId": "ytf1pt3kuv",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr",
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "slug": "gaziantep-reklam-ajansi",
+      "url": "https://ajansmobil.com/tr/gaziantep-reklam-ajansi/",
+      "pageId": "xmqcwf3amt",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr",
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "slug": "gaziantep-mobil-uygulama",
+      "url": "https://ajansmobil.com/tr/gaziantep-mobil-uygulama/",
+      "pageId": "zh2u4fbto0",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr",
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "slug": "gaziantep-seo",
+      "url": "https://ajansmobil.com/tr/gaziantep-seo/",
+      "pageId": "h9f506txbw",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr",
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "slug": "gaziantep-sosyal-medya-ajansi",
+      "url": "https://ajansmobil.com/tr/gaziantep-sosyal-medya-ajansi/",
+      "pageId": "w7pm6byfyq",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr",
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "slug": "gaziantep-acik-hava-reklam",
+      "url": "https://ajansmobil.com/tr/gaziantep-acik-hava-reklam/",
+      "pageId": "z1u1tew28h",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "slug": "gaziantep-kurumsal-web-sitesi",
+      "url": "https://ajansmobil.com/tr/gaziantep-kurumsal-web-sitesi/",
+      "pageId": "rto1czyd8g",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "slug": "gaziantep-e-ticaret-sitesi",
+      "url": "https://ajansmobil.com/tr/gaziantep-e-ticaret-sitesi/",
+      "pageId": "o6dxd7yt7g",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "slug": "gaziantep-logo-tasarim",
+      "url": "https://ajansmobil.com/tr/gaziantep-logo-tasarim/",
+      "pageId": "vonp6g732v",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr"
+      ]
+    },
+    {
+      "slug": "gaziantep-yazilim-firmasi",
+      "url": "https://ajansmobil.com/tr/gaziantep-yazilim-firmasi/",
+      "pageId": "mq86j04p6f",
+      "durum": "play — kaynakta; canlıya webmaker yayınıyla (adım 8)",
+      "diller": [
+        "tr"
+      ]
+    }
+  ],
+  "jsonLd": {
+    "anaSayfa": {
+      "tr": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ajansmobil.com/#website",
+            "url": "https://ajansmobil.com/",
+            "name": "Ajans Mobil | Gaziantep Web Tasarım ve Reklam Ajansı",
+            "description": "Gaziantep web tasarım ve reklam ajansı Ajans Mobil: kurumsal site, mobil uygulama, özel yazılım, SEO, sosyal medya ve dijital reklam. WhatsApp'tan yazın.",
+            "inLanguage": "tr",
+            "publisher": {
+              "@id": "https://ajansmobil.com/#organization"
+            }
+          },
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://ajansmobil.com/#organization",
+            "name": "Ajans Mobil",
+            "url": "https://ajansmobil.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://ajansmobil.com/img/logo.svg"
+            },
+            "image": "https://ajansmobil.com/img/logo.svg",
+            "description": "Gaziantep web tasarım ve reklam ajansı Ajans Mobil: kurumsal site, mobil uygulama, özel yazılım, SEO, sosyal medya ve dijital reklam. WhatsApp'tan yazın.",
+            "telephone": "0531 679 10 14",
+            "email": "info@ajansmobil.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Gaziantep, Türkiye",
+              "addressLocality": "Gaziantep",
+              "addressRegion": "Gaziantep",
+              "addressCountry": "TR"
+            },
+            "areaServed": "Gaziantep",
+            "sameAs": [
+              "https://wa.me/905316791014"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "0531 679 10 14",
+              "email": "info@ajansmobil.com"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Hizmetlerimiz",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Web Tasarım",
+                    "url": "https://ajansmobil.com/tr/gaziantep-web-tasarim/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Reklam Ajansı",
+                    "url": "https://ajansmobil.com/tr/gaziantep-reklam-ajansi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Mobil Uygulama",
+                    "url": "https://ajansmobil.com/tr/gaziantep-mobil-uygulama/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Özel Uygulama Geliştirme",
+                    "url": "https://ajansmobil.com/tr/ozel-uygulama-gelistirme/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep SEO",
+                    "url": "https://ajansmobil.com/tr/gaziantep-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mobil Uygulama SEO (ASO)",
+                    "url": "https://ajansmobil.com/tr/mobil-uygulama-seo-aso/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Pazaryeri Entegrasyonu",
+                    "url": "https://ajansmobil.com/tr/pazaryeri-entegrasyonu/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Reklam Yönetimi",
+                    "url": "https://ajansmobil.com/tr/reklam-yonetimi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Sosyal Medya Ajansı",
+                    "url": "https://ajansmobil.com/tr/gaziantep-sosyal-medya-ajansi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Fotoğraf Çekimi",
+                    "url": "https://ajansmobil.com/tr/fotograf-cekimi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Dijital Ajans",
+                    "url": "https://ajansmobil.com/tr/gaziantep-dijital-ajans/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Yazılım Firması",
+                    "url": "https://ajansmobil.com/tr/gaziantep-yazilim-firmasi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep E-Ticaret Sitesi",
+                    "url": "https://ajansmobil.com/tr/gaziantep-e-ticaret-sitesi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Kurumsal Web Sitesi",
+                    "url": "https://ajansmobil.com/tr/gaziantep-kurumsal-web-sitesi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Açık Hava Reklam",
+                    "url": "https://ajansmobil.com/tr/gaziantep-acik-hava-reklam/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Gaziantep Logo Tasarım",
+                    "url": "https://ajansmobil.com/tr/gaziantep-logo-tasarim/"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://ajansmobil.com/tr/#webpage",
+            "url": "https://ajansmobil.com/tr/",
+            "name": "Ajans Mobil | Gaziantep Web Tasarım ve Reklam Ajansı",
+            "description": "Gaziantep web tasarım ve reklam ajansı Ajans Mobil: kurumsal site, mobil uygulama, özel yazılım, SEO, sosyal medya ve dijital reklam. WhatsApp'tan yazın.",
+            "inLanguage": "tr",
+            "isPartOf": {
+              "@id": "https://ajansmobil.com/#website"
+            },
+            "about": {
+              "@id": "https://ajansmobil.com/#organization"
+            }
+          }
+        ]
+      },
+      "en": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ajansmobil.com/#website",
+            "url": "https://ajansmobil.com/",
+            "name": "Ajans Mobil | Web Design and Advertising Agency in Gaziantep",
+            "description": "Ajans Mobil is a web design and advertising agency in Gaziantep: websites, mobile apps, custom software, SEO, social media and digital ads. Message us.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://ajansmobil.com/#organization"
+            }
+          },
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://ajansmobil.com/#organization",
+            "name": "Ajans Mobil",
+            "url": "https://ajansmobil.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://ajansmobil.com/img/logo.svg"
+            },
+            "image": "https://ajansmobil.com/img/logo.svg",
+            "description": "Ajans Mobil is a web design and advertising agency in Gaziantep: websites, mobile apps, custom software, SEO, social media and digital ads. Message us.",
+            "telephone": "0531 679 10 14",
+            "email": "info@ajansmobil.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Gaziantep, Turkey",
+              "addressLocality": "Gaziantep",
+              "addressRegion": "Gaziantep",
+              "addressCountry": "TR"
+            },
+            "areaServed": "Gaziantep",
+            "sameAs": [
+              "https://wa.me/905316791014"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "0531 679 10 14",
+              "email": "info@ajansmobil.com"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Hizmetlerimiz",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Web Design",
+                    "url": "https://ajansmobil.com/en/gaziantep-web-tasarim/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Advertising Agency",
+                    "url": "https://ajansmobil.com/en/gaziantep-reklam-ajansi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Mobile Application",
+                    "url": "https://ajansmobil.com/en/gaziantep-mobil-uygulama/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Custom Application Development",
+                    "url": "https://ajansmobil.com/en/ozel-uygulama-gelistirme/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SEO Service",
+                    "url": "https://ajansmobil.com/en/gaziantep-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "App Store Optimization (ASO)",
+                    "url": "https://ajansmobil.com/en/mobil-uygulama-seo-aso/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Marketplace Integration",
+                    "url": "https://ajansmobil.com/en/pazaryeri-entegrasyonu/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Advertising Management",
+                    "url": "https://ajansmobil.com/en/reklam-yonetimi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Social Media Management",
+                    "url": "https://ajansmobil.com/en/gaziantep-sosyal-medya-ajansi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Photography",
+                    "url": "https://ajansmobil.com/en/fotograf-cekimi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Digital Agency in Gaziantep",
+                    "url": "https://ajansmobil.com/en/gaziantep-dijital-ajans/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Software Company in Gaziantep",
+                    "url": "https://ajansmobil.com/en/gaziantep-yazilim-firmasi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "E-Commerce Website in Gaziantep",
+                    "url": "https://ajansmobil.com/en/gaziantep-e-ticaret-sitesi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Corporate Website in Gaziantep",
+                    "url": "https://ajansmobil.com/en/gaziantep-kurumsal-web-sitesi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Outdoor Advertising in Gaziantep",
+                    "url": "https://ajansmobil.com/en/gaziantep-acik-hava-reklam/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Logo Design in Gaziantep",
+                    "url": "https://ajansmobil.com/en/gaziantep-logo-tasarim/"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://ajansmobil.com/en/#webpage",
+            "url": "https://ajansmobil.com/en/",
+            "name": "Ajans Mobil | Web Design and Advertising Agency in Gaziantep",
+            "description": "Ajans Mobil is a web design and advertising agency in Gaziantep: websites, mobile apps, custom software, SEO, social media and digital ads. Message us.",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://ajansmobil.com/#website"
+            },
+            "about": {
+              "@id": "https://ajansmobil.com/#organization"
+            }
+          }
+        ]
+      },
+      "ar": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://ajansmobil.com/#website",
+            "url": "https://ajansmobil.com/",
+            "name": "أجانس موبيل | وكالة تصميم مواقع وإعلانات في غازي عنتاب",
+            "description": "أجانس موبيل وكالة تصميم مواقع وإعلانات في غازي عنتاب: مواقع وتطبيقات وبرمجيات مخصصة وسيو وإدارة وسائل التواصل وإعلانات رقمية. راسلنا عبر واتساب.",
+            "inLanguage": "ar",
+            "publisher": {
+              "@id": "https://ajansmobil.com/#organization"
+            }
+          },
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://ajansmobil.com/#organization",
+            "name": "Ajans Mobil",
+            "url": "https://ajansmobil.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://ajansmobil.com/img/logo.svg"
+            },
+            "image": "https://ajansmobil.com/img/logo.svg",
+            "description": "أجانس موبيل وكالة تصميم مواقع وإعلانات في غازي عنتاب: مواقع وتطبيقات وبرمجيات مخصصة وسيو وإدارة وسائل التواصل وإعلانات رقمية. راسلنا عبر واتساب.",
+            "telephone": "0531 679 10 14",
+            "email": "info@ajansmobil.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "غازي عنتاب، تركيا",
+              "addressLocality": "غازي عنتاب",
+              "addressRegion": "غازي عنتاب",
+              "addressCountry": "TR"
+            },
+            "areaServed": "غازي عنتاب",
+            "sameAs": [
+              "https://wa.me/905316791014"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "telephone": "0531 679 10 14",
+              "email": "info@ajansmobil.com"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Hizmetlerimiz",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "تصميم الويب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-web-tasarim/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "وكالة إعلانات",
+                    "url": "https://ajansmobil.com/ar/gaziantep-reklam-ajansi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "تطبيقات الجوال",
+                    "url": "https://ajansmobil.com/ar/gaziantep-mobil-uygulama/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "تطوير التطبيقات المخصصة",
+                    "url": "https://ajansmobil.com/ar/ozel-uygulama-gelistirme/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "خدمة SEO",
+                    "url": "https://ajansmobil.com/ar/gaziantep-seo/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "تحسين ظهور التطبيقات (ASO)",
+                    "url": "https://ajansmobil.com/ar/mobil-uygulama-seo-aso/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "التكامل مع منصات البيع",
+                    "url": "https://ajansmobil.com/ar/pazaryeri-entegrasyonu/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "إدارة الإعلانات",
+                    "url": "https://ajansmobil.com/ar/reklam-yonetimi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "إدارة وسائل التواصل الاجتماعي",
+                    "url": "https://ajansmobil.com/ar/gaziantep-sosyal-medya-ajansi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "التصوير الفوتوغرافي",
+                    "url": "https://ajansmobil.com/ar/fotograf-cekimi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "وكالة رقمية في غازي عنتاب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-dijital-ajans/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "شركة برمجيات في غازي عنتاب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-yazilim-firmasi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "متجر إلكتروني في غازي عنتاب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-e-ticaret-sitesi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "موقع مؤسسي في غازي عنتاب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-kurumsal-web-sitesi/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "الإعلانات الخارجية في غازي عنتاب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-acik-hava-reklam/"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "تصميم الشعارات في غازي عنتاب",
+                    "url": "https://ajansmobil.com/ar/gaziantep-logo-tasarim/"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://ajansmobil.com/ar/#webpage",
+            "url": "https://ajansmobil.com/ar/",
+            "name": "أجانس موبيل | وكالة تصميم مواقع وإعلانات في غازي عنتاب",
+            "description": "أجانس موبيل وكالة تصميم مواقع وإعلانات في غازي عنتاب: مواقع وتطبيقات وبرمجيات مخصصة وسيو وإدارة وسائل التواصل وإعلانات رقمية. راسلنا عبر واتساب.",
+            "inLanguage": "ar",
+            "isPartOf": {
+              "@id": "https://ajansmobil.com/#website"
+            },
+            "about": {
+              "@id": "https://ajansmobil.com/#organization"
+            }
+          }
+        ]
+      }
+    },
+    "ornekHizmetSayfasi": {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://ajansmobil.com/#website",
+          "url": "https://ajansmobil.com/",
+          "name": "Ajans Mobil | Gaziantep Web Tasarım ve Reklam Ajansı",
+          "description": "Gaziantep web tasarım ve reklam ajansı Ajans Mobil: kurumsal site, mobil uygulama, özel yazılım, SEO, sosyal medya ve dijital reklam. WhatsApp'tan yazın.",
+          "inLanguage": "tr",
+          "publisher": {
+            "@id": "https://ajansmobil.com/#organization"
+          }
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://ajansmobil.com/#organization",
+          "name": "Ajans Mobil",
+          "url": "https://ajansmobil.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://ajansmobil.com/img/logo.svg"
+          },
+          "image": "https://ajansmobil.com/img/logo.svg",
+          "description": "Gaziantep web tasarım ve reklam ajansı Ajans Mobil: kurumsal site, mobil uygulama, özel yazılım, SEO, sosyal medya ve dijital reklam. WhatsApp'tan yazın.",
+          "telephone": "0531 679 10 14",
+          "email": "info@ajansmobil.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Gaziantep, Türkiye",
+            "addressLocality": "Gaziantep",
+            "addressRegion": "Gaziantep",
+            "addressCountry": "TR"
+          },
+          "areaServed": "Gaziantep",
+          "sameAs": [
+            "https://wa.me/905316791014"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "0531 679 10 14",
+            "email": "info@ajansmobil.com"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://ajansmobil.com/tr/gaziantep-web-tasarim/#webpage",
+          "url": "https://ajansmobil.com/tr/gaziantep-web-tasarim/",
+          "name": "Gaziantep Web Tasarım",
+          "description": "Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret. Mobil uyumlu, hızlı, SEO'ya hazır, Türkçe-İngilizce-Arapça siteler. Hemen yazın.",
+          "inLanguage": "tr",
+          "isPartOf": {
+            "@id": "https://ajansmobil.com/#website"
+          },
+          "about": {
+            "@id": "https://ajansmobil.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://ajansmobil.com/tr/gaziantep-web-tasarim/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://ajansmobil.com/tr/gaziantep-web-tasarim/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Ajans Mobil | Gaziantep Web Tasarım ve Reklam Ajansı",
+              "item": "https://ajansmobil.com/tr/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Gaziantep Web Tasarım",
+              "item": "https://ajansmobil.com/tr/gaziantep-web-tasarim/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://ajansmobil.com/tr/gaziantep-web-tasarim/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Gaziantep'te web tasarım hizmeti veriyor musunuz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Evet. Ajans Mobil Gaziantep merkezli çalışır; kurumsal site, tanıtım sitesi ve e-ticaret sitesi tasarlar. Görüşmeler telefon, WhatsApp veya e-posta üzerinden yürütülebilir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Web siteniz mobil uyumlu mu olur?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Evet. Tüm siteler mobil uyumlu (responsive) hazırlanır ve yayından önce telefon ve masaüstü ekranlarında kontrol edilir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Sitem hangi dillerde yayınlanabilir?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Türkçe, İngilizce ve Arapça desteklenir. Arapça sayfalarda sağdan sola yerleşim kullanılır."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Web siteniz Google'da ilk sırada çıkar mı?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sıralama garantisi vermeyiz. Teknik SEO zeminini, özgün içeriği ve yapısal veriyi hazırlarız; sonuçları ölçer ve raporlarız."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

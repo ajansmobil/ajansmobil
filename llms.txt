@@ -12,17 +12,22 @@ Web: https://ajansmobil.com/tr/ · Adres: Gaziantep, Türkiye · Telefon: 0531 6
 - [Referanslar](https://ajansmobil.com/tr/referanslar/): Ajans Mobil referansları: tasarladığımız ve yayında tuttuğumuz 33 site — dört kendi markamız ve sektörlere göre 29 müşteri sitesi.
 - [İletişim](https://ajansmobil.com/tr/iletisim/): Ajans Mobil Gaziantep iletişim: web tasarım, mobil uygulama ve özel yazılım projeleriniz için telefon, WhatsApp veya e-posta ile hemen bize ulaşın.
 - [Blog](https://ajansmobil.com/tr/blog/): Ajans Mobil blog: web tasarım, mobil uygulama ve özel yazılım kararlarını kolaylaştıran Gaziantep işletmeleri için kısa, anlaşılır rehber yazıları.
-- [Web Tasarım](https://ajansmobil.com/tr/web-tasarim/): Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret.
-- [Reklam Ajansı](https://ajansmobil.com/tr/reklam-ajansi/): Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, fotoğraf ve dijital reklam tek ekipten.
-- [Mobil Uygulama](https://ajansmobil.com/tr/mobil-uygulama/): Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web/panel entegrasyonu, mağaza yayın desteği ve bakım.
+- [Gaziantep Web Tasarım](https://ajansmobil.com/tr/gaziantep-web-tasarim/): Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret.
+- [Gaziantep Reklam Ajansı](https://ajansmobil.com/tr/gaziantep-reklam-ajansi/): Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, açık hava ve dijital reklam tek ekipten.
+- [Gaziantep Mobil Uygulama](https://ajansmobil.com/tr/gaziantep-mobil-uygulama/): Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web ve panel entegrasyonu, mağaza yayını ve bakım.
 - [Özel Uygulama Geliştirme](https://ajansmobil.com/tr/ozel-uygulama-gelistirme/): Gaziantep özel yazılım ve uygulama geliştirme: işletmenize özel web tabanlı uygulamalar, yönetim panelleri, API ve entegrasyonlar.
-- [Seo Hizmeti](https://ajansmobil.com/tr/seo-hizmeti/): Gaziantep SEO hizmeti: teknik SEO denetimi, anahtar kelime ve içerik planı, yapısal veri, yerel SEO, yapay zekâ aramalarına hazırlık ve düzenli raporlama.
+- [Gaziantep SEO](https://ajansmobil.com/tr/gaziantep-seo/): Gaziantep SEO hizmeti: teknik denetim, anahtar kelime planı, yerel arama ve Google Haritalar, içerik ve aylık ölçüm raporu.
 - [Mobil Uygulama SEO (ASO)](https://ajansmobil.com/tr/mobil-uygulama-seo-aso/): Gaziantep mobil uygulama SEO (ASO): App Store ve Google Play için anahtar kelime planı, mağaza metni, görsel düzeni ve ölçüm raporu.
 - [Pazaryeri Entegrasyonu](https://ajansmobil.com/tr/pazaryeri-entegrasyonu/): Gaziantep pazaryeri entegrasyonu: web mağazanız ile pazaryerleri arasında ürün, stok, fiyat ve sipariş eşlemesi, hata kaydı ve bakım.
 - [Reklam Yönetimi](https://ajansmobil.com/tr/reklam-yonetimi/): Gaziantep Google Ads ve sosyal medya reklam yönetimi: hedef kitleye göre kampanya kurulumu, yönetim ve düzenli raporlama.
-- [Sosyal Medya Yönetimi](https://ajansmobil.com/tr/sosyal-media/): Gaziantep sosyal medya yönetimi: içerik takvimi, gönderi ve hikâye tasarımı, hesap yönetimi ve aylık raporlama.
+- [Gaziantep Sosyal Medya Ajansı](https://ajansmobil.com/tr/gaziantep-sosyal-medya-ajansi/): Gaziantep sosyal medya ajansı: aylık içerik planı, gönderi, hikâye ve kısa video üretimi, hesap yönetimi ve aylık rapor.
 - [Fotoğraf Çekimi](https://ajansmobil.com/tr/fotograf-cekimi/): Gaziantep ürün ve tanıtım fotoğraf çekimi: web sitesi, sosyal medya ve basılı materyal için düzenlenmiş, markanıza uygun profesyonel görseller.
 - [Gaziantep Dijital Ajans](https://ajansmobil.com/tr/gaziantep-dijital-ajans/): Gaziantep dijital ajans arıyorsanız: hangi işletme hangi dijital işle başlamalı, iç pazar ve ihracat için ne değişir, ajansla çalışma nasıl yürür?
+- [Gaziantep Yazılım Firması](https://ajansmobil.com/tr/gaziantep-yazilim-firmasi/): Gaziantep yazılım firması Ajans Mobil: web, mobil uygulama, özel yazılım, panel ve entegrasyon işleri tek ekipte.
+- [Gaziantep E-Ticaret Sitesi](https://ajansmobil.com/tr/gaziantep-e-ticaret-sitesi/): Gaziantep e-ticaret sitesi: ürün kataloğu, sepet, sanal POS, kargo ve pazaryeri entegrasyonu, mobil uyumlu online mağaza kurulumu.
+- [Gaziantep Kurumsal Web Sitesi](https://ajansmobil.com/tr/gaziantep-kurumsal-web-sitesi/): Gaziantep kurumsal web sitesi: firma tanıtımı, hizmetler, referanslar ve iletişim.
+- [Gaziantep Açık Hava Reklam](https://ajansmobil.com/tr/gaziantep-acik-hava-reklam/): Gaziantep açık hava reklam: billboard, raket, araç giydirme, cephe ve tabela tasarımı, yerleşim planı ve baskıya hazır dosya.
+- [Gaziantep Logo Tasarım](https://ajansmobil.com/tr/gaziantep-logo-tasarim/): Gaziantep logo tasarım: özgün logo, renk ve yazı sistemi, kartvizit, antetli kâğıt ve sosyal medya şablonları ile kurumsal kimlik.
 - [Sık Sorulan Sorular](https://ajansmobil.com/tr/sss/): Ajans Mobil hakkında sık sorulan sorular: Gaziantep web tasarım, mobil uygulama, özel yazılım ve SEO hizmetleri, çalışma süreci, dil desteği ve iletişim.
 - [Hakkımızda](https://ajansmobil.com/tr/hakkimizda/): Ajans Mobil, Gaziantep'te web tasarım, mobil uygulama ve özel yazılım geliştirme, SEO ve dijital pazarlama hizmetleri veren dijital ajanstır.
 - [Misyon](https://ajansmobil.com/tr/misyon/): Ajans Mobil'in misyonu: işletmelere web, mobil ve özel uygulamalarla güçlü, sürdürülebilir bir dijital varlık kazandırmak.

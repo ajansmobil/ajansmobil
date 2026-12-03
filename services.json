@@ -2,7 +2,7 @@
   "data": [
     {
       "name": {
-        "tr": "Web Tasarım",
+        "tr": "Gaziantep Web Tasarım",
         "en": "Web Design",
         "ar": "تصميم الويب"
       },
@@ -10,7 +10,7 @@
       "category": "",
       "id": "ytf1pt3kuv",
       "url": "",
-      "path": "web-tasarim",
+      "path": "gaziantep-web-tasarim",
       "index": 0,
       "desing": {
         "header": [],
@@ -24,9 +24,9 @@
       },
       "pathnext": "",
       "icon": "home",
-      "img": "gh69q.webp",
+      "img": "web-tasarim.svg",
       "description": {
-        "tr": "Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret. Mobil uyumlu, SEO uyumlu, Türkçe-İngilizce-Arapça çok dilli siteler. WhatsApp'tan yazın.",
+        "tr": "Gaziantep web tasarım: kurumsal site, tanıtım sitesi ve e-ticaret. Mobil uyumlu, hızlı, SEO'ya hazır, Türkçe-İngilizce-Arapça siteler. Hemen yazın.",
         "en": "Web design in Gaziantep: corporate sites, brochure sites and e-commerce. Mobile-friendly, SEO-ready, multilingual in Turkish, English and Arabic.",
         "ar": "تصميم مواقع في غازي عنتاب: مواقع مؤسسية وتعريفية ومتاجر إلكترونية متوافقة مع الجوال ومحركات البحث وبثلاث لغات: التركية والإنجليزية والعربية. راسلنا عبر واتساب."
       }
@@ -34,16 +34,16 @@
     {
       "id": "xmqcwf3amt",
       "name": {
-        "tr": "Reklam Ajansı",
+        "tr": "Gaziantep Reklam Ajansı",
         "en": "Advertising Agency",
         "ar": "وكالة إعلانات"
       },
       "description": {
-        "tr": "Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, fotoğraf ve dijital reklam tek ekipten. Kapsamı birlikte belirleyelim.",
+        "tr": "Gaziantep reklam ajansı Ajans Mobil: marka dili, reklam metni ve görseli, sosyal medya, açık hava ve dijital reklam tek ekipten. WhatsApp'tan yazın.",
         "en": "Ajans Mobil is an advertising agency in Gaziantep: brand language, ad copy and visuals, social media, photography and digital ads handled by one team.",
         "ar": "أجانس موبيل وكالة إعلانات في غازي عنتاب: لغة العلامة ونصوص الإعلانات وتصاميمها ووسائل التواصل والتصوير والإعلان الرقمي من فريق واحد."
       },
-      "path": "reklam-ajansi",
+      "path": "gaziantep-reklam-ajansi",
       "icon": "campaign",
       "category": "",
       "status": "play",
@@ -59,16 +59,16 @@
     {
       "id": "zh2u4fbto0",
       "name": {
-        "tr": "Mobil Uygulama",
+        "tr": "Gaziantep Mobil Uygulama",
         "en": "Mobile Application",
         "ar": "تطبيقات الجوال"
       },
       "description": {
-        "tr": "Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web/panel entegrasyonu, mağaza yayın desteği ve bakım. WhatsApp'tan yazın.",
+        "tr": "Gaziantep mobil uygulama geliştirme: Flutter ile iOS ve Android uygulamaları, web ve panel entegrasyonu, mağaza yayını ve bakım. WhatsApp'tan yazın.",
         "en": "Mobile app development in Gaziantep: iOS and Android apps with Flutter, website/admin panel integration, store release support and maintenance.",
         "ar": "تطوير تطبيقات الجوال في غازي عنتاب: تطبيقات iOS وAndroid بتقنية Flutter مع الربط بالموقع ولوحة الإدارة ودعم النشر في المتاجر والصيانة. راسلنا عبر واتساب."
       },
-      "path": "mobil-uygulama",
+      "path": "gaziantep-mobil-uygulama",
       "icon": "home",
       "category": "",
       "status": "play",
@@ -112,7 +112,7 @@
     },
     {
       "name": {
-        "tr": "Seo Hizmeti",
+        "tr": "Gaziantep SEO",
         "en": "SEO Service",
         "ar": "خدمة SEO"
       },
@@ -120,7 +120,7 @@
       "category": "",
       "id": "h9f506txbw",
       "url": "",
-      "path": "seo-hizmeti",
+      "path": "gaziantep-seo",
       "index": 4,
       "icon": "home",
       "desing": {
@@ -134,7 +134,7 @@
       "pathnext": "",
       "img": "xxeqs.webp",
       "description": {
-        "tr": "Gaziantep SEO hizmeti: teknik SEO denetimi, anahtar kelime ve içerik planı, yapısal veri, yerel SEO, yapay zekâ aramalarına hazırlık ve düzenli raporlama.",
+        "tr": "Gaziantep SEO hizmeti: teknik denetim, anahtar kelime planı, yerel arama ve Google Haritalar, içerik ve aylık ölçüm raporu. Hemen yazın.",
         "en": "SEO service in Gaziantep: technical SEO audit, keyword and content plan, structured data, local SEO, AI-search readiness and regular reporting.",
         "ar": "خدمة السيو في غازي عنتاب: تدقيق تقني وخطة كلمات مفتاحية ومحتوى وبيانات منظمة وسيو محلي وتهيئة للبحث بالذكاء الاصطناعي وتقارير منتظمة. راسلنا عبر واتساب."
       }
@@ -163,7 +163,8 @@
         ],
         "footer": []
       },
-      "index": 5
+      "index": 5,
+      "img": "aso.svg"
     },
     {
       "id": "83nnve4vj9",
@@ -210,7 +211,7 @@
       },
       "pathnext": "",
       "icon": "home",
-      "img": "va4tn.webp",
+      "img": "reklam.svg",
       "description": {
         "tr": "Gaziantep Google Ads ve sosyal medya reklam yönetimi: hedef kitleye göre kampanya kurulumu, yönetim ve düzenli raporlama.",
         "en": "Google Ads and social media advertising management in Gaziantep: audience-based campaign setup, management and regular reporting.",
@@ -219,7 +220,7 @@
     },
     {
       "name": {
-        "tr": "Sosyal Medya Yönetimi",
+        "tr": "Gaziantep Sosyal Medya Ajansı",
         "en": "Social Media Management",
         "ar": "إدارة وسائل التواصل الاجتماعي"
       },
@@ -227,18 +228,20 @@
       "category": "",
       "id": "w7pm6byfyq",
       "url": "",
-      "path": "sosyal-media",
+      "path": "gaziantep-sosyal-medya-ajansi",
       "index": 8,
       "icon": "home",
       "desing": {
         "header": [],
-        "body": [],
+        "body": [
+          "2dbd36"
+        ],
         "footer": []
       },
       "pathnext": "",
-      "img": "cxfvs.webp",
+      "img": "sosyal.svg",
       "description": {
-        "tr": "Gaziantep sosyal medya yönetimi: içerik takvimi, gönderi ve hikâye tasarımı, hesap yönetimi ve aylık raporlama. Ajans Mobil'e WhatsApp'tan yazın.",
+        "tr": "Gaziantep sosyal medya ajansı: aylık içerik planı, gönderi, hikâye ve kısa video üretimi, hesap yönetimi ve aylık rapor. WhatsApp'tan yazın.",
         "en": "Social media management in Gaziantep: content calendar, post and story design, account management and monthly reporting. Message Ajans Mobil on WhatsApp.",
         "ar": "إدارة وسائل التواصل في غازي عنتاب: تقويم محتوى وتصميم منشورات وقصص وإدارة حسابات وتقارير شهرية لإبراز علامتك التجارية بانتظام وبشكل احترافي."
       }
@@ -262,7 +265,7 @@
         "footer": []
       },
       "pathnext": "",
-      "img": "byl8k.webp",
+      "img": "foto.svg",
       "description": {
         "tr": "Gaziantep ürün ve tanıtım fotoğraf çekimi: web sitesi, sosyal medya ve basılı materyal için düzenlenmiş, markanıza uygun profesyonel görseller.",
         "en": "Product and promotional photography in Gaziantep: professionally edited images for your website, social media and print material, matched to your brand.",
@@ -293,6 +296,151 @@
         "footer": []
       },
       "index": 10
+    },
+    {
+      "id": "mq86j04p6f",
+      "name": {
+        "tr": "Gaziantep Yazılım Firması",
+        "en": "Software Company in Gaziantep",
+        "ar": "شركة برمجيات في غازي عنتاب"
+      },
+      "description": {
+        "tr": "Gaziantep yazılım firması Ajans Mobil: web, mobil uygulama, özel yazılım, panel ve entegrasyon işleri tek ekipte. Teklif için WhatsApp'tan yazın.",
+        "en": "",
+        "ar": ""
+      },
+      "path": "gaziantep-yazilim-firmasi",
+      "icon": "code",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 11,
+      "ceviriBekleyen": [
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "id": "o6dxd7yt7g",
+      "name": {
+        "tr": "Gaziantep E-Ticaret Sitesi",
+        "en": "E-Commerce Website in Gaziantep",
+        "ar": "متجر إلكتروني في غازي عنتاب"
+      },
+      "description": {
+        "tr": "Gaziantep e-ticaret sitesi: ürün kataloğu, sepet, sanal POS, kargo ve pazaryeri entegrasyonu, mobil uyumlu online mağaza kurulumu. WhatsApp'tan yazın.",
+        "en": "",
+        "ar": ""
+      },
+      "path": "gaziantep-e-ticaret-sitesi",
+      "icon": "shopping_cart",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 12,
+      "ceviriBekleyen": [
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "id": "rto1czyd8g",
+      "name": {
+        "tr": "Gaziantep Kurumsal Web Sitesi",
+        "en": "Corporate Website in Gaziantep",
+        "ar": "موقع مؤسسي في غازي عنتاب"
+      },
+      "description": {
+        "tr": "Gaziantep kurumsal web sitesi: firma tanıtımı, hizmetler, referanslar ve iletişim. Mobil uyumlu, çok dilli, SEO'ya hazır site 25.000 TL'den başlar.",
+        "en": "",
+        "ar": ""
+      },
+      "path": "gaziantep-kurumsal-web-sitesi",
+      "icon": "business",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 13,
+      "ceviriBekleyen": [
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "id": "z1u1tew28h",
+      "name": {
+        "tr": "Gaziantep Açık Hava Reklam",
+        "en": "Outdoor Advertising in Gaziantep",
+        "ar": "الإعلانات الخارجية في غازي عنتاب"
+      },
+      "description": {
+        "tr": "Gaziantep açık hava reklam: billboard, raket, araç giydirme, cephe ve tabela tasarımı, yerleşim planı ve baskıya hazır dosya. WhatsApp'tan yazın.",
+        "en": "",
+        "ar": ""
+      },
+      "path": "gaziantep-acik-hava-reklam",
+      "icon": "campaign",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 14,
+      "ceviriBekleyen": [
+        "en",
+        "ar"
+      ]
+    },
+    {
+      "id": "vonp6g732v",
+      "name": {
+        "tr": "Gaziantep Logo Tasarım",
+        "en": "Logo Design in Gaziantep",
+        "ar": "تصميم الشعارات في غازي عنتاب"
+      },
+      "description": {
+        "tr": "Gaziantep logo tasarım: özgün logo, renk ve yazı sistemi, kartvizit, antetli kâğıt ve sosyal medya şablonları ile kurumsal kimlik. WhatsApp'tan yazın.",
+        "en": "",
+        "ar": ""
+      },
+      "path": "gaziantep-logo-tasarim",
+      "icon": "palette",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "2dbd36"
+        ],
+        "footer": []
+      },
+      "index": 15,
+      "ceviriBekleyen": [
+        "en",
+        "ar"
+      ]
     }
   ],
   "desc": [],
